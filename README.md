@@ -1,8 +1,21 @@
 # nwartz-cast
 
-Podcast organization repository for the **nwartz cast** — the podcast I am creating.
+Podcast organization repository for the **nwartz cast** — a weekly ~1 hour comic podcast
+hosted by **Augusto** and **Thiago**.
 
-This repo is the single source of truth for planning, producing, and tracking podcast episodes: ideas, guests, scripts, recording notes, publishing checklist, and assets.
+Concept: react live to the week's news from our areas — **Tech, Design, Sports & Esports
+(soccer/football, NFL, Valorant, CS, LoL, fighting games), Pop News** — in a comic
+voice inspired by TV Quase
+(Choque de Cultura, Falha de Cobertura, Último Programa do Mundo). Sports-desk
+commentators over-analyzing trivial headlines, mispronouncing tech/design terms,
+treating trends like football matches. Authentic reactions, not scripted bits.
+
+## Outputs
+
+- **Video + audio** every episode.
+- **Short clips** (30–90s) cut from the episode for Reels/Shorts/TikTok.
+- Distributed on as many networks as possible (YouTube, Spotify, Apple Podcasts,
+  Instagram, TikTok, X, Threads).
 
 ## Structure
 
@@ -10,21 +23,29 @@ This repo is the single source of truth for planning, producing, and tracking po
 |---|---|
 | `episodes/` | One folder per episode: brief, script, notes, assets |
 | `guests/` | Guest profiles, outreach, and prep notes |
-| `topics/` | Topic backlog and research |
+| `topics/` | Topic backlog, research, weekly news digests |
 | `schedule/` | Recording/publishing calendar |
 | `production/` | Templates, checklists, and workflows |
 | `assets/` | Cover art, audio, and promo material (large files via Git LFS) |
+
+## Cadence
+
+- 1 episode / week, ~60 min.
+- Record: same weekday each week (suggest Wednesday evening).
+- Publish: Thursday or Friday.
+
+## Workflow
+
+1. Run the `podcast-news-scraper` skill to build the weekly news digest (10 per area).
+2. Promote picks to an episode folder under `episodes/` using `production/episode-template.md`.
+3. Prep hosts (and any guest) using `production/prep-checklist.md`.
+4. Record following `production/run-of-show.md`.
+5. Edit + cut shorts per `production/shorts-workflow.md`.
+6. Publish per `production/publishing-checklist.md`.
+7. Track dates in `schedule/`.
 
 ## Status
 
 - Stage: planning
 - First episode: TBD
-- Cadence: TBD
-
-## Workflow
-
-1. Capture ideas in `topics/`.
-2. Promote an idea to an episode folder under `episodes/`.
-3. Book and prep guests under `guests/`.
-4. Record, edit, and publish following `production/`.
-5. Track dates in `schedule/`.
+- Cadence: weekly, ~60 min

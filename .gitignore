@@ -1,3 +1,15 @@
 .DS_Store
 .tmp/
 *.log
+topics/news/.raw/
+
+# Generated media / working files (keep out of git)
+*.mov
+*.mp4
+*.m4a
+*.wav
+*.pcm
+*.raw
+episodes/**/assets/raw/
+episodes/**/assets/.frames/
+episodes/**/exports/
