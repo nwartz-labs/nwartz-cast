@@ -1,0 +1,9567 @@
+1
+00:00:00,000 --> 00:00:07,339
+Muito bem-vindos a um programa que não tem nome ainda, mas é um programa.
+
+2
+00:00:07,599 --> 00:00:10,800
+E tem áudio, e tem vídeo, com vídeo.
+
+3
+00:00:11,240 --> 00:00:17,600
+E o objetivo aqui é falar o que a gente fala no dia-a-dia.
+
+4
+00:00:17,719 --> 00:00:21,960
+Na verdade, nós temos as nossas reuniões semanais.
+
+5
+00:00:22,640 --> 00:00:29,780
+É que a gente só tá junto pra trocar ideia de assuntos muito sérios ou completamente adultos.
+
+6
+00:00:30,779 --> 00:00:33,000
+Geralmente os albuns são os que geram o ser.
+
+7
+00:00:33,179 --> 00:00:34,020
+É onde iria mais, né?
+
+8
+00:00:34,920 --> 00:00:37,700
+É onde iria mais.
+
+9
+00:00:38,859 --> 00:00:42,920
+Bom, nós vamos falar sobre assuntos que fazem sentido pra gente.
+
+10
+00:00:44,459 --> 00:00:45,820
+Assuntos relacionados à área de tecnologia.
+
+11
+00:00:47,179 --> 00:00:49,479
+Eu sou engenheiro de software, Thiago Edzera.
+
+12
+00:00:51,179 --> 00:00:59,280
+Ele vai falar um pouco da área de design e vamos falar sobre qualquer outra coisa que esteja aqui na pauta.
+
+13
+00:01:00,000 --> 00:01:01,500
+Que foi gerado por IE, inclusive.
+
+14
+00:01:01,799 --> 00:01:03,399
+Uma ótima pauta.
+
+15
+00:01:03,560 --> 00:01:05,500
+A gente tem um pouco de preguiça também, né?
+
+16
+00:01:05,500 --> 00:01:07,299
+De ficar por dentro de todos os temas.
+
+17
+00:01:07,700 --> 00:01:10,260
+Ah, não. Ficar por dentro de todos os temas é muito difícil.
+
+18
+00:01:11,620 --> 00:01:13,340
+Vamos tentar seguir essa pauta.
+
+19
+00:01:14,520 --> 00:01:15,079
+Tentar, né?
+
+20
+00:01:15,560 --> 00:01:16,760
+É, acho que vai ser difícil.
+
+21
+00:01:18,800 --> 00:01:19,200
+E...
+
+22
+00:01:19,200 --> 00:01:20,840
+Até porque...
+
+23
+00:01:21,520 --> 00:01:23,200
+Essa semana, segundo a pauta, tá difícil.
+
+24
+00:01:23,299 --> 00:01:25,319
+Porque só se fala de GTA, né?
+
+25
+00:01:25,359 --> 00:01:25,939
+Tudo é GTA.
+
+26
+00:01:27,140 --> 00:01:28,719
+Sim. E isso aqui, inclusive,
+
+27
+00:01:30,000 --> 00:01:31,359
+Do GTA. Sim.
+
+28
+00:01:32,520 --> 00:01:34,040
+O medo também é
+
+29
+00:01:34,040 --> 00:01:35,900
+Que mesmo sendo dentro do GTA
+
+30
+00:01:36,680 --> 00:01:37,980
+O Robert Pattinson
+
+31
+00:01:37,980 --> 00:01:39,519
+Venha e
+
+32
+00:01:39,519 --> 00:01:41,319
+Vire roxo aqui desse programa, porque
+
+33
+00:01:41,860 --> 00:01:44,000
+Ele tá em tudo agora. Ele é bom nisso,
+
+34
+00:01:44,099 --> 00:01:45,239
+Ele é bom nisso. Ele tá em tudo.
+
+35
+00:01:46,680 --> 00:01:47,640
+E ele
+
+36
+00:01:47,640 --> 00:01:49,359
+É um Batman também, né?
+
+37
+00:01:49,680 --> 00:01:50,439
+É um Batman.
+
+38
+00:01:50,680 --> 00:01:51,379
+Ele é um vampiro.
+
+39
+00:01:52,340 --> 00:01:53,400
+Um vampiro também.
+
+40
+00:01:53,739 --> 00:01:54,760
+É uma variedade de estelos.
+
+41
+00:01:55,600 --> 00:01:57,840
+É muito difícil aí no cinema
+
+42
+00:01:57,840 --> 00:02:00,400
+Não ganhe um filme que tenha
+
+43
+00:02:00,400 --> 00:02:02,200
+Robert Pattinson. E a Zendaya.
+
+44
+00:02:02,439 --> 00:02:04,379
+E a Zendaya. E o Tom Holland.
+
+45
+00:02:04,879 --> 00:02:05,400
+Suponho.
+
+46
+00:02:05,560 --> 00:02:07,519
+É por aí.
+
+47
+00:02:07,900 --> 00:02:10,819
+Os três monopolizaram todos os papéis.
+
+48
+00:02:11,659 --> 00:02:12,560
+Todos os papéis.
+
+49
+00:02:12,620 --> 00:02:14,680
+E tem mais o cara do Justiceiro
+
+50
+00:02:14,680 --> 00:02:14,900
+Também.
+
+51
+00:02:17,039 --> 00:02:18,219
+Esse tempo atrás
+
+52
+00:02:18,219 --> 00:02:20,580
+Eu fiz duas vezes no cinema.
+
+53
+00:02:20,939 --> 00:02:21,460
+Seguida.
+
+54
+00:02:22,180 --> 00:02:22,960
+Foi quando
+
+55
+00:02:23,699 --> 00:02:25,000
+Saiu o filme do Homem-Aranha
+
+56
+00:02:25,000 --> 00:02:25,460
+E o do
+
+57
+00:02:27,019 --> 00:02:27,539
+Doidiceia.
+
+58
+00:02:28,500 --> 00:02:29,400
+E eu fiquei
+
+59
+00:02:29,400 --> 00:02:31,240
+Absurdo. Tinha os três
+
+60
+00:02:31,240 --> 00:02:33,360
+Nos mesmos filmes.
+
+61
+00:02:33,360 --> 00:02:35,840
+Eu tô até com medo de ir no cinema de novo, ver qualquer outro filme.
+
+62
+00:02:36,420 --> 00:02:37,699
+Como se eu fosse você
+
+63
+00:02:37,699 --> 00:02:39,520
+Em 95 e os três.
+
+64
+00:02:39,840 --> 00:02:41,280
+Acho que a sorte é que
+
+65
+00:02:41,920 --> 00:02:43,740
+Esses três
+
+66
+00:02:43,740 --> 00:02:45,699
+Atores não têm uma vibe
+
+67
+00:02:45,699 --> 00:02:46,319
+De Murphy.
+
+68
+00:02:47,199 --> 00:02:49,300
+Que faz todos os personagens do filme.
+
+69
+00:02:49,419 --> 00:02:50,460
+E se começar isso,
+
+70
+00:02:51,319 --> 00:02:52,780
+Só vai ter os três. No cinema inteiro.
+
+71
+00:02:53,180 --> 00:02:54,659
+Ainda. Por enquanto.
+
+72
+00:02:55,460 --> 00:02:57,180
+Com os três dá pra ter uma versatilidade boa.
+
+73
+00:02:57,319 --> 00:02:59,259
+Porque dá pra fazer um filme inteiro só com os três.
+
+74
+00:02:59,860 --> 00:03:00,300
+Exato.
+
+75
+00:03:00,460 --> 00:03:01,419
+Ou vários filmes.
+
+76
+00:03:03,520 --> 00:03:04,599
+Perfeito. Mas é isso.
+
+77
+00:03:04,800 --> 00:03:06,879
+Então já deu pra ter uma ideia
+
+78
+00:03:06,879 --> 00:03:08,800
+De que a gente pega qualquer coisa
+
+79
+00:03:08,800 --> 00:03:09,439
+E vai falar.
+
+80
+00:03:10,140 --> 00:03:11,879
+Isso não tava na pauta, de fato.
+
+81
+00:03:12,159 --> 00:03:13,379
+Vou começar pela pauta, então.
+
+82
+00:03:13,479 --> 00:03:15,020
+Primeira notícia da semana.
+
+83
+00:03:17,199 --> 00:03:17,639
+Tecnologia.
+
+84
+00:03:17,960 --> 00:03:19,500
+A Nvidia perdeu
+
+85
+00:03:20,580 --> 00:03:21,360
+O CEO.
+
+86
+00:03:22,300 --> 00:03:23,180
+E sobre?
+
+87
+00:03:23,180 --> 00:03:24,139
+Deu manchete
+
+88
+00:03:24,139 --> 00:03:25,740
+E dobrou de lucro
+
+89
+00:03:26,599 --> 00:03:27,520
+Muito bom isso
+
+90
+00:03:27,520 --> 00:03:28,620
+Então
+
+91
+00:03:28,620 --> 00:03:31,000
+Não sei se está relacionado
+
+92
+00:03:31,000 --> 00:03:32,520
+Com as duas coisas
+
+93
+00:03:33,479 --> 00:03:34,919
+Mas é interessante
+
+94
+00:03:34,919 --> 00:03:36,919
+Você está por dentro do que aconteceu?
+
+95
+00:03:37,139 --> 00:03:38,740
+Eu vi que ele teve um caso
+
+96
+00:03:38,740 --> 00:03:40,080
+Extrapós-jugal
+
+97
+00:03:40,080 --> 00:03:41,020
+Não, não
+
+98
+00:03:41,020 --> 00:03:42,159
+Teve mais?
+
+99
+00:03:42,379 --> 00:03:42,860
+Teve três
+
+100
+00:03:43,719 --> 00:03:44,280
+Excelente
+
+101
+00:03:44,280 --> 00:03:44,819
+Até agora
+
+102
+00:03:46,280 --> 00:03:47,400
+Mas assim
+
+103
+00:03:47,400 --> 00:03:50,060
+Se eu ter caso extrapós-jugal
+
+104
+00:03:50,060 --> 00:03:52,400
+A gente já sabe que
+
+105
+00:03:53,180 --> 00:03:55,580
+É até estranho não ter
+
+106
+00:03:55,580 --> 00:03:56,780
+É estranho não ter
+
+107
+00:03:56,780 --> 00:03:58,919
+Em vez de poucos CEOs
+
+108
+00:04:00,819 --> 00:04:02,159
+Tem que tomar cuidado
+
+109
+00:04:02,159 --> 00:04:03,379
+Porque eu trabalho na minha empresa
+
+110
+00:04:03,379 --> 00:04:05,680
+Eu não conheço o CEO da minha empresa
+
+111
+00:04:05,680 --> 00:04:06,800
+Deixa claro
+
+112
+00:04:06,800 --> 00:04:08,879
+Deve ser uma boa pessoa
+
+113
+00:04:08,879 --> 00:04:10,719
+Da minha empresa eu acredito que é uma boa pessoa
+
+114
+00:04:11,340 --> 00:04:12,099
+É isso
+
+115
+00:04:12,099 --> 00:04:13,280
+Não sei se é casal
+
+116
+00:04:13,280 --> 00:04:16,120
+Mas o
+
+117
+00:04:17,660 --> 00:04:18,839
+De outras empresas
+
+118
+00:04:19,800 --> 00:04:20,319
+Né
+
+119
+00:04:21,879 --> 00:04:23,439
+Não é todos, mas
+
+120
+00:04:23,439 --> 00:04:24,459
+É comum
+
+121
+00:04:24,459 --> 00:04:26,500
+Não são todos homens
+
+122
+00:04:26,500 --> 00:04:28,259
+É sempre um homem
+
+123
+00:04:28,259 --> 00:04:31,560
+É o que eu acho
+
+124
+00:04:31,560 --> 00:04:32,160
+Massa que
+
+125
+00:04:33,139 --> 00:04:35,600
+É uma mina estourada na bolha de
+
+126
+00:04:35,600 --> 00:04:35,839
+Ar
+
+127
+00:04:35,839 --> 00:04:39,199
+E eu não esperava que isso viria
+
+128
+00:04:40,000 --> 00:04:40,800
+De um
+
+129
+00:04:40,800 --> 00:04:43,680
+De um ou mais relacionamentos
+
+130
+00:04:43,680 --> 00:04:44,560
+Estancologais
+
+131
+00:04:44,560 --> 00:04:46,720
+Até que seria uma perda de energia
+
+132
+00:04:46,720 --> 00:04:47,879
+Que muitos falam
+
+133
+00:04:47,879 --> 00:04:50,339
+Mas não por causa
+
+134
+00:04:50,339 --> 00:04:52,759
+Do CEO da Nvidia
+
+135
+00:04:52,759 --> 00:04:55,220
+Pois é, pra você ver que até as bolhas
+
+136
+00:04:56,000 --> 00:04:56,759
+São
+
+137
+00:04:56,759 --> 00:04:59,139
+Afetadas diretamente pelo Nvidia
+
+138
+00:05:00,000 --> 00:05:00,420
+Sim.
+
+139
+00:05:00,639 --> 00:05:01,500
+De Seals.
+
+140
+00:05:01,720 --> 00:05:02,740
+Que não tem idade, né?
+
+141
+00:05:02,759 --> 00:05:03,339
+Porque ele...
+
+142
+00:05:03,339 --> 00:05:04,019
+Que não tem idade.
+
+143
+00:05:04,060 --> 00:05:05,980
+Pela foto ele aparenta severo, não sei a idade dele.
+
+144
+00:05:07,040 --> 00:05:07,639
+Ah, sim.
+
+145
+00:05:07,899 --> 00:05:08,879
+Ele é japonês, né?
+
+146
+00:05:08,879 --> 00:05:11,560
+Japonês também tem 100 anos, acho que ele tá comprindo.
+
+147
+00:05:12,100 --> 00:05:12,959
+Tem isso também.
+
+148
+00:05:13,220 --> 00:05:14,000
+Mas o...
+
+149
+00:05:14,000 --> 00:05:16,720
+Nem sei se ele é japonês, o nome dele parece ser japonês.
+
+150
+00:05:18,399 --> 00:05:19,120
+Jensen Kone.
+
+151
+00:05:20,139 --> 00:05:21,660
+Não, sou japonês.
+
+152
+00:05:22,220 --> 00:05:22,660
+Asiático.
+
+153
+00:05:22,759 --> 00:05:23,899
+J.T.H.
+
+154
+00:05:24,439 --> 00:05:25,279
+J.T.H.
+
+155
+00:05:25,300 --> 00:05:27,680
+Não me parece ser um cara de Pernambuco.
+
+156
+00:05:28,180 --> 00:05:28,620
+Não.
+
+157
+00:05:30,279 --> 00:05:31,860
+Não é de Pernambuco.
+
+158
+00:05:34,000 --> 00:05:34,439
+E
+
+159
+00:05:35,620 --> 00:05:37,420
+O B.O. aqui foi que
+
+160
+00:05:37,420 --> 00:05:38,420
+Ele teve
+
+161
+00:05:41,000 --> 00:05:41,879
+Três casos
+
+162
+00:05:41,879 --> 00:05:43,240
+Conjugais, um
+
+163
+00:05:43,240 --> 00:05:45,240
+Não sabiam que é, outro, bom,
+
+164
+00:05:45,399 --> 00:05:47,879
+Talvez saiba já que é a última notícia que eu vi,
+
+165
+00:05:48,560 --> 00:05:49,740
+Não sabia quem que era a terceira,
+
+166
+00:05:49,819 --> 00:05:51,639
+Um não sabia quem que era e o outro
+
+167
+00:05:51,639 --> 00:05:52,939
+Que é o problemático é que
+
+168
+00:05:52,939 --> 00:05:55,540
+Um dos casos conjugais dele era
+
+169
+00:05:55,540 --> 00:05:57,540
+De uma espinha chinesa.
+
+170
+00:05:59,399 --> 00:05:59,840
+Interessante.
+
+171
+00:06:00,000 --> 00:06:02,579
+Tem esse B.O. aí de ser uma empresa
+
+172
+00:06:04,039 --> 00:06:04,600
+Americana
+
+173
+00:06:04,600 --> 00:06:06,840
+E os Estados Unidos não curtem
+
+174
+00:06:06,840 --> 00:06:08,000
+Muito essa vibe aí dos
+
+175
+00:06:08,879 --> 00:06:10,519
+Espiões chineses por trás da
+
+176
+00:06:10,519 --> 00:06:11,819
+Empresa mais alheosa do mundo
+
+177
+00:06:11,819 --> 00:06:14,519
+É, eles não estão curtindo nada, porque a única coisa
+
+178
+00:06:14,519 --> 00:06:16,180
+Que eu vi em relação a isso foi
+
+179
+00:06:18,459 --> 00:06:19,779
+As regras lá
+
+180
+00:06:19,779 --> 00:06:21,659
+De dificuldade de exportação
+
+181
+00:06:21,659 --> 00:06:23,540
+Que tinha uma lista lá
+
+182
+00:06:23,540 --> 00:06:26,340
+E a China estava lá
+
+183
+00:06:26,340 --> 00:06:27,959
+E tinha o problema dessas
+
+184
+00:06:28,639 --> 00:06:29,199
+Postes
+
+185
+00:06:30,120 --> 00:06:31,159
+Espião chinês
+
+186
+00:06:31,159 --> 00:06:33,500
+Vou ficar acusando também
+
+187
+00:06:33,500 --> 00:06:35,800
+E o Brasil
+
+188
+00:06:35,800 --> 00:06:36,840
+Tá nessa lista
+
+189
+00:06:37,560 --> 00:06:40,079
+Que eu achei bom, porque gamer vagabundo
+
+190
+00:06:40,079 --> 00:06:41,399
+Vai ter que trabalhar ainda mais
+
+191
+00:06:41,399 --> 00:06:44,019
+Pra poder trocar de placa de vídeo
+
+192
+00:06:44,019 --> 00:06:45,120
+Mesmo com promoção
+
+193
+00:06:45,720 --> 00:06:47,019
+De Black Friday
+
+194
+00:06:47,019 --> 00:06:48,540
+Com promoção de Black Friday
+
+195
+00:06:48,540 --> 00:06:51,220
+Por conta disso, eu acho que agora de fato
+
+196
+00:06:51,220 --> 00:06:53,139
+Metade do dobro nunca fez tanto sentido
+
+197
+00:06:53,139 --> 00:06:56,139
+Cara, e tem outro ponto também, que o dobro tá bem alto
+
+198
+00:06:56,879 --> 00:06:58,480
+Deviam fazer Black Friday do dobro
+
+199
+00:07:00,000 --> 00:07:01,519
+Uma ideia econômica aí que
+
+200
+00:07:01,519 --> 00:07:02,300
+Faltando
+
+201
+00:07:02,300 --> 00:07:05,300
+Black Friday do Brother
+
+202
+00:07:05,300 --> 00:07:07,100
+Uma galera ia ficar feliz
+
+203
+00:07:07,100 --> 00:07:08,519
+Tá tendo Black Friday do Real
+
+204
+00:07:08,519 --> 00:07:09,779
+Tá tendo
+
+205
+00:07:11,259 --> 00:07:13,519
+E nem Black Friday é Black Monk
+
+206
+00:07:13,519 --> 00:07:15,899
+O gerente do Real ficou malucado
+
+207
+00:07:15,899 --> 00:07:16,300
+Ficou
+
+208
+00:07:16,300 --> 00:07:18,060
+Tem liquidação
+
+209
+00:07:18,680 --> 00:07:19,800
+Tem liquidação
+
+210
+00:07:19,800 --> 00:07:21,800
+Então ele
+
+211
+00:07:23,579 --> 00:07:25,240
+Tem uma empresa mais
+
+212
+00:07:25,240 --> 00:07:26,199
+Valiosa né
+
+213
+00:07:26,199 --> 00:07:29,419
+Teve que tirar ele por causa desse
+
+214
+00:07:32,180 --> 00:07:34,139
+Por causa do
+
+215
+00:07:35,720 --> 00:07:36,279
+Relacionamento.
+
+216
+00:07:39,019 --> 00:07:40,639
+O problema é que
+
+217
+00:07:40,639 --> 00:07:42,819
+Tinha uma espécie chinesa e você é uma empresa mais valiosa
+
+218
+00:07:42,819 --> 00:07:44,800
+Dos Estados Unidos. Então, necessariamente
+
+219
+00:07:44,800 --> 00:07:46,000
+Vão ter consequências.
+
+220
+00:07:46,379 --> 00:07:48,000
+Teve toda uma questão que ele
+
+221
+00:07:48,000 --> 00:07:49,899
+Saiu ou tiraram ele.
+
+222
+00:07:50,439 --> 00:07:51,800
+Ele falou que queria voltar.
+
+223
+00:07:52,699 --> 00:07:54,759
+Os funcionários parecem que queriam
+
+224
+00:07:54,759 --> 00:07:56,220
+Ele, mas ele não.
+
+225
+00:07:58,180 --> 00:07:59,120
+Normalmente isso tudo
+
+226
+00:08:00,379 --> 00:08:02,379
+Se descontrou falando que
+
+227
+00:08:02,379 --> 00:08:03,519
+Foi um erro grave.
+
+228
+00:08:04,100 --> 00:08:06,519
+Só que ficou confuso pra mim se o erro
+
+229
+00:08:06,519 --> 00:08:06,899
+Foi ter
+
+230
+00:08:08,779 --> 00:08:10,500
+Perdido quase 20 trilhões
+
+231
+00:08:10,500 --> 00:08:12,220
+De dólares nesse lance
+
+232
+00:08:12,220 --> 00:08:14,259
+Ou ter traído a esposa.
+
+233
+00:08:15,240 --> 00:08:15,759
+Ou
+
+234
+00:08:15,759 --> 00:08:19,300
+A reação dele
+
+235
+00:08:19,300 --> 00:08:20,560
+É pedir desculpas.
+
+236
+00:08:20,759 --> 00:08:22,100
+Na verdade tem uma terceira hipótese
+
+237
+00:08:22,100 --> 00:08:23,740
+Que o erro pode ter sido
+
+238
+00:08:23,740 --> 00:08:26,360
+Ter a espinha chinesa como caso.
+
+239
+00:08:26,720 --> 00:08:27,980
+Ou ter descoberto
+
+240
+00:08:27,980 --> 00:08:28,980
+Que se causa
+
+241
+00:08:28,980 --> 00:08:31,879
+Que o erro grave dele foi
+
+242
+00:08:31,879 --> 00:08:33,319
+Permitido para se descoberta
+
+243
+00:08:33,319 --> 00:08:34,279
+É uma possibilidade
+
+244
+00:08:35,599 --> 00:08:37,200
+O cometer o erro grave
+
+245
+00:08:38,139 --> 00:08:39,519
+Fica em aberto
+
+246
+00:08:39,519 --> 00:08:41,940
+Tem um erro grave que ele cometeu
+
+247
+00:08:41,940 --> 00:08:43,960
+No meio disso tudo, tem vários erros graves
+
+248
+00:08:43,960 --> 00:08:45,059
+Tem vários erros graves
+
+249
+00:08:45,059 --> 00:08:46,259
+Um deles ele aparentemente
+
+250
+00:08:46,259 --> 00:08:49,120
+Eu acho humildade dele
+
+251
+00:08:49,120 --> 00:08:50,340
+Falar que foi só um erro grave
+
+252
+00:08:50,860 --> 00:08:54,000
+Às vezes eu acho que ele foi consciente
+
+253
+00:08:54,000 --> 00:08:54,860
+Em admitir que ele
+
+254
+00:08:54,860 --> 00:08:56,860
+Se desculpa por um desses erros
+
+255
+00:08:57,980 --> 00:09:00,319
+Um desses, ele tá muito arrependido.
+
+256
+00:09:00,319 --> 00:09:01,480
+Eu tenho certeza que ele tá arrependido.
+
+257
+00:09:02,000 --> 00:09:03,580
+Todos não. Não.
+
+258
+00:09:03,700 --> 00:09:05,980
+Eu cometi um erro grave.
+
+259
+00:09:07,360 --> 00:09:08,299
+Apesar de ter vários
+
+260
+00:09:08,299 --> 00:09:10,440
+Erros, às vezes ele não considera os outros
+
+261
+00:09:10,440 --> 00:09:11,580
+Graves. Exato.
+
+262
+00:09:11,580 --> 00:09:13,240
+Vários erros, mas um deles foi grave.
+
+263
+00:09:14,000 --> 00:09:16,079
+Mas no meio desse escoque, ele considera
+
+264
+00:09:16,079 --> 00:09:17,519
+A visão dele grave.
+
+265
+00:09:18,539 --> 00:09:19,579
+É difícil. É um mistério.
+
+266
+00:09:19,799 --> 00:09:20,799
+Ele vai ter que perguntar pra ele.
+
+267
+00:09:20,960 --> 00:09:21,639
+Tá de conta.
+
+268
+00:09:23,460 --> 00:09:23,899
+Bom.
+
+269
+00:09:24,620 --> 00:09:25,639
+O que mais teve ali?
+
+270
+00:09:25,639 --> 00:09:27,960
+A Lêmbula. Ah, eu acabei
+
+271
+00:09:27,960 --> 00:09:29,600
+Descobrindo informações interessantes, que
+
+272
+00:09:29,600 --> 00:09:31,759
+Ele tá na empresa já faz tempo
+
+273
+00:09:31,759 --> 00:09:33,319
+Pra caramba, acho que foi, sei lá, uns 30 anos.
+
+274
+00:09:33,840 --> 00:09:35,480
+Não sei, mas ele tá desde o início.
+
+275
+00:09:35,860 --> 00:09:37,759
+E falaram que tiraram ele como se
+
+276
+00:09:37,759 --> 00:09:39,680
+Tivesse... Foi a mesma burrice que
+
+277
+00:09:39,680 --> 00:09:40,579
+Tiraram o Steve Jobs da Apple.
+
+278
+00:09:43,059 --> 00:09:43,460
+Entendi.
+
+279
+00:09:44,200 --> 00:09:45,259
+Sendo que eles só fazem
+
+280
+00:09:45,259 --> 00:09:46,160
+Um bloco de vídeo.
+
+281
+00:09:48,700 --> 00:09:49,740
+É, e não
+
+282
+00:09:49,740 --> 00:09:50,839
+Tem a mesma...
+
+283
+00:09:51,920 --> 00:09:53,639
+Por ser asiático, ele já
+
+284
+00:09:56,220 --> 00:09:59,680
+Porque o Steve Jobs tinha esse muito domingo.
+
+285
+00:10:00,000 --> 00:10:01,120
+Os produtos da Apple, né?
+
+286
+00:10:01,179 --> 00:10:02,700
+Que ele olhava e ele só falava,
+
+287
+00:10:02,720 --> 00:10:04,440
+Donor, Maior, Melhor.
+
+288
+00:10:05,600 --> 00:10:06,720
+E apresentava muito bem.
+
+289
+00:10:07,000 --> 00:10:09,299
+Os PowerPoints do Steve Jobs eram,
+
+290
+00:10:09,440 --> 00:10:11,299
+Que não é PowerPoint, né?
+
+291
+00:10:12,279 --> 00:10:13,940
+O da Apple é o Keynote, né?
+
+292
+00:10:14,419 --> 00:10:17,019
+É o Keynote, mas o Steve Jobs usava o Keynote.
+
+293
+00:10:18,600 --> 00:10:20,360
+Na Apple, eu acho que o PowerPoint era o melhor.
+
+294
+00:10:21,179 --> 00:10:21,679
+Pode ser.
+
+295
+00:10:22,139 --> 00:10:23,960
+Às vezes era uma grande discussão na Apple,
+
+296
+00:10:24,139 --> 00:10:25,259
+Mas por isso ele saiu também.
+
+297
+00:10:25,360 --> 00:10:27,340
+Ele queria fazer PowerPoint
+
+298
+00:10:27,340 --> 00:10:29,500
+E queria um PowerPoint melhor,
+
+299
+00:10:30,000 --> 00:10:32,159
+PowerPoint, e eles lançaram
+
+300
+00:10:32,159 --> 00:10:33,419
+Infelizmente o K-Note.
+
+301
+00:10:34,740 --> 00:10:35,960
+E aí ele
+
+302
+00:10:35,960 --> 00:10:37,259
+Se viu obrigado
+
+303
+00:10:38,120 --> 00:10:39,899
+A... Mandou mensagem pra Microsoft
+
+304
+00:10:39,899 --> 00:10:42,120
+E falou assim, ó, a gente faz uma adaptação
+
+305
+00:10:42,120 --> 00:10:43,100
+Aqui pro Mac.
+
+306
+00:10:43,519 --> 00:10:44,279
+Pelo amor de Deus.
+
+307
+00:10:45,100 --> 00:10:47,779
+Eu fiz um celular melhor,
+
+308
+00:10:47,840 --> 00:10:49,899
+Mas eu não consigo fazer. O único usuário de
+
+309
+00:10:49,899 --> 00:10:51,220
+PowerPoint no Mac era o Steve Jobs.
+
+310
+00:10:51,419 --> 00:10:54,059
+Com certeza. A primeira licença
+
+311
+00:10:54,059 --> 00:10:55,500
+Do pacote Office
+
+312
+00:10:55,500 --> 00:10:57,799
+De um dispositivo
+
+313
+00:10:57,799 --> 00:10:58,779
+Apple deve ter sido
+
+314
+00:11:01,340 --> 00:11:04,659
+Mas o que me chocou nessa notícia foi que
+
+315
+00:11:05,539 --> 00:11:07,620
+Comparando, igualando ele ao Steve Jobs
+
+316
+00:11:07,620 --> 00:11:09,019
+É que ele
+
+317
+00:11:09,879 --> 00:11:13,419
+Era o gerente direto de 12 pessoas
+
+318
+00:11:13,419 --> 00:11:16,240
+Ele era o manager direto de 12 pessoas
+
+319
+00:11:16,240 --> 00:11:19,659
+Ele não tinha um vice
+
+320
+00:11:19,659 --> 00:11:22,600
+Nada, era ele que era a cabeça de tudo
+
+321
+00:11:22,600 --> 00:11:24,700
+Ele gerenciava todo mundo
+
+322
+00:11:24,700 --> 00:11:26,340
+Na verticalzás
+
+323
+00:11:26,340 --> 00:11:29,360
+E o Steve Jobs é muito acostumado a
+
+324
+00:11:30,080 --> 00:11:31,080
+Maltratar as pessoas
+
+325
+00:11:31,080 --> 00:11:34,460
+E fiquei preocupado
+
+326
+00:11:34,460 --> 00:11:36,019
+Com a saúde mental dessa pessoa
+
+327
+00:11:36,019 --> 00:11:38,539
+O senhor J8
+
+328
+00:11:38,539 --> 00:11:42,139
+Porque é muito difícil você humilhar
+
+329
+00:11:42,139 --> 00:11:44,100
+12 ou mais pessoas
+
+330
+00:11:45,080 --> 00:11:45,720
+Simultaneamente
+
+331
+00:11:46,419 --> 00:11:48,059
+No mesmo mês
+
+332
+00:11:48,059 --> 00:11:49,799
+De formas diferentes
+
+333
+00:11:49,799 --> 00:11:51,580
+Você precisa ter muita criatividade
+
+334
+00:11:51,580 --> 00:11:53,919
+Se ele for realmente igual ao Steve Jobs
+
+335
+00:11:53,919 --> 00:11:55,700
+Ou usar muito IA
+
+336
+00:11:55,700 --> 00:11:57,919
+O crédito de IA pra conseguir ter
+
+337
+00:11:59,779 --> 00:12:00,899
+Humilhações constantes ali
+
+338
+00:12:00,899 --> 00:12:02,399
+Diárias pra duas pessoas.
+
+339
+00:12:02,860 --> 00:12:04,899
+Ele devia deixar uma IA feita só pra isso,
+
+340
+00:12:04,919 --> 00:12:06,360
+Marcar uma reunião à parte ali,
+
+341
+00:12:06,440 --> 00:12:09,120
+Pra conseguir escalar esse gerenciamento de pessoas,
+
+342
+00:12:09,279 --> 00:12:11,039
+Porque... Ficar monitorando ali
+
+343
+00:12:11,039 --> 00:12:12,240
+As atividades dessas pessoas,
+
+344
+00:12:12,379 --> 00:12:14,080
+Pra elas já ter um
+
+345
+00:12:14,080 --> 00:12:15,559
+Dasa novo. Exato.
+
+346
+00:12:15,740 --> 00:12:17,019
+Porque gerenciar pessoas é difícil.
+
+347
+00:12:18,560 --> 00:12:20,200
+Essa habilidade de humilhar
+
+348
+00:12:20,200 --> 00:12:22,620
+As pessoas, assim, tem poucas pessoas que a gente conhece
+
+349
+00:12:22,620 --> 00:12:24,500
+Que exercem
+
+350
+00:12:24,500 --> 00:12:25,120
+Tão bem isso.
+
+351
+00:12:25,960 --> 00:12:27,019
+Que a gente conhece.
+
+352
+00:12:27,500 --> 00:12:27,899
+Conhece.
+
+353
+00:12:30,620 --> 00:12:31,200
+Tá bom.
+
+354
+00:12:31,399 --> 00:12:31,799
+Ele
+
+355
+00:12:34,220 --> 00:12:35,019
+Conseguiu, fechou
+
+356
+00:12:35,019 --> 00:12:36,299
+O trimestre.
+
+357
+00:12:36,639 --> 00:12:37,299
+Qual o print work?
+
+358
+00:12:37,740 --> 00:12:38,559
+Qual o print work?
+
+359
+00:12:40,399 --> 00:12:41,200
+E o
+
+360
+00:12:41,680 --> 00:12:42,899
+Alamas tá querendo contratar ele.
+
+361
+00:12:43,899 --> 00:12:44,639
+Tá querendo?
+
+362
+00:12:44,840 --> 00:12:47,319
+O Alamas falou, seria um prazer contratá-lo.
+
+363
+00:12:48,759 --> 00:12:49,519
+É por isso
+
+364
+00:12:49,519 --> 00:12:51,159
+Que ele tá querendo botar pra NB.
+
+365
+00:12:51,259 --> 00:12:51,879
+Eu acho que é isso.
+
+366
+00:12:51,879 --> 00:12:53,139
+Sentiu o mercado
+
+367
+00:12:54,860 --> 00:12:55,799
+Ali, viu?
+
+368
+00:12:56,820 --> 00:12:58,639
+Inclusive, que tem outra notícia aqui
+
+369
+00:12:58,639 --> 00:13:00,279
+Que eu acho que é
+
+370
+00:13:00,279 --> 00:13:01,340
+Que a gente tem que
+
+371
+00:13:01,919 --> 00:13:04,580
+Já entrar, porque esse gancho aí, pô, pelo menos
+
+372
+00:13:04,580 --> 00:13:06,019
+Deus. É, não, não vou.
+
+373
+00:13:06,159 --> 00:13:08,139
+Você pode ler aí, mas
+
+374
+00:13:08,139 --> 00:13:10,319
+Que a descrição é o
+
+375
+00:13:10,319 --> 00:13:12,899
+Carro por assinatura. Carro por assinatura?
+
+376
+00:13:13,159 --> 00:13:13,899
+Carro por assinatura.
+
+377
+00:13:14,100 --> 00:13:15,559
+Carro por assinatura. Cara,
+
+378
+00:13:16,340 --> 00:13:18,580
+Eu vou até entrar aqui na notícia,
+
+379
+00:13:19,319 --> 00:13:20,399
+Mas é 299
+
+380
+00:13:20,399 --> 00:13:21,700
+Dólares por mês, gente.
+
+381
+00:13:21,879 --> 00:13:24,559
+É, e o carro custa 30 mil dólares
+
+382
+00:13:25,460 --> 00:13:26,440
+Certo, você tem que pagar
+
+383
+00:13:26,440 --> 00:13:28,100
+30 mil pelo carro
+
+384
+00:13:28,740 --> 00:13:29,500
+Pelo carro
+
+385
+00:13:29,500 --> 00:13:30,500
+E a assinatura pelo que?
+
+386
+00:13:31,279 --> 00:13:32,399
+Pelo uso do carro
+
+387
+00:13:33,200 --> 00:13:33,720
+Entendi
+
+388
+00:13:34,980 --> 00:13:37,180
+Então, o que eu vi é
+
+389
+00:13:37,180 --> 00:13:38,620
+Viu por cima também
+
+390
+00:13:38,620 --> 00:13:41,759
+É que você compra um carro por 30 mil dólares
+
+391
+00:13:41,759 --> 00:13:42,759
+Tá
+
+392
+00:13:43,419 --> 00:13:44,940
+E ele não tem
+
+393
+00:13:44,940 --> 00:13:47,559
+Não tem volante, não tem pedal de freio
+
+394
+00:13:47,559 --> 00:13:48,980
+Não tem nada, ele é ulteriormente
+
+395
+00:13:49,600 --> 00:13:50,480
+Por software
+
+396
+00:13:51,879 --> 00:13:53,700
+Sair. Tá bom, tá bom. E aí
+
+397
+00:13:53,700 --> 00:13:55,399
+Pra funcionar esse software,
+
+398
+00:13:55,600 --> 00:13:56,919
+Você tem que pagar uma assinatura.
+
+399
+00:13:57,740 --> 00:14:00,000
+E caso ela minimamente
+
+400
+00:14:00,000 --> 00:14:01,700
+Atrase, ah, deu um cartão
+
+401
+00:14:01,700 --> 00:14:03,580
+Recusado ali, alguma
+
+402
+00:14:03,580 --> 00:14:05,440
+Comunicação do banco, o banco
+
+403
+00:14:06,200 --> 00:14:07,059
+Desconectou o cabo ali,
+
+404
+00:14:08,220 --> 00:14:09,919
+Não tá ativa a assinatura,
+
+405
+00:14:09,980 --> 00:14:10,960
+O carro não funcionou.
+
+406
+00:14:12,680 --> 00:14:13,680
+E não tem nem...
+
+407
+00:14:13,680 --> 00:14:15,860
+E assim, acho até bom não funcionar, porque o carro não
+
+408
+00:14:15,860 --> 00:14:16,180
+Teve antes.
+
+409
+00:14:17,420 --> 00:14:19,579
+Então assim, é um bloco de rodas.
+
+410
+00:14:19,579 --> 00:14:21,779
+Pra muita gente isso não tem necessidade
+
+411
+00:14:21,779 --> 00:14:23,700
+É, mas assim
+
+412
+00:14:23,700 --> 00:14:25,440
+Eu achei isso interessante porque
+
+413
+00:14:26,279 --> 00:14:27,680
+É um novo nível
+
+414
+00:14:27,680 --> 00:14:28,960
+De reclamação, porque
+
+415
+00:14:29,559 --> 00:14:31,220
+Mais recentemente quando você era
+
+416
+00:14:31,960 --> 00:14:33,819
+Que não ia ter mais disco físico
+
+417
+00:14:33,819 --> 00:14:35,460
+Pra console, assim
+
+418
+00:14:35,460 --> 00:14:36,799
+Pra videogame, certo
+
+419
+00:14:36,799 --> 00:14:39,879
+O único argumento contrário
+
+420
+00:14:39,879 --> 00:14:41,500
+A isso é que assim, dividido
+
+421
+00:14:41,500 --> 00:14:43,379
+Nas opções, mas esse é o único argumento
+
+422
+00:14:43,379 --> 00:14:45,500
+É que você, a partir
+
+423
+00:14:45,500 --> 00:14:46,279
+De um determinado
+
+424
+00:14:47,159 --> 00:14:49,360
+Consoles antigos que você comprava o jogo, sentia um
+
+425
+00:14:49,579 --> 00:14:53,819
+Se o jogo era seu, você jogava quando você quisesse.
+
+426
+00:14:54,360 --> 00:14:59,200
+Com a perda da mídia física, você não é mais dono do jogo.
+
+427
+00:15:00,000 --> 00:15:11,320
+O que acontece, ocasionalmente, é um jogo que tem players ativos, mas a desenvolvedora de jogo simplesmente decide fechar o servidor e ele não tem mais como jogar aquele jogo.
+
+428
+00:15:11,659 --> 00:15:12,019
+Certo.
+
+429
+00:15:13,000 --> 00:15:22,480
+E aí os players já reclamam de um jogo de, sei lá, de 100 reais, 200 reais, 300, você perder nesse jogo que você pagou por ele.
+
+430
+00:15:22,679 --> 00:15:23,320
+Você pagou por ele.
+
+431
+00:15:23,379 --> 00:15:24,700
+Mas você não é dono dele.
+
+432
+00:15:25,019 --> 00:15:25,480
+Exato.
+
+433
+00:15:25,480 --> 00:15:27,539
+Agora imagina pagar 30 mil dólares
+
+434
+00:15:28,139 --> 00:15:28,639
+Sim
+
+435
+00:15:28,639 --> 00:15:30,639
+E você não ser dono do seu carro
+
+436
+00:15:30,639 --> 00:15:31,960
+Que você pagou 30 mil dólares
+
+437
+00:15:31,960 --> 00:15:33,200
+Cara, e tem um problema
+
+438
+00:15:33,200 --> 00:15:35,440
+Porque às vezes você tava, sei lá
+
+439
+00:15:35,440 --> 00:15:37,200
+Você tava usando um Xbox Live lá
+
+440
+00:15:37,200 --> 00:15:38,279
+E alguém invadiu a tua conta
+
+441
+00:15:38,960 --> 00:15:39,759
+Aconteceu muito
+
+442
+00:15:41,200 --> 00:15:42,779
+Muito fácil, inclusive
+
+443
+00:15:42,779 --> 00:15:44,139
+E aí você perdeu o jogo
+
+444
+00:15:44,139 --> 00:15:46,440
+Agora imagina alguém entrando na conta do Tesla
+
+445
+00:15:46,440 --> 00:15:48,100
+Você perdeu o carro
+
+446
+00:15:50,860 --> 00:15:52,980
+Isso que só dá pra rodar o Tesla
+
+447
+00:15:52,980 --> 00:15:53,639
+Aparentemente
+
+448
+00:15:53,639 --> 00:15:55,120
+Ele por cima também
+
+449
+00:15:56,379 --> 00:15:58,080
+Mas além de você pagar
+
+450
+00:15:58,080 --> 00:15:59,559
+Tem áreas que ele pode andar
+
+451
+00:15:59,559 --> 00:16:01,279
+Ele pode andar em qualquer lugar?
+
+452
+00:16:01,340 --> 00:16:02,340
+Não, tá louco
+
+453
+00:16:02,340 --> 00:16:06,100
+É específico ali, eu li alguma coisa de Texas
+
+454
+00:16:06,100 --> 00:16:06,819
+E Flórida
+
+455
+00:16:06,819 --> 00:16:10,059
+O que eu acho que encarece muito mais
+
+456
+00:16:10,059 --> 00:16:11,399
+O seu coração, porque eles
+
+457
+00:16:11,399 --> 00:16:14,100
+O primeiro lançamento eles vão convidar pessoas
+
+458
+00:16:14,680 --> 00:16:16,259
+Eu acho muito difícil
+
+459
+00:16:16,259 --> 00:16:18,100
+Essa lista ser estrita
+
+460
+00:16:18,100 --> 00:16:19,899
+Ao Texas e a Flórida
+
+461
+00:16:19,899 --> 00:16:22,500
+Ou seja, uma pessoa que quiser o carro
+
+462
+00:16:22,500 --> 00:16:23,720
+Ela tem que se mudar
+
+463
+00:16:23,720 --> 00:16:25,319
+Pra Texas ou pra Flórida
+
+464
+00:16:25,480 --> 00:16:26,279
+Tá bom
+
+465
+00:16:27,680 --> 00:16:29,700
+Se realocar pra deu cá
+
+466
+00:16:29,700 --> 00:16:30,700
+E ainda pagar
+
+467
+00:16:32,059 --> 00:16:33,399
+300 dólares por mês
+
+468
+00:16:33,399 --> 00:16:35,080
+Só pra poder andar no Texas
+
+469
+00:16:35,740 --> 00:16:37,539
+Cara, e 300 dólares
+
+470
+00:16:37,539 --> 00:16:38,659
+Pra você andar no Texas
+
+471
+00:16:39,220 --> 00:16:40,100
+Pra você andar
+
+472
+00:16:40,100 --> 00:16:42,799
+Que nem tu vê que é legal
+
+473
+00:16:42,799 --> 00:16:45,680
+Não faço ideia, não sei se eles consideraram
+
+474
+00:16:45,680 --> 00:16:47,259
+Pesquisa de mercado foi assim
+
+475
+00:16:47,259 --> 00:16:49,279
+É uma área bem restrita
+
+476
+00:16:49,879 --> 00:16:51,399
+Mas acho que é uma moda boa
+
+477
+00:16:51,399 --> 00:16:52,639
+Cara, eu vou te falar
+
+478
+00:16:52,639 --> 00:16:54,940
+Se você tirasse o volante
+
+479
+00:16:56,460 --> 00:16:57,180
+Dos carros
+
+480
+00:16:58,500 --> 00:16:59,740
+Aqui no Ordina
+
+481
+00:17:01,460 --> 00:17:02,639
+Ou terá que ser melhorado?
+
+482
+00:17:03,799 --> 00:17:05,319
+É que aqui a questão
+
+483
+00:17:05,319 --> 00:17:07,059
+Acho que não é tanto o volante, né?
+
+484
+00:17:07,119 --> 00:17:08,819
+É a ausência do uso de seta
+
+485
+00:17:08,819 --> 00:17:10,579
+Que impacta bastante.
+
+486
+00:17:10,980 --> 00:17:13,480
+É que a seta, o pessoal não paga
+
+487
+00:17:13,480 --> 00:17:13,819
+A seta para a estalatura.
+
+488
+00:17:14,799 --> 00:17:16,000
+Se pagar, tem que usar, né?
+
+489
+00:17:16,079 --> 00:17:17,339
+Porque o brasileiro é mais assim, né?
+
+490
+00:17:17,460 --> 00:17:18,660
+Às vezes é uma opção, né?
+
+491
+00:17:18,799 --> 00:17:21,160
+A seta para a estalatura.
+
+492
+00:17:21,480 --> 00:17:23,000
+Quem sabe que não está batendo
+
+493
+00:17:23,000 --> 00:17:26,240
+A mídia física da seta
+
+494
+00:17:26,240 --> 00:17:28,460
+Então a gente acabou deixando essa natura
+
+495
+00:17:28,460 --> 00:17:29,180
+E ninguém paga
+
+496
+00:17:29,180 --> 00:17:31,700
+Ninguém mais quer pagar essa natura e essas coisas
+
+497
+00:17:32,619 --> 00:17:33,819
+Mas cara, é interessante
+
+498
+00:17:33,819 --> 00:17:36,279
+Imagina só, porque ele lançou um outro carro
+
+499
+00:17:36,279 --> 00:17:36,759
+Esse dia atrás
+
+500
+00:17:36,759 --> 00:17:39,099
+É meu sonho
+
+501
+00:17:39,099 --> 00:17:40,400
+Ter esse carro
+
+502
+00:17:41,559 --> 00:17:43,380
+É o carro do Batman
+
+503
+00:17:43,380 --> 00:17:45,119
+Se não fizerem
+
+504
+00:17:45,119 --> 00:17:47,180
+Um filme do Batman
+
+505
+00:17:47,180 --> 00:17:50,299
+Se eu fosse ele, faria o próprio
+
+506
+00:17:50,299 --> 00:17:51,039
+Filme do Batman
+
+507
+00:17:53,000 --> 00:17:53,819
+Não, Neymar
+
+508
+00:17:53,819 --> 00:17:54,940
+Neymar de baixo
+
+509
+00:17:56,980 --> 00:17:58,619
+Usando o carro
+
+510
+00:17:58,619 --> 00:18:00,720
+Inclusive o Neymar
+
+511
+00:18:00,720 --> 00:18:01,460
+Se eu comprar essa carro
+
+512
+00:18:03,420 --> 00:18:03,980
+Pessoalmente
+
+513
+00:18:05,099 --> 00:18:06,819
+Um carro de alto valor
+
+514
+00:18:06,819 --> 00:18:07,440
+Da Tesla
+
+515
+00:18:08,539 --> 00:18:10,099
+Com design da romance
+
+516
+00:18:10,099 --> 00:18:12,759
+Acho que é uma boa oportunidade
+
+517
+00:18:12,759 --> 00:18:13,420
+De sonegação
+
+518
+00:18:15,259 --> 00:18:16,960
+E disponibilização do bate
+
+519
+00:18:16,960 --> 00:18:17,500
+No wheelie
+
+520
+00:18:18,960 --> 00:18:20,319
+Usado no filme do Bart
+
+521
+00:18:20,319 --> 00:18:21,880
+Usado no filme do Bart
+
+522
+00:18:23,059 --> 00:18:25,119
+Bate, cara, você joga o preço lá
+
+523
+00:18:25,119 --> 00:18:26,880
+Pra altura, é um trilhão de dólares, cara
+
+524
+00:18:26,880 --> 00:18:28,299
+Cara, e o Neymar seria o Batman
+
+525
+00:18:28,299 --> 00:18:30,599
+O Neymar seria o Batman, facilmente
+
+526
+00:18:30,599 --> 00:18:32,559
+No lugar do Robert Pattinson
+
+527
+00:18:32,559 --> 00:18:34,599
+O Neymar ele faz qualquer coisa, bem que não seja
+
+528
+00:18:34,599 --> 00:18:36,960
+Jogar futebol e ser fiel
+
+529
+00:18:36,960 --> 00:18:37,440
+Aparentemente
+
+530
+00:18:39,700 --> 00:18:40,900
+Nesse sentido ele poderia
+
+531
+00:18:40,900 --> 00:18:42,339
+Virar o CEO da Nvidia
+
+532
+00:18:42,339 --> 00:18:44,099
+Tá aberto, sabe
+
+533
+00:18:44,099 --> 00:18:45,259
+Essa posição
+
+534
+00:18:47,619 --> 00:18:48,500
+Aqui inclusive
+
+535
+00:18:48,500 --> 00:18:50,900
+Não sei como tá o Santos que tá jogando aí agora
+
+536
+00:18:50,900 --> 00:18:51,480
+Mas enfim
+
+537
+00:18:53,000 --> 00:18:54,559
+Ele não me parece no melhor face dele.
+
+538
+00:18:54,740 --> 00:18:56,440
+Eu acho que um trap de CEO da
+
+539
+00:18:57,359 --> 00:18:59,200
+Nvidia é uma boa pedida
+
+540
+00:18:59,200 --> 00:19:00,680
+Para ele. O conselho diz que não
+
+541
+00:19:00,680 --> 00:19:02,960
+Recontrata a Luan e não responde
+
+542
+00:19:02,960 --> 00:19:04,599
+Perguntas sobre a saída. E busca
+
+543
+00:19:05,139 --> 00:19:06,819
+Por novo CEO de forma acelerada.
+
+544
+00:19:08,099 --> 00:19:09,200
+Nem mais acelerado.
+
+545
+00:19:09,299 --> 00:19:10,400
+Nem mais acelerado.
+
+546
+00:19:10,480 --> 00:19:11,960
+Se deixar ele correndo ali...
+
+547
+00:19:11,960 --> 00:19:14,319
+Ele pode ser acelerado numa reta.
+
+548
+00:19:15,000 --> 00:19:15,400
+Mas...
+
+549
+00:19:15,400 --> 00:19:17,960
+Na diagonal? Na diagonal ali,
+
+550
+00:19:18,039 --> 00:19:19,619
+Às vezes, cadê o outro lado?
+
+551
+00:19:19,839 --> 00:19:22,039
+Encontrando caminhos ali, que talvez não é o caminho que a Nvidia
+
+552
+00:19:23,000 --> 00:19:24,400
+E se precisar derivar o Trump também.
+
+553
+00:19:24,980 --> 00:19:27,099
+É, eu acho que o Neymar tem as qualidades
+
+554
+00:19:27,099 --> 00:19:28,519
+Pra entrar nesse cargo aí.
+
+555
+00:19:28,619 --> 00:19:29,180
+Ele entra fácil.
+
+556
+00:19:30,820 --> 00:19:32,519
+Mas o que eu ia falar é,
+
+557
+00:19:32,639 --> 00:19:34,160
+Aquele carro do Batman que ele viu,
+
+558
+00:19:35,180 --> 00:19:36,639
+Que era o carro do Batman.
+
+559
+00:19:36,700 --> 00:19:38,460
+O carro do Batman agora é tipo...
+
+560
+00:19:38,960 --> 00:19:40,000
+Não é nem...
+
+561
+00:19:40,000 --> 00:19:41,460
+Nem entra mais no jogo.
+
+562
+00:19:41,599 --> 00:19:43,039
+Só não tem um som melhor.
+
+563
+00:19:43,559 --> 00:19:45,400
+Falando nisso, porque o som do Batmóvel,
+
+564
+00:19:46,480 --> 00:19:48,339
+Do Robert Pattinson, inclusive, né?
+
+565
+00:19:48,400 --> 00:19:48,759
+Óbvio.
+
+566
+00:19:48,839 --> 00:19:49,220
+Certo.
+
+567
+00:19:50,860 --> 00:19:52,279
+No cinema é muito interessante.
+
+568
+00:19:53,000 --> 00:19:54,900
+Que inclusive é a única, uma das poucas partes
+
+569
+00:19:54,900 --> 00:19:56,440
+Boas daquele film na WebZero.
+
+570
+00:19:57,079 --> 00:19:58,860
+É difícil achar uma parte boa aqui.
+
+571
+00:20:00,000 --> 00:20:01,660
+Eu acho que ele...
+
+572
+00:20:02,240 --> 00:20:06,119
+Aquele filme é muito bom visualmente, na minha visão, na minha visão anterior,
+
+573
+00:20:06,859 --> 00:20:08,200
+Mas eu odeio batera.
+
+574
+00:20:08,259 --> 00:20:09,740
+Eu acho que a história é da...
+
+575
+00:20:09,740 --> 00:20:12,180
+Ele é bom visualmente, mas se você visualizar ele, fica ruim.
+
+576
+00:20:13,180 --> 00:20:14,799
+É, então, é que se ele...
+
+577
+00:20:15,400 --> 00:20:16,519
+É que visualmente...
+
+578
+00:20:16,519 --> 00:20:17,319
+De olho fechado?
+
+579
+00:20:18,779 --> 00:20:21,200
+Não, eu acho que de olho aberto, eu acho que ele tem uma estética,
+
+580
+00:20:21,240 --> 00:20:24,819
+A coisa de mistura, tem uma estética que me agrada, sim, mas...
+
+581
+00:20:25,220 --> 00:20:28,200
+Se fosse, tipo, se pegassem os cortes dali,
+
+582
+00:20:30,579 --> 00:20:32,640
+E edita como se fosse um momento
+
+583
+00:20:32,640 --> 00:20:34,279
+Ali de, tipo,
+
+584
+00:20:34,299 --> 00:20:35,319
+MV, tá ligado?
+
+585
+00:20:35,880 --> 00:20:38,400
+Bota outra música por cima, a história nem
+
+586
+00:20:38,400 --> 00:20:40,599
+Importa, sabe? Só uns momentos dele ali
+
+587
+00:20:40,599 --> 00:20:42,440
+É muito melhor que o filme,
+
+588
+00:20:42,460 --> 00:20:44,079
+Porque o filme é visualmente bom, só que
+
+589
+00:20:44,700 --> 00:20:46,319
+Quando as pessoas começam a falar,
+
+590
+00:20:46,359 --> 00:20:48,599
+Quando a história, suposta história
+
+591
+00:20:48,599 --> 00:20:50,420
+Que tem naquele filme ali, começa a se desenvolver,
+
+592
+00:20:51,019 --> 00:20:52,240
+Aí tira um pouco do
+
+593
+00:20:52,720 --> 00:20:54,180
+Brilhantismo ali. Certo.
+
+594
+00:20:54,359 --> 00:20:55,880
+Então, qualquer música ali do
+
+595
+00:20:56,339 --> 00:20:57,460
+Paramore, Linkin Park,
+
+596
+00:20:57,460 --> 00:21:00,079
+Uma pausa só pra ouvir o ronco do
+
+597
+00:21:00,079 --> 00:21:02,259
+Batmóvel e já retomar
+
+598
+00:21:02,259 --> 00:21:03,980
+Pra uma música
+
+599
+00:21:03,980 --> 00:21:06,099
+Em cortes aleatórios
+
+600
+00:21:06,099 --> 00:21:07,039
+Do filme ali já
+
+601
+00:21:07,640 --> 00:21:08,680
+Pra mim...
+
+602
+00:21:08,680 --> 00:21:10,779
+Você pode colocar o próximo Rock B vs. Garra
+
+603
+00:21:10,779 --> 00:21:12,140
+É, bota só
+
+604
+00:21:12,140 --> 00:21:14,880
+Não cabe ali no filme
+
+605
+00:21:15,799 --> 00:21:16,839
+Mas o...
+
+606
+00:21:17,619 --> 00:21:19,119
+Eu até me perdi no assunto aqui
+
+607
+00:21:19,119 --> 00:21:21,279
+É, a gente tava falando do Tesla
+
+608
+00:21:22,119 --> 00:21:22,640
+Certo
+
+609
+00:21:23,160 --> 00:21:23,680
+Inclusive
+
+610
+00:21:23,680 --> 00:21:29,720
+Ah, inclusive o carro do Batman não ser elétrico também é uma parada que me pega.
+
+611
+00:21:30,079 --> 00:21:31,640
+Por que o carro do Batman não é elétrico?
+
+612
+00:21:33,319 --> 00:21:33,720
+Claro.
+
+613
+00:21:34,440 --> 00:21:36,599
+Bom, o próximo Batmóvel vai ter que ser elétrico.
+
+614
+00:21:37,140 --> 00:21:39,619
+O do Batman do futuro será que é elétrico? Não é.
+
+615
+00:21:41,740 --> 00:21:44,019
+Outros Batmóveis tem que ter uma turbina atrás, né?
+
+616
+00:21:45,579 --> 00:21:51,079
+É meio que parte da estética do Batmóvel, tem que ser preto e tem que ter uma turbina.
+
+617
+00:21:51,079 --> 00:21:53,720
+Todos os Batmóveis que eu tenho, pelo menos uma
+
+618
+00:21:53,720 --> 00:21:55,140
+Eu acho que não vai ter mais Batmóvel
+
+619
+00:21:55,140 --> 00:21:57,799
+É, Batmóvel elétrico
+
+620
+00:21:57,799 --> 00:21:59,539
+Eu não sei se tem muito apelo aí
+
+621
+00:21:59,539 --> 00:22:01,740
+Mas se pegar aquele Tesla, vamos imaginar
+
+622
+00:22:01,740 --> 00:22:02,640
+Que ele colocava na situação
+
+623
+00:22:03,599 --> 00:22:05,400
+Aquele Tesla tá andando
+
+624
+00:22:06,099 --> 00:22:07,440
+E é por algum motivo, você precisa
+
+625
+00:22:07,440 --> 00:22:08,740
+Subir no prédio
+
+626
+00:22:09,900 --> 00:22:10,339
+Certo
+
+627
+00:22:12,160 --> 00:22:13,680
+E a tua conta bancária
+
+628
+00:22:13,680 --> 00:22:14,960
+Bloqueou, a hora
+
+629
+00:22:16,819 --> 00:22:19,860
+Você tá no meio da subida
+
+630
+00:22:19,860 --> 00:22:20,680
+No prédio, não tem trabalho
+
+631
+00:22:22,440 --> 00:22:23,559
+Quer dar a volta
+
+632
+00:22:23,559 --> 00:22:25,500
+Ao invés de atravessar
+
+633
+00:22:25,940 --> 00:22:27,200
+Fazer um contorno
+
+634
+00:22:27,200 --> 00:22:29,380
+Na marginal
+
+635
+00:22:30,119 --> 00:22:31,139
+Passa a pessoa no prédio
+
+636
+00:22:32,079 --> 00:22:33,000
+Acabou a sala toda
+
+637
+00:22:33,000 --> 00:22:35,460
+De direto pro chão
+
+638
+00:22:36,660 --> 00:22:37,779
+Hoje não vai te parar no ar
+
+639
+00:22:37,779 --> 00:22:39,779
+O problema
+
+640
+00:22:39,779 --> 00:22:41,860
+É você ficar parado no prédio
+
+641
+00:22:42,539 --> 00:22:43,559
+Que imagina você tá aqui
+
+642
+00:22:43,559 --> 00:22:44,279
+Tranquilamente
+
+643
+00:22:45,720 --> 00:22:47,200
+Passa um carro na tua janela
+
+644
+00:22:47,779 --> 00:22:48,519
+E não sai
+
+645
+00:22:51,099 --> 00:22:51,880
+É, totalmente.
+
+646
+00:22:52,639 --> 00:22:55,599
+E isso é um problema que a urbanização não está preparada para isso.
+
+647
+00:22:56,019 --> 00:23:00,660
+É, eu acho que assim, não sei como é o fluxo de trânsito no Texas e na Flórida,
+
+648
+00:23:01,359 --> 00:23:08,960
+Mas acho que vai ter umas histórias aí para a vez de um Tesla parado no meio, abandonado.
+
+649
+00:23:09,319 --> 00:23:15,000
+Eu espero que esse outro Tesla não seja a produção a tempo, se não vai ser popular.
+
+650
+00:23:16,000 --> 00:23:18,380
+Bom, às vezes é uma nova vertente.
+
+651
+00:23:18,380 --> 00:23:21,339
+Mas resolve muitos outros problemas, né?
+
+652
+00:23:21,559 --> 00:23:23,860
+Principalmente relacionados à rua,
+
+653
+00:23:25,400 --> 00:23:25,920
+Asfalto.
+
+654
+00:23:26,680 --> 00:23:30,460
+Você não precisa medir a falta pra ele ir a qualquer lugar.
+
+655
+00:23:31,000 --> 00:23:32,599
+Você não precisa medir nada, não.
+
+656
+00:23:32,740 --> 00:23:33,860
+Ele não tem longe.
+
+657
+00:23:35,960 --> 00:23:36,480
+Certo.
+
+658
+00:23:37,319 --> 00:23:39,339
+Você deixa ele ir, né?
+
+659
+00:23:39,420 --> 00:23:40,740
+Os carros conversando.
+
+660
+00:23:41,319 --> 00:23:42,380
+Precisa medir semar.
+
+661
+00:23:43,440 --> 00:23:45,000
+Precisa medir faixa pedestre.
+
+662
+00:23:45,000 --> 00:23:47,639
+Deixa eles, os carros
+
+663
+00:23:47,639 --> 00:23:48,319
+Se comunicando
+
+664
+00:23:48,319 --> 00:23:51,700
+E eles vão para nós
+
+665
+00:23:51,700 --> 00:23:53,059
+Isso aqui
+
+666
+00:23:53,059 --> 00:23:55,079
+É uma televisão menor
+
+667
+00:23:55,079 --> 00:23:56,420
+E o
+
+668
+00:23:56,420 --> 00:23:57,860
+Aqui no sistema
+
+669
+00:23:57,860 --> 00:23:59,940
+Tem um design bem mais
+
+670
+00:23:59,940 --> 00:24:01,700
+Muito bom
+
+671
+00:24:03,539 --> 00:24:04,259
+É
+
+672
+00:24:05,240 --> 00:24:07,119
+Bom, tem outro aqui
+
+673
+00:24:07,119 --> 00:24:08,599
+Que é do
+
+674
+00:24:08,599 --> 00:24:10,960
+Um ataque hacker, mais um né
+
+675
+00:24:10,960 --> 00:24:12,019
+Mais um
+
+676
+00:24:13,079 --> 00:24:15,160
+Tem a Tuck Hacker agora toda hora
+
+677
+00:24:15,160 --> 00:24:17,539
+Daqui a pouco vão
+
+678
+00:24:17,539 --> 00:24:19,099
+É por isso que eu falo
+
+679
+00:24:19,099 --> 00:24:20,779
+Vão invadir esse tempo
+
+680
+00:24:20,779 --> 00:24:23,380
+Vai ter gente que vai
+
+681
+00:24:23,380 --> 00:24:25,079
+Perder o carro, vai apagar o carro
+
+682
+00:24:26,240 --> 00:24:28,119
+E vai perder a sanatura do carro
+
+683
+00:24:29,900 --> 00:24:31,500
+Mas injetaram agora
+
+684
+00:24:31,500 --> 00:24:32,779
+Javascript malicioso
+
+685
+00:24:33,819 --> 00:24:35,299
+Em algumas ferramentas
+
+686
+00:24:35,299 --> 00:24:37,559
+E afetou a BDC
+
+687
+00:24:37,559 --> 00:24:40,079
+O HSBC
+
+688
+00:24:42,019 --> 00:24:42,920
+E que é?
+
+689
+00:24:43,380 --> 00:24:44,299
+Diferença.
+
+690
+00:24:45,839 --> 00:24:48,200
+Eu achei uma descrição muito boa nesse link,
+
+691
+00:24:48,240 --> 00:24:52,420
+Porque estava lá descrito que o objetivo desse ataque
+
+692
+00:24:52,420 --> 00:24:59,380
+Era roubar dados financeiros e invadir dispositivos Apple.
+
+693
+00:25:00,000 --> 00:25:14,779
+Ou seja, eles consideram no mesmo nível conseguir uma massa de dados financeiro muito grande, conseguir muito dinheiro, mas também esse mesmo esforço vale para simplesmente provar que a Apple está errada e falar que é segura.
+
+694
+00:25:16,440 --> 00:25:17,039
+Também.
+
+695
+00:25:17,779 --> 00:25:28,380
+O que provar a Apple errada, acho que é o que se dá muito esforço para esse resultado, que a Apple atualmente constantemente se prova errada sozinha.
+
+696
+00:25:30,000 --> 00:25:31,940
+Alguns lançamentos aí questionáveis, né?
+
+697
+00:25:32,079 --> 00:25:32,779
+Tem alguns.
+
+698
+00:25:32,839 --> 00:25:35,440
+Então acho que fazer um ataque simplesmente
+
+699
+00:25:35,440 --> 00:25:36,720
+Pra provar que a Apple
+
+700
+00:25:37,319 --> 00:25:39,900
+Tá errada em algum ponto, eu acho que é muito esforço
+
+701
+00:25:39,900 --> 00:25:40,740
+Talvez pra pro resultado.
+
+702
+00:25:41,200 --> 00:25:43,700
+A Apple tem lançamentos questionáveis
+
+703
+00:25:43,700 --> 00:25:45,140
+Agora, realmente.
+
+704
+00:25:45,640 --> 00:25:47,480
+Mas esse não entrou na pauta dessa
+
+705
+00:25:48,519 --> 00:25:49,700
+Semana. Que nem entrou
+
+706
+00:25:49,700 --> 00:25:50,859
+Na pauta também
+
+707
+00:25:51,579 --> 00:25:53,539
+Foi esse rolê aí
+
+708
+00:25:53,539 --> 00:25:54,980
+Do Apagão Mundial de 17.
+
+709
+00:25:56,680 --> 00:25:57,720
+Que eu não sei se
+
+710
+00:25:57,720 --> 00:25:58,480
+Você tá sabendo.
+
+711
+00:26:02,119 --> 00:26:03,779
+Até parece que você não tem
+
+712
+00:26:03,779 --> 00:26:04,119
+Reticência
+
+713
+00:26:04,119 --> 00:26:06,579
+E não vê notícia
+
+714
+00:26:06,579 --> 00:26:08,819
+Mas aparentemente
+
+715
+00:26:08,819 --> 00:26:11,519
+Estão se preparando para apagar o mundial
+
+716
+00:26:11,519 --> 00:26:12,940
+Que ia ter no dia 17
+
+717
+00:26:13,579 --> 00:26:15,160
+Que inundavelmente vai acontecer
+
+718
+00:26:15,160 --> 00:26:16,400
+Hoje é dia de sué
+
+719
+00:26:17,140 --> 00:26:18,440
+Hoje é dia de sué
+
+720
+00:26:19,279 --> 00:26:19,839
+Certo?
+
+721
+00:26:20,019 --> 00:26:20,500
+É
+
+722
+00:26:21,380 --> 00:26:22,299
+A internet
+
+723
+00:26:23,599 --> 00:26:24,720
+Estava ali
+
+724
+00:26:24,720 --> 00:26:27,180
+Com mais uma loucura
+
+725
+00:26:27,180 --> 00:26:29,460
+Então, essa que é a parte que me pega
+
+726
+00:26:30,000 --> 00:26:31,759
+Porque juntaram
+
+727
+00:26:31,759 --> 00:26:33,460
+As teorias
+
+728
+00:26:33,460 --> 00:26:35,619
+Das conspirações
+
+729
+00:26:35,619 --> 00:26:36,619
+Que apareceram.
+
+730
+00:26:37,980 --> 00:26:39,400
+Conspirações não falam o que a gente fala.
+
+731
+00:26:39,579 --> 00:26:39,900
+É difícil.
+
+732
+00:26:40,339 --> 00:26:42,700
+É no Português Plus Pro Max.
+
+733
+00:26:42,859 --> 00:26:43,980
+No início da alcoabetização.
+
+734
+00:26:45,500 --> 00:26:47,279
+As conspirações que apareceram
+
+735
+00:26:47,279 --> 00:26:48,079
+Estavam relacionadas ao
+
+736
+00:26:48,980 --> 00:26:50,299
+Episódio dos Simpsons.
+
+737
+00:26:51,000 --> 00:26:52,640
+Que já começa bem.
+
+738
+00:26:53,140 --> 00:26:53,740
+Maggie.
+
+739
+00:26:55,940 --> 00:26:57,140
+A irmã.
+
+740
+00:26:58,480 --> 00:26:59,640
+No barbezinho.
+
+741
+00:27:00,000 --> 00:27:00,619
+Com a Lisa
+
+742
+00:27:00,619 --> 00:27:03,119
+A Lisa do futuro
+
+743
+00:27:03,119 --> 00:27:04,680
+Com a Lisa do futuro
+
+744
+00:27:04,680 --> 00:27:06,700
+Ela vê
+
+745
+00:27:08,160 --> 00:27:10,059
+Tá tendo um almoço familiar
+
+746
+00:27:10,059 --> 00:27:12,059
+Ela tá no futuro e ela relembra
+
+747
+00:27:12,059 --> 00:27:13,980
+De um apagão que teve lá
+
+748
+00:27:13,980 --> 00:27:15,759
+E tal, deu uma rolê
+
+749
+00:27:15,759 --> 00:27:17,740
+No dia 17 de novembro
+
+750
+00:27:17,740 --> 00:27:19,480
+E nesse mesmo dia
+
+751
+00:27:20,680 --> 00:27:21,599
+Esse ano
+
+752
+00:27:21,599 --> 00:27:23,700
+Porque no episódio 5 não fala não, né?
+
+753
+00:27:23,700 --> 00:27:24,279
+Em 2026
+
+754
+00:27:24,279 --> 00:27:27,299
+O que já enfraquece bem a teoria
+
+755
+00:27:27,299 --> 00:27:28,440
+Já enfraquece
+
+756
+00:27:30,000 --> 00:27:31,920
+Dia tem um alerta
+
+757
+00:27:31,920 --> 00:27:32,500
+No
+
+758
+00:27:33,980 --> 00:27:35,500
+Instituto dos Estados Unidos, fez
+
+759
+00:27:35,500 --> 00:27:38,299
+Uma programação de um alerta
+
+760
+00:27:39,619 --> 00:27:40,139
+Pra
+
+761
+00:27:41,579 --> 00:27:43,099
+Uma parada lá de
+
+762
+00:27:43,099 --> 00:27:44,519
+Tipo, de
+
+763
+00:27:45,960 --> 00:27:47,759
+Comunicação encerrada e tal.
+
+764
+00:27:49,180 --> 00:27:49,700
+Perdendo
+
+765
+00:27:49,700 --> 00:27:51,200
+Toda a credibilidade aqui, né?
+
+766
+00:27:51,279 --> 00:27:53,180
+Falando desse jeito. Mas o...
+
+767
+00:27:54,000 --> 00:27:56,000
+A parada é, ia ter um programa nos Estados Unidos
+
+768
+00:27:56,980 --> 00:27:57,860
+Que ia
+
+769
+00:27:57,860 --> 00:27:59,900
+Fazer, mas é só
+
+770
+00:28:01,000 --> 00:28:02,779
+Na alerta e tal, mas eu sou um técnico, na alerta de
+
+771
+00:28:02,779 --> 00:28:03,799
+Comunicação, umas paradas
+
+772
+00:28:03,799 --> 00:28:06,700
+Que tava programado publicamente pro dia 17
+
+773
+00:28:06,700 --> 00:28:09,000
+E aí juntaram essas duas informações e falaram
+
+774
+00:28:09,000 --> 00:28:10,440
+Tá, esse dia vai acabar o tempo
+
+775
+00:28:11,160 --> 00:28:12,940
+E aí pegaram, começaram a falar assim
+
+776
+00:28:12,940 --> 00:28:13,579
+Não, porque a
+
+777
+00:28:14,559 --> 00:28:17,000
+No Brasil, tão falando pra gente fazer
+
+778
+00:28:17,000 --> 00:28:18,860
+Estoque pra 72 horas
+
+779
+00:28:18,860 --> 00:28:21,099
+E na
+
+780
+00:28:21,099 --> 00:28:22,460
+Na Europa também
+
+781
+00:28:23,599 --> 00:28:24,059
+Recentemente
+
+782
+00:28:24,980 --> 00:28:27,019
+E aí virou essa loucura aí
+
+783
+00:28:27,980 --> 00:28:28,900
+Que eu
+
+784
+00:28:28,900 --> 00:28:30,740
+Eu não vivenciei,
+
+785
+00:28:30,740 --> 00:28:32,920
+Porque eu não sei de nenhuma pessoa ao meu redor
+
+786
+00:28:32,920 --> 00:28:34,279
+Que estava acreditando nisso.
+
+787
+00:28:34,980 --> 00:28:36,700
+Mas para as pessoas que acreditaram,
+
+788
+00:28:36,700 --> 00:28:38,579
+O que me deixou
+
+789
+00:28:39,720 --> 00:28:40,240
+Assim,
+
+790
+00:28:41,559 --> 00:28:42,599
+Com menos
+
+791
+00:28:44,180 --> 00:28:45,220
+Menos medo
+
+792
+00:28:45,220 --> 00:28:47,240
+É que
+
+793
+00:28:48,619 --> 00:28:49,740
+Foi o episódio
+
+794
+00:28:49,740 --> 00:28:50,579
+Do Sim, Fonfon.
+
+795
+00:28:51,019 --> 00:28:53,200
+E assim, sem querer
+
+796
+00:28:53,200 --> 00:28:55,700
+Tirar a credibilidade
+
+797
+00:28:55,700 --> 00:28:57,460
+Do Sim, que acertaram muitas coisas,
+
+798
+00:28:58,900 --> 00:29:01,680
+Os maias tentavam, pelo menos o Fiddleman não conseguia
+
+799
+00:29:01,680 --> 00:29:03,079
+Não conseguia, erraram bastante
+
+800
+00:29:03,079 --> 00:29:05,980
+Muito mais difícil de acertar o Fiddleman
+
+801
+00:29:05,980 --> 00:29:06,819
+Perfeito
+
+802
+00:29:06,819 --> 00:29:08,059
+Muita gente já tentou
+
+803
+00:29:10,400 --> 00:29:11,539
+Mas é isso
+
+804
+00:29:11,539 --> 00:29:13,500
+Algo mais de tecnologia ou podemos entrar
+
+805
+00:29:13,500 --> 00:29:15,000
+Pra design antes de
+
+806
+00:29:15,680 --> 00:29:17,139
+Entrar nas pautas
+
+807
+00:29:17,139 --> 00:29:18,319
+IPO da Tropic
+
+808
+00:29:19,599 --> 00:29:21,299
+É, muito dinheiro
+
+809
+00:29:22,240 --> 00:29:22,920
+Esperado
+
+810
+00:29:22,920 --> 00:29:25,420
+Mais um pouquinho
+
+811
+00:29:25,420 --> 00:29:26,759
+Pra bolha de AI explodir
+
+812
+00:29:28,679 --> 00:29:30,099
+Nvidia comprou a Hugging Face
+
+813
+00:29:30,099 --> 00:29:31,000
+Servi
+
+814
+00:29:31,000 --> 00:29:34,900
+A CEO interina
+
+815
+00:29:34,900 --> 00:29:35,680
+Da Hugging Face
+
+816
+00:29:35,680 --> 00:29:37,299
+Não teve apoio aí a Berk
+
+817
+00:29:37,299 --> 00:29:39,700
+Porque a Hugging Face é uma parada de
+
+818
+00:29:39,700 --> 00:29:41,200
+Ir ao research
+
+819
+00:29:41,200 --> 00:29:43,460
+E aí
+
+820
+00:29:45,099 --> 00:29:46,299
+Me surpreende
+
+821
+00:29:46,299 --> 00:29:47,860
+Ter algum posicionamento da CEO
+
+822
+00:29:49,000 --> 00:29:50,539
+Quem sabe ela está aspirando
+
+823
+00:29:50,539 --> 00:29:51,799
+A virar CEO
+
+824
+00:29:52,659 --> 00:29:54,160
+Tem uma cadeira
+
+825
+00:29:54,160 --> 00:29:55,440
+Tem uma cadeira sobrando
+
+826
+00:29:56,759 --> 00:29:58,339
+Com o Neymar, aparentemente, mas
+
+827
+00:29:58,339 --> 00:29:59,619
+Boa sorte aí.
+
+828
+00:30:00,000 --> 00:30:00,380
+Dá pra tentar.
+
+829
+00:30:01,460 --> 00:30:04,680
+Fijinha do Neymar ali com foco, Neymar com foco.
+
+830
+00:30:04,880 --> 00:30:08,559
+A gente tem que ver se ela consegue encaixar essa candidatura aí,
+
+831
+00:30:08,660 --> 00:30:10,359
+No aniversário da Neymar.
+
+832
+00:30:11,279 --> 00:30:11,980
+Tem que ser.
+
+833
+00:30:12,000 --> 00:30:13,779
+O Carnaval, a entrevista, né?
+
+834
+00:30:13,799 --> 00:30:16,559
+Com a entrevista dele pro Carnaval ali.
+
+835
+00:30:16,799 --> 00:30:17,519
+Aí, né?
+
+836
+00:30:17,700 --> 00:30:20,559
+O aniversário do Nuno de Lourdes.
+
+837
+00:30:21,599 --> 00:30:23,079
+E tem o GTA 6.
+
+838
+00:30:23,779 --> 00:30:27,279
+O GTA 6, dá pra deixar mais pro final ali?
+
+839
+00:30:27,279 --> 00:30:30,299
+Que vai ter mais DTSs, acho que...
+
+840
+00:30:31,160 --> 00:30:33,059
+Que inclusive eu vou ter que fazer isso
+
+841
+00:30:33,059 --> 00:30:35,700
+Na atualização, mas depois a gente coordena
+
+842
+00:30:35,700 --> 00:30:36,220
+Para isso.
+
+843
+00:30:36,619 --> 00:30:38,680
+Tá bom. Agora, design.
+
+844
+00:30:38,960 --> 00:30:41,480
+Design. Design teve algumas coisas
+
+845
+00:30:41,480 --> 00:30:42,539
+Interessantes ali
+
+846
+00:30:43,519 --> 00:30:45,019
+Que eu mantive.
+
+847
+00:30:45,019 --> 00:30:46,920
+A primeira foi o uso de
+
+848
+00:30:47,559 --> 00:30:49,319
+Lobos virtuais na Inetial.
+
+849
+00:30:49,960 --> 00:30:50,920
+Lobos virtuais.
+
+850
+00:30:51,019 --> 00:30:52,359
+Exato, que é a lista de rock.
+
+851
+00:30:54,039 --> 00:30:55,720
+Aparentemente, no gelo
+
+852
+00:30:55,720 --> 00:30:56,559
+Tem a arte...
+
+853
+00:30:57,279 --> 00:30:59,079
+Do time da casa, né?
+
+854
+00:30:59,339 --> 00:31:00,839
+Certos, ali embaixo, né?
+
+855
+00:31:00,880 --> 00:31:03,019
+Quando ela notifica, no jogo quando ela não se consegue
+
+856
+00:31:03,019 --> 00:31:04,980
+Ver a lua. E aí
+
+857
+00:31:04,980 --> 00:31:06,819
+A liga resolveu
+
+858
+00:31:07,880 --> 00:31:08,920
+Deixar esse
+
+859
+00:31:08,920 --> 00:31:11,180
+Logo lá, mas
+
+860
+00:31:11,180 --> 00:31:13,240
+Na transmissão substituir
+
+861
+00:31:13,839 --> 00:31:14,359
+Por
+
+862
+00:31:14,359 --> 00:31:17,099
+O logo da NHL ou uma logo de uma
+
+863
+00:31:17,099 --> 00:31:19,299
+Campanha lá específica, porque todo ano
+
+864
+00:31:19,299 --> 00:31:21,019
+Parece que as ligas
+
+865
+00:31:21,019 --> 00:31:23,259
+Americanas adotam alguma causa
+
+866
+00:31:23,259 --> 00:31:25,259
+E aí dão uma campanha
+
+867
+00:31:25,259 --> 00:31:27,160
+Uma cauda específica e tal, e a Natalia
+
+868
+00:31:27,160 --> 00:31:29,579
+Deve ter a dela, e ele tava substituindo
+
+869
+00:31:29,579 --> 00:31:30,240
+De alguns jogos.
+
+870
+00:31:30,779 --> 00:31:33,400
+E o problema é esse, o problema é que se você
+
+871
+00:31:33,400 --> 00:31:35,400
+Ver, dá pra pegar
+
+872
+00:31:35,400 --> 00:31:36,880
+Uma imagem depois, mas se você ver
+
+873
+00:31:36,880 --> 00:31:39,200
+Como que tá, parece
+
+874
+00:31:39,200 --> 00:31:41,140
+Que foi recortado no Movie Maker,
+
+875
+00:31:41,259 --> 00:31:43,119
+Porque quando eles passam por cima,
+
+876
+00:31:43,660 --> 00:31:45,559
+Não tem tratamento
+
+877
+00:31:45,559 --> 00:31:46,619
+Nenhum, não tem...
+
+878
+00:31:47,160 --> 00:31:49,359
+Então, assim, enquanto ninguém tá ali,
+
+879
+00:31:50,380 --> 00:31:51,220
+Tá lindo,
+
+880
+00:31:51,359 --> 00:31:52,940
+Mais ou menos, porque, assim,
+
+881
+00:31:53,000 --> 00:31:54,559
+Eles meio que colocaram como se fosse um
+
+882
+00:31:55,960 --> 00:31:56,759
+Chapadão assim
+
+883
+00:31:56,759 --> 00:32:00,299
+Então não tem uma aplicação de sombra
+
+884
+00:32:00,299 --> 00:32:01,380
+De textura
+
+885
+00:32:01,380 --> 00:32:04,000
+Já fica meio esquisito por si só, mas tá ok
+
+886
+00:32:04,660 --> 00:32:05,839
+Agora se alguém
+
+887
+00:32:05,839 --> 00:32:07,660
+Passa pelo meio, aí já começa
+
+888
+00:32:07,660 --> 00:32:09,920
+Realmente a aparecer, que é um recorte
+
+889
+00:32:09,920 --> 00:32:10,420
+De 2002
+
+890
+00:32:11,119 --> 00:32:12,400
+Do novo meio por isso
+
+891
+00:32:12,400 --> 00:32:14,480
+Cara, que papel, né?
+
+892
+00:32:14,559 --> 00:32:17,099
+Uma liga que tem tanta perdibilidade
+
+893
+00:32:17,839 --> 00:32:18,860
+No esporte
+
+894
+00:32:18,860 --> 00:32:20,400
+No esporte que
+
+895
+00:32:21,460 --> 00:32:22,759
+Incentiva a procadaria
+
+896
+00:32:22,759 --> 00:32:24,619
+Então, isso eu acho interessante
+
+897
+00:32:25,259 --> 00:32:27,139
+Assim, aparentemente,
+
+898
+00:32:27,139 --> 00:32:29,339
+Eu não fiquei sabendo disso, quando a gente
+
+899
+00:32:29,339 --> 00:32:30,519
+Fez a pauta eu vi isso,
+
+900
+00:32:31,440 --> 00:32:33,119
+E eu fiquei, o que mais
+
+901
+00:32:33,119 --> 00:32:35,000
+Me incomodou não foi de fato, assim, esse
+
+902
+00:32:35,000 --> 00:32:36,619
+Trabalho píxel da Liga, foi
+
+903
+00:32:36,619 --> 00:32:38,139
+As pontas,
+
+904
+00:32:39,539 --> 00:32:41,400
+Tipo, muito grande das pessoas
+
+905
+00:32:41,980 --> 00:32:43,119
+Que assistem rock,
+
+906
+00:32:43,619 --> 00:32:45,180
+Que já é uma galera
+
+907
+00:32:45,180 --> 00:32:47,380
+Menor, assim, né? Mas, aparentemente,
+
+908
+00:32:47,380 --> 00:32:48,339
+Esse grupo select
+
+909
+00:32:49,400 --> 00:32:50,900
+Ficou muito enfurecido,
+
+910
+00:32:51,619 --> 00:32:53,259
+E eles esqueceram
+
+911
+00:32:55,259 --> 00:32:57,019
+Que é basicamente uma escuca pra
+
+912
+00:32:57,720 --> 00:32:59,519
+Sair na porrada, sair na mão
+
+913
+00:32:59,519 --> 00:33:01,519
+E ocasionalmente
+
+914
+00:33:03,859 --> 00:33:04,539
+Desfilar ali
+
+915
+00:33:04,539 --> 00:33:07,460
+Na plataforma de Diego e atingir
+
+916
+00:33:07,460 --> 00:33:08,680
+Aquele disco que ninguém vê
+
+917
+00:33:09,500 --> 00:33:11,319
+E aí falam que é gol for gol
+
+918
+00:33:11,319 --> 00:33:13,119
+E ninguém sabe, mas o interessante
+
+919
+00:33:13,119 --> 00:33:14,860
+Mesmo é a porrada ali
+
+920
+00:33:14,860 --> 00:33:17,420
+E tem umas regras
+
+921
+00:33:17,420 --> 00:33:18,799
+Meio bizarras, né, no Volta
+
+922
+00:33:18,799 --> 00:33:19,819
+Mas
+
+923
+00:33:21,039 --> 00:33:23,059
+Eu não sou muito especialista
+
+924
+00:33:23,059 --> 00:33:24,099
+De regras de volta.
+
+925
+00:33:24,339 --> 00:33:26,779
+É que a única regra que eu sei é que eles podem sair na mão.
+
+926
+00:33:27,740 --> 00:33:29,139
+Então, essa é uma
+
+927
+00:33:29,139 --> 00:33:30,160
+Regra bizarra. E
+
+928
+00:33:30,660 --> 00:33:32,940
+Sair na mão é muito, descrevo muito bem
+
+929
+00:33:32,940 --> 00:33:34,980
+Essa regra, porque literalmente não, eles não podem
+
+930
+00:33:34,980 --> 00:33:37,019
+Ter equipamento. Eles têm que
+
+931
+00:33:37,019 --> 00:33:39,000
+De fato tirar os equipamentos,
+
+932
+00:33:39,360 --> 00:33:41,039
+Eles tiram a luva, não pode ir
+
+933
+00:33:41,039 --> 00:33:43,059
+Com o bastão
+
+934
+00:33:43,059 --> 00:33:44,059
+Lá que lavaram, lá deles.
+
+935
+00:33:44,880 --> 00:33:46,860
+Tiram o capacete e eles saem de fato
+
+936
+00:33:46,860 --> 00:33:47,220
+Na mão.
+
+937
+00:33:48,639 --> 00:33:50,759
+Então, assim, é de fato uma regra de...
+
+938
+00:33:51,279 --> 00:33:52,400
+Se eles fizessem um
+
+939
+00:33:53,059 --> 00:33:54,000
+Um rock na grama
+
+940
+00:33:55,759 --> 00:33:57,279
+Aqui no Brasil
+
+941
+00:33:57,279 --> 00:33:58,660
+Eu ia pegar rock na areia
+
+942
+00:33:58,660 --> 00:33:59,720
+Rock de praia
+
+943
+00:33:59,720 --> 00:34:03,019
+Porque tudo que a gente quer
+
+944
+00:34:03,019 --> 00:34:04,019
+Desculpa, você ainda boa
+
+945
+00:34:04,019 --> 00:34:06,339
+A gente tá focando nesse esporte
+
+946
+00:34:06,339 --> 00:34:07,900
+E é o que é mais interessante
+
+947
+00:34:07,900 --> 00:34:10,239
+No esporte
+
+948
+00:34:10,239 --> 00:34:12,099
+Imagina o Anderson Silva
+
+949
+00:34:14,940 --> 00:34:16,579
+Deviam criar variações
+
+950
+00:34:16,579 --> 00:34:19,239
+Tem três pessoas se moendo na porrada
+
+951
+00:34:19,239 --> 00:34:20,400
+Ali, franca
+
+952
+00:34:21,119 --> 00:34:22,720
+Não tomo com covardia
+
+953
+00:34:23,059 --> 00:34:25,179
+Na área, você tá na mão. E a pessoa
+
+954
+00:34:25,179 --> 00:34:26,800
+Tá acomodada com o novo ali no meio.
+
+955
+00:34:27,480 --> 00:34:28,739
+É, nem o Ítalo.
+
+956
+00:34:29,000 --> 00:34:29,860
+O Ítalo não tem.
+
+957
+00:34:30,639 --> 00:34:31,980
+Porque a luta no meio, né?
+
+958
+00:34:33,519 --> 00:34:34,920
+Ninguém luta no meio do campo.
+
+959
+00:34:36,559 --> 00:34:36,940
+Exato.
+
+960
+00:34:38,720 --> 00:34:39,739
+O que mais tem?
+
+961
+00:34:39,940 --> 00:34:41,199
+Cara, eu tenho uma notícia
+
+962
+00:34:41,199 --> 00:34:41,539
+Que assim,
+
+963
+00:34:41,679 --> 00:34:44,099
+O nosso assistente
+
+964
+00:34:44,099 --> 00:34:45,119
+Já colocou no design
+
+965
+00:34:45,900 --> 00:34:47,639
+E eu não tirei porque eu achei
+
+966
+00:34:47,639 --> 00:34:48,500
+A notícia muito boa.
+
+967
+00:34:49,599 --> 00:34:51,800
+Que é o moletom
+
+968
+00:34:53,059 --> 00:34:54,880
+Que é aparentemente um astronauta
+
+969
+00:34:56,320 --> 00:34:57,199
+Mexicano
+
+970
+00:34:57,199 --> 00:34:58,059
+Eu vi isso
+
+971
+00:34:58,059 --> 00:34:59,599
+Que eles
+
+972
+00:35:00,000 --> 00:35:06,360
+Basicamente criaram um moletom que tem um bolso escondido, que tem um zíper assim, ele tem um bolso.
+
+973
+00:35:06,360 --> 00:35:06,679
+Certo, certo.
+
+974
+00:35:07,039 --> 00:35:15,880
+E aí tem um zíper nele que você abre e ele é forrado, ele é um bolso térmico escondido.
+
+975
+00:35:16,960 --> 00:35:20,940
+E aí você pensa assim, ah, eles fizeram isso pra levar brinquedos.
+
+976
+00:35:20,940 --> 00:35:22,559
+Mas a
+
+977
+00:35:22,559 --> 00:35:25,179
+Gerente lá, sei lá, alguém de marketing
+
+978
+00:35:25,179 --> 00:35:26,360
+Lá, admitiu
+
+979
+00:35:26,360 --> 00:35:29,019
+Que o manetom foi feito
+
+980
+00:35:29,019 --> 00:35:30,139
+Propositalmente
+
+981
+00:35:30,139 --> 00:35:33,079
+Com base em histórias de clientes
+
+982
+00:35:33,079 --> 00:35:35,099
+Deles que levavam
+
+983
+00:35:35,099 --> 00:35:37,079
+Um burrito escondido
+
+984
+00:35:37,079 --> 00:35:37,619
+No cinelo
+
+985
+00:35:37,619 --> 00:35:40,860
+Então eles não fizeram simplesmente pra
+
+986
+00:35:40,860 --> 00:35:42,800
+Um bolso pra guardar um burrito
+
+987
+00:35:42,800 --> 00:35:45,159
+E deslocar ele
+
+988
+00:35:45,159 --> 00:35:46,480
+E manter ele aquecido
+
+989
+00:35:46,480 --> 00:35:48,980
+É pra você usar pra um contrabando
+
+990
+00:35:48,980 --> 00:35:50,579
+Pra você ver
+
+991
+00:35:50,940 --> 00:35:52,960
+Filme do Robert Pattinson, aparentemente,
+
+992
+00:35:53,780 --> 00:35:54,780
+Comendo um burrito.
+
+993
+00:35:55,000 --> 00:35:56,019
+O do Zenderman.
+
+994
+00:35:56,179 --> 00:35:58,840
+O do Zenderman, que é realmente
+
+995
+00:35:58,840 --> 00:36:00,360
+Um interesse
+
+996
+00:36:01,260 --> 00:36:01,840
+Muito
+
+997
+00:36:03,099 --> 00:36:04,760
+Específico de você querer
+
+998
+00:36:05,380 --> 00:36:06,920
+Adquirir um moletom só pra
+
+999
+00:36:06,920 --> 00:36:08,579
+Poder entrar com um burrito aquecido,
+
+1000
+00:36:08,719 --> 00:36:10,420
+Escondido, pra ver
+
+1001
+00:36:10,420 --> 00:36:12,920
+O Robert Pattinson ou um filme ruim da Marvel,
+
+1002
+00:36:13,000 --> 00:36:13,400
+Mais um.
+
+1003
+00:36:13,820 --> 00:36:16,139
+Eu nunca entrei com um burrito no cinema,
+
+1004
+00:36:16,320 --> 00:36:18,159
+Mas a gente não tem muita
+
+1005
+00:36:18,780 --> 00:36:20,340
+A cultura do burrito.
+
+1006
+00:36:20,940 --> 00:36:21,380
+Não tem.
+
+1007
+00:36:22,980 --> 00:36:24,980
+Não, eu queria experimentar essa adrenalina
+
+1008
+00:36:24,980 --> 00:36:27,059
+De, de fato, ter que ir num cinema
+
+1009
+00:36:27,059 --> 00:36:28,460
+Que é proibido entrar com comida
+
+1010
+00:36:29,280 --> 00:36:31,280
+E entrar com o vídeo escondido.
+
+1011
+00:36:32,059 --> 00:36:32,980
+É, aqui no Brasil
+
+1012
+00:36:32,980 --> 00:36:34,599
+Já tô tranquilo agora, né?
+
+1013
+00:36:34,679 --> 00:36:36,659
+Eu lembro de
+
+1014
+00:36:36,659 --> 00:36:38,000
+Passar no BK,
+
+1015
+00:36:38,719 --> 00:36:40,800
+Encher minha bolsa de batata.
+
+1016
+00:36:41,679 --> 00:36:42,539
+Teve esse momento.
+
+1017
+00:36:42,920 --> 00:36:44,460
+Não, teve esse momento.
+
+1018
+00:36:44,719 --> 00:36:46,360
+Eu tive a bolsa inteira já com cheddar.
+
+1019
+00:36:46,519 --> 00:36:48,780
+Mas eu acho interessante, uma marca tá preocupada com
+
+1020
+00:36:48,780 --> 00:36:49,360
+Um contrabando
+
+1021
+00:36:51,900 --> 00:36:53,980
+Completo descaso ali com as regras do cinema.
+
+1022
+00:36:54,380 --> 00:36:56,679
+O que pra mim, eu acho interessante,
+
+1023
+00:36:56,739 --> 00:36:59,199
+Legal essa abordagem de marketing.
+
+1024
+00:36:59,679 --> 00:37:01,360
+Eu achei interessante a abordagem
+
+1025
+00:37:01,360 --> 00:37:03,980
+E sou contra o Senna proibir as coisas.
+
+1026
+00:37:04,920 --> 00:37:07,159
+Mas a gente já podia aproveitar só o do contrabando
+
+1027
+00:37:07,159 --> 00:37:11,380
+E fazer uma calcinha com...
+
+1028
+00:37:12,900 --> 00:37:14,820
+Não sei se eu posso falar isso aqui, mas...
+
+1029
+00:37:16,579 --> 00:37:17,800
+Se eu me perdi aqui no personagem.
+
+1030
+00:37:18,159 --> 00:37:18,920
+Vamos voltar.
+
+1031
+00:37:18,920 --> 00:37:21,440
+Mas é para outros tipos de contrabando
+
+1032
+00:37:21,440 --> 00:37:22,920
+Então o que eu pensei foi
+
+1033
+00:37:22,920 --> 00:37:24,480
+Se isso vira moda
+
+1034
+00:37:25,300 --> 00:37:27,679
+É capaz do Starbucks lançar um copo
+
+1035
+00:37:27,679 --> 00:37:29,199
+Que permita que o
+
+1036
+00:37:29,199 --> 00:37:31,179
+Consumidor fume no copo que a preduz
+
+1037
+00:37:31,179 --> 00:37:32,980
+Um copo?
+
+1038
+00:37:33,000 --> 00:37:33,719
+Um copo
+
+1039
+00:37:34,500 --> 00:37:35,079
+Porque?
+
+1040
+00:37:35,579 --> 00:37:38,119
+Porque tem um canudo e eu já vi um vídeo do Sidoka
+
+1041
+00:37:38,119 --> 00:37:39,599
+Usando o copo para
+
+1042
+00:37:39,599 --> 00:37:41,619
+A rama do aeroporto
+
+1043
+00:37:41,619 --> 00:37:45,019
+Então se o Starbucks
+
+1044
+00:37:45,019 --> 00:37:47,000
+Estiver ligado na vida do Sidoka
+
+1045
+00:37:49,960 --> 00:37:52,559
+Eles vão lançar esse copo
+
+1046
+00:37:52,559 --> 00:37:53,059
+Pra ajudar
+
+1047
+00:37:53,059 --> 00:37:55,780
+E vira uma febre de marcas
+
+1048
+00:37:55,780 --> 00:37:56,980
+Do ramo alimentício
+
+1049
+00:37:56,980 --> 00:38:00,139
+Ajudaram os consumidores a cometerem crimes
+
+1050
+00:38:00,139 --> 00:38:02,420
+Em outros locais
+
+1051
+00:38:02,420 --> 00:38:03,119
+Que não são deles
+
+1052
+00:38:03,119 --> 00:38:04,920
+É que a chipó do Moé
+
+1053
+00:38:05,780 --> 00:38:07,699
+É de moda
+
+1054
+00:38:07,699 --> 00:38:09,599
+Acho que é
+
+1055
+00:38:09,599 --> 00:38:11,239
+Os burritos são delas
+
+1056
+00:38:11,239 --> 00:38:13,139
+É um restaurante
+
+1057
+00:38:13,139 --> 00:38:14,760
+É um restaurante?
+
+1058
+00:38:14,900 --> 00:38:15,760
+Que lançou um moletom
+
+1059
+00:38:15,760 --> 00:38:17,000
+Que lançou o moletom
+
+1060
+00:38:17,000 --> 00:38:19,340
+Pra contrabandear no cinema
+
+1061
+00:38:19,340 --> 00:38:20,440
+Isso é lindo
+
+1062
+00:38:21,219 --> 00:38:23,340
+Cara, se essa moda pega
+
+1063
+00:38:23,340 --> 00:38:25,900
+Então, tem muito mercado
+
+1064
+00:38:25,900 --> 00:38:26,780
+Aí pras marcas
+
+1065
+00:38:26,780 --> 00:38:28,780
+Fazer acessórios
+
+1066
+00:38:30,760 --> 00:38:31,440
+Criminosos
+
+1067
+00:38:31,440 --> 00:38:32,480
+Marca de
+
+1068
+00:38:34,059 --> 00:38:35,420
+Coisa alimentícia
+
+1069
+00:38:35,420 --> 00:38:38,059
+O iFood, por exemplo, usado pra tráfico
+
+1070
+00:38:39,119 --> 00:38:40,360
+Distribuição de tráfico
+
+1071
+00:38:40,360 --> 00:38:40,659
+Na cidade
+
+1072
+00:38:40,659 --> 00:38:42,619
+Se eles fizessem uma
+
+1073
+00:38:44,619 --> 00:38:45,940
+Aquela térmica ali
+
+1074
+00:38:45,940 --> 00:38:47,519
+Com um chundinho falso.
+
+1075
+00:38:48,519 --> 00:38:49,059
+Já é de fábrica.
+
+1076
+00:38:49,380 --> 00:38:51,539
+Pode ajudar, né?
+
+1077
+00:38:51,639 --> 00:38:52,539
+Mas ele tá no contrabando.
+
+1078
+00:38:53,260 --> 00:38:55,780
+Então é uma possibilidade. Vamos ficar
+
+1079
+00:38:55,780 --> 00:38:57,719
+Vendo se outras marcas
+
+1080
+00:38:57,719 --> 00:38:58,739
+Entram nessa aula de
+
+1081
+00:39:00,239 --> 00:39:01,940
+Lançar acessórios que permitem
+
+1082
+00:39:01,940 --> 00:39:02,260
+Cruz.
+
+1083
+00:39:02,559 --> 00:39:03,239
+Tem que aderir.
+
+1084
+00:39:03,519 --> 00:39:05,940
+Acho que por último, a notícia que eu mantive
+
+1085
+00:39:05,940 --> 00:39:06,420
+Foi
+
+1086
+00:39:07,860 --> 00:39:10,420
+O lançamento, não sei do que,
+
+1087
+00:39:10,480 --> 00:39:12,099
+Do Blue Boy.
+
+1088
+00:39:12,619 --> 00:39:17,779
+Que aparentemente é um super-herói pernambucano com nome americano.
+
+1089
+00:39:18,420 --> 00:39:20,059
+Porque o nome dele é Blue Boy.
+
+1090
+00:39:20,519 --> 00:39:21,039
+Certo.
+
+1091
+00:39:21,320 --> 00:39:26,380
+E aí esse artista fez algumas artes ali, inspiradas na vida dele no Pernambuco,
+
+1092
+00:39:26,420 --> 00:39:27,519
+Que inclusive são muito boas.
+
+1093
+00:39:28,300 --> 00:39:30,820
+Tem uma vibe meio anime, meio...
+
+1094
+00:39:30,820 --> 00:39:31,619
+As coisas do mundo.
+
+1095
+00:39:32,079 --> 00:39:33,460
+Achei bonito, achei bonito.
+
+1096
+00:39:34,780 --> 00:39:38,179
+E ele lançou esse super-herói.
+
+1097
+00:39:38,179 --> 00:39:40,019
+Mas a minha dúvida é se ele também
+
+1098
+00:39:40,019 --> 00:39:41,000
+Salva o mundo
+
+1099
+00:39:41,780 --> 00:39:43,239
+Em Pernambuco de Pé
+
+1100
+00:39:43,239 --> 00:39:45,220
+Que é o distrito de Portugal
+
+1101
+00:39:46,860 --> 00:39:47,900
+Distrito brasileiro
+
+1102
+00:39:48,420 --> 00:39:51,720
+Que é conhecido como Pernambuco de Pé
+
+1103
+00:39:51,720 --> 00:39:53,619
+Não sei se ele está ajudando pessoas lá também
+
+1104
+00:39:54,500 --> 00:39:56,519
+Mas eu espero que a arte dele chegue
+
+1105
+00:39:57,239 --> 00:39:59,159
+E eu de fato gostei do troço
+
+1106
+00:40:04,820 --> 00:40:09,199
+Eu gostei da arte, só não gostei muito do nome, mas a arte é muito boa.
+
+1107
+00:40:10,880 --> 00:40:16,139
+Gostei muito do traço e eu gostaria de ver o que eu pensei nesse cenário,
+
+1108
+00:40:16,199 --> 00:40:17,179
+Vendo as artes livre, né?
+
+1109
+00:40:17,500 --> 00:40:20,579
+Que tá lançando agora o Avatar Seven Heavens lá, ó.
+
+1110
+00:40:21,119 --> 00:40:22,940
+E é o Avatar da Terra, né?
+
+1111
+00:40:23,739 --> 00:40:25,780
+O próximo Avatar é de fogo.
+
+1112
+00:40:26,659 --> 00:40:32,679
+Então se a gente pegasse o Avatar brasileiro do fogo,
+
+1113
+00:40:34,519 --> 00:40:35,519
+Desenhada pra esse cara.
+
+1114
+00:40:36,320 --> 00:40:38,480
+Eu acho que seria, assim,
+
+1115
+00:40:38,500 --> 00:40:40,099
+Sensacional. Adoraria ver esse
+
+1116
+00:40:40,820 --> 00:40:42,079
+Olhar dele, assim.
+
+1117
+00:40:42,599 --> 00:40:44,380
+Eu gostei das ilustrações dele.
+
+1118
+00:40:44,840 --> 00:40:46,440
+Não, ele é bom. Eu gostei bastante,
+
+1119
+00:40:46,619 --> 00:40:48,739
+De fato. Acho que a única
+
+1120
+00:40:48,739 --> 00:40:50,320
+Parte ruim é o nome, assim.
+
+1121
+00:40:51,440 --> 00:40:52,619
+Mas as artes
+
+1122
+00:40:52,619 --> 00:40:54,539
+São muito boas. Blue Boy não faz muito
+
+1123
+00:40:54,539 --> 00:40:56,340
+Sentido, né? Porque o que ele tem de
+
+1124
+00:40:56,340 --> 00:40:58,260
+Bobo aqui? Então, não entendi muito
+
+1125
+00:40:58,260 --> 00:41:00,659
+Esse... A parte do Blue que me pegou.
+
+1126
+00:41:01,360 --> 00:41:02,059
+O boy
+
+1127
+00:41:02,059 --> 00:41:06,280
+Dá pra entender. Como é que é? Garoto. Ele é um garoto, de
+
+1128
+00:41:06,280 --> 00:41:12,380
+Fato. Interessante, cara, interessante. Lucas Leão. Lucas
+
+1129
+00:41:12,380 --> 00:41:16,539
+Leão. Salve aí, Lucas Leão. Mas já fez, experimente, teve
+
+1130
+00:41:16,539 --> 00:41:19,960
+Uma campanha da da Adobe que ele fez parte ou fez
+
+1131
+00:41:19,960 --> 00:41:24,280
+Então, né? Artista renomado aí do do Brasil, do Cernambuco.
+
+1132
+00:41:24,619 --> 00:41:29,679
+Certo. Só precisa de alguém de melhor pra não der os
+
+1133
+00:41:29,679 --> 00:41:32,199
+Personagens dele, mas enfim. É, inclusive o Tiago faz
+
+1134
+00:41:32,199 --> 00:41:36,500
+Branding, sei. Sou o das leão, se precisar de branding. Exato.
+
+1135
+00:41:37,900 --> 00:41:41,099
+Você chama o nome melhor aí e lançar essa campanha pra ele
+
+1136
+00:41:41,099 --> 00:41:45,300
+Fazer esse próximo avatar aí, acho que é um belo nome pra
+
+1137
+00:41:45,300 --> 00:41:47,940
+Tá à frente com esse próximo projeto que não tem ainda
+
+1138
+00:41:47,940 --> 00:41:51,900
+Balançando. É o nome Lucas Leão, não o Dubai. Não,
+
+1139
+00:41:51,960 --> 00:41:56,039
+Dubai. Lucas dá um belo nome pra assumir esse projeto com
+
+1140
+00:41:56,039 --> 00:41:59,300
+O avatar aí, o avatar no destino do fogo. Se a gente
+
+1141
+00:41:59,679 --> 00:42:04,280
+Palavras aqui. Exato. Acho que de design é isso, acho que dá
+
+1142
+00:42:04,280 --> 00:42:09,340
+Pra gente entrar aqui no nos esportes. Tá, algumas coisas.
+
+1143
+00:42:09,559 --> 00:42:12,460
+Antes da gente entrar no esporte eu preciso de vida. Falou.
+
+1144
+00:42:13,159 --> 00:42:17,159
+Futebol, vamos fazer isso aqui. É, futebol ninguém me liga,
+
+1145
+00:42:17,199 --> 00:42:20,099
+Não. O importante é que o Flamengo segue na liderança.
+
+1146
+00:42:21,300 --> 00:42:25,480
+Feliz. Joga com o Flamengo, com o Palmeiras no sábado. No
+
+1147
+00:42:25,480 --> 00:42:27,679
+Sábado. Não vi se é pelo Campeonato Brasileiro, mas
+
+1148
+00:42:29,679 --> 00:42:30,059
+É que tem
+
+1149
+00:42:30,059 --> 00:42:33,760
+Tem 13 pendurados nesse jogo
+
+1150
+00:42:34,380 --> 00:42:35,480
+Somando os dois times
+
+1151
+00:42:35,480 --> 00:42:37,139
+13 jogadores pendurados
+
+1152
+00:42:37,139 --> 00:42:39,719
+Então é um jogo que promete
+
+1153
+00:42:39,719 --> 00:42:40,699
+A corda tem que estar forte
+
+1154
+00:42:42,019 --> 00:42:43,760
+Promete um festival de cartão vermelho
+
+1155
+00:42:43,760 --> 00:42:44,659
+Porque assim
+
+1156
+00:42:45,860 --> 00:42:47,039
+Disputando a liderança
+
+1157
+00:42:47,039 --> 00:42:48,019
+Se o Flamengo ganhar
+
+1158
+00:42:48,800 --> 00:42:50,400
+Abre 6 pontos
+
+1159
+00:42:50,400 --> 00:42:51,880
+Que já está 3 da frente
+
+1160
+00:42:51,880 --> 00:42:54,059
+E já está nas rodadas finais
+
+1161
+00:42:54,059 --> 00:42:55,519
+Um jogo desse o Felipe Melo faz falta
+
+1162
+00:42:55,519 --> 00:42:57,000
+Faz, faz
+
+1163
+00:42:57,000 --> 00:42:59,079
+Principalmente no pós-jogo
+
+1164
+00:42:59,860 --> 00:43:01,940
+Rodaria. Sim. Generalizado.
+
+1165
+00:43:02,460 --> 00:43:03,820
+Outra parte interessante também
+
+1166
+00:43:03,820 --> 00:43:05,239
+É o Nubank Park.
+
+1167
+00:43:06,539 --> 00:43:07,679
+É. Que vai ser
+
+1168
+00:43:07,679 --> 00:43:09,559
+A hora do estádio
+
+1169
+00:43:09,559 --> 00:43:10,980
+Que eles vão chegar. Entendi.
+
+1170
+00:43:11,340 --> 00:43:12,900
+Você sabe de onde que é o Nubank Park?
+
+1171
+00:43:13,119 --> 00:43:13,360
+Não.
+
+1172
+00:43:14,900 --> 00:43:17,219
+Que é a merda, né? Agora, Nubank Park,
+
+1173
+00:43:17,260 --> 00:43:19,139
+Que porra é essa? Pode ser aqui.
+
+1174
+00:43:19,219 --> 00:43:19,699
+Pode ser aqui.
+
+1175
+00:43:19,940 --> 00:43:20,500
+Não pode ser.
+
+1176
+00:43:21,019 --> 00:43:22,619
+Acho difícil, não pode ser.
+
+1177
+00:43:23,179 --> 00:43:25,280
+E que é engraçado, porque o Nubank não tem nem
+
+1178
+00:43:26,380 --> 00:43:27,179
+Banco físico.
+
+1179
+00:43:27,179 --> 00:43:28,559
+Vai ter estádio
+
+1180
+00:43:28,559 --> 00:43:29,840
+Vai ser estádio físico
+
+1181
+00:43:29,840 --> 00:43:31,500
+Às vezes eles compram no estádio
+
+1182
+00:43:32,139 --> 00:43:34,599
+Será que vai ter uma agência lá, uma caixa eletrônica
+
+1183
+00:43:34,599 --> 00:43:36,500
+Tem que ter uma caixa eletrônica lá, no mínimo
+
+1184
+00:43:36,500 --> 00:43:38,559
+Primeiro a caixa eletrônica, não bem que vai ser
+
+1185
+00:43:38,559 --> 00:43:39,639
+No estádio
+
+1186
+00:43:39,639 --> 00:43:41,500
+É uma possibilidade
+
+1187
+00:43:41,500 --> 00:43:44,059
+Na verdade você tem que ir no estádio
+
+1188
+00:43:44,059 --> 00:43:44,760
+Pra sacar o dinheiro
+
+1189
+00:43:45,380 --> 00:43:48,199
+É uma possibilidade, mas aí tem esse jogo aí
+
+1190
+00:43:48,199 --> 00:43:49,199
+Vamos ver o que vai dar
+
+1191
+00:43:50,019 --> 00:43:51,440
+Eu não vou ver porque
+
+1192
+00:43:51,440 --> 00:43:54,179
+As últimas vezes que eu vi o Flamengo eu me decepcionei
+
+1193
+00:43:54,179 --> 00:43:55,719
+Então eu prefiro
+
+1194
+00:43:57,179 --> 00:43:59,300
+Que o Flamengo ganhou é muito melhor.
+
+1195
+00:43:59,800 --> 00:44:01,019
+E da vez que ele ganhou,
+
+1196
+00:44:01,039 --> 00:44:02,800
+Eu já vou lá ver os melhores momentos e
+
+1197
+00:44:03,400 --> 00:44:04,659
+Eu sei que eles ganharam
+
+1198
+00:44:05,239 --> 00:44:06,400
+E aí é mais tranquilo.
+
+1199
+00:44:06,699 --> 00:44:07,940
+E você não torce pro Bahia?
+
+1200
+00:44:08,800 --> 00:44:10,900
+Não, os meus pais são baianos.
+
+1201
+00:44:11,019 --> 00:44:12,340
+Eu apoio muito o Bahia.
+
+1202
+00:44:12,639 --> 00:44:13,420
+Você apoia?
+
+1203
+00:44:13,559 --> 00:44:17,000
+Se tiver qualquer outro time jogando
+
+1204
+00:44:17,000 --> 00:44:17,760
+Contra o Bahia...
+
+1205
+00:44:17,760 --> 00:44:19,300
+É que apoia a Inglaterra, a mesma vez que eu torço.
+
+1206
+00:44:19,739 --> 00:44:22,400
+Ah, mas tá aí. O Bahia também merece o topo.
+
+1207
+00:44:22,500 --> 00:44:24,320
+Se o Flamengo ganhar e o Bahia ficar em segundo,
+
+1208
+00:44:24,480 --> 00:44:24,920
+A gente tá feliz.
+
+1209
+00:44:24,920 --> 00:44:27,199
+Os dois se livrando da
+
+1210
+00:44:27,199 --> 00:44:28,860
+Sul-americana também já
+
+1211
+00:44:28,860 --> 00:44:30,720
+Já é um ponto positivo
+
+1212
+00:44:30,720 --> 00:44:32,099
+É difícil
+
+1213
+00:44:32,099 --> 00:44:34,179
+É uma questão difícil
+
+1214
+00:44:34,179 --> 00:44:35,760
+Muito mais difícil do que
+
+1215
+00:44:35,760 --> 00:44:37,980
+Do que jogar
+
+1216
+00:44:37,980 --> 00:44:40,980
+Mas o esporte que a gente acompanha mais é
+
+1217
+00:44:40,980 --> 00:44:41,940
+A NFL
+
+1218
+00:44:41,940 --> 00:44:45,579
+São os torcedores dos Chiefs
+
+1219
+00:44:46,300 --> 00:44:47,260
+Jogou esse final
+
+1220
+00:44:47,260 --> 00:44:49,220
+De semana contra o New York Jets
+
+1221
+00:44:50,179 --> 00:44:50,820
+Sem
+
+1222
+00:44:50,820 --> 00:44:53,460
+Kenneth Walker, que era uma preocupação
+
+1223
+00:44:53,460 --> 00:44:53,900
+Pra mim
+
+1224
+00:44:54,920 --> 00:44:59,659
+Eu estava acompanhando diariamente as notícias que eu estava vendo lá no aplicativo.
+
+1225
+00:45:00,000 --> 00:45:01,639
+Mostra que...
+
+1226
+00:45:01,639 --> 00:45:02,460
+Que é um aplicativo do Chips?
+
+1227
+00:45:02,940 --> 00:45:04,000
+Não, da NFL, né?
+
+1228
+00:45:04,059 --> 00:45:08,059
+Você coloca o time lá e você consegue ver as notícias referentes ao time, tá ligado?
+
+1229
+00:45:08,280 --> 00:45:08,679
+Pode ter.
+
+1230
+00:45:08,980 --> 00:45:13,260
+E aí todo dia saía as notícias ali dos treinos, né?
+
+1231
+00:45:13,960 --> 00:45:17,199
+E eu tava acompanhando se ele tava treinando ou não, e aí...
+
+1232
+00:45:17,920 --> 00:45:20,699
+Teve alguns dias da semana que eu acho que ele teve um treino limitado,
+
+1233
+00:45:21,320 --> 00:45:28,000
+E aí mais perto do domingo ele ficou fora ali, e aí no domingo lá no céu que ele não ia jogar.
+
+1234
+00:45:30,000 --> 00:45:31,780
+Apesar de ser o New York Jets, né?
+
+1235
+00:45:32,219 --> 00:45:34,099
+Acho que o de duas derrotas,
+
+1236
+00:45:34,099 --> 00:45:36,079
+Se não me engano. Precisava ganhar
+
+1237
+00:45:36,079 --> 00:45:37,579
+Até porque o New York Jets,
+
+1238
+00:45:38,340 --> 00:45:39,780
+Que não tá bem essa temporada,
+
+1239
+00:45:41,179 --> 00:45:42,119
+Como padrão, né?
+
+1240
+00:45:42,239 --> 00:45:43,860
+E eu, desde que eu comprei
+
+1241
+00:45:43,860 --> 00:45:45,679
+A NFL, nunca vi o New York Jets bem.
+
+1242
+00:45:46,679 --> 00:45:47,780
+Não tava tão
+
+1243
+00:45:48,460 --> 00:45:49,260
+Mais... Cara...
+
+1244
+00:45:49,260 --> 00:45:49,699
+Eu também.
+
+1245
+00:45:50,039 --> 00:45:53,880
+Mas foi uma voz surpresa,
+
+1246
+00:45:53,960 --> 00:45:56,000
+Porque o Mahomes, ele pareceu
+
+1247
+00:45:56,000 --> 00:45:57,699
+O Mahomes que você não viu,
+
+1248
+00:45:57,760 --> 00:45:59,619
+Só viu o Highlights, talvez, mas eu
+
+1249
+00:46:00,000 --> 00:46:01,800
+De vidro, que é uma
+
+1250
+00:46:01,800 --> 00:46:02,679
+Ônibus ali de 2002
+
+1251
+00:46:04,019 --> 00:46:05,059
+Que, cara,
+
+1252
+00:46:05,079 --> 00:46:07,579
+Passava muito a bola
+
+1253
+00:46:08,380 --> 00:46:08,900
+E
+
+1254
+00:46:10,019 --> 00:46:11,239
+Além disso, assim,
+
+1255
+00:46:11,340 --> 00:46:13,159
+Não foi uma surpresa porque é uma realização.
+
+1256
+00:46:14,000 --> 00:46:15,500
+Certo. Então só foi
+
+1257
+00:46:15,500 --> 00:46:17,280
+Realmente, tipo, ele já tava bem,
+
+1258
+00:46:18,059 --> 00:46:19,019
+Mas ele
+
+1259
+00:46:20,460 --> 00:46:21,500
+Chegou no
+
+1260
+00:46:21,500 --> 00:46:23,179
+Pico dele nesse jogo.
+
+1261
+00:46:23,340 --> 00:46:25,960
+Eu posso contar 300 contagiados, 5 touchdowns.
+
+1262
+00:46:26,300 --> 00:46:27,400
+5 touchdowns.
+
+1263
+00:46:27,400 --> 00:46:30,260
+E a surpresa foi um calouro
+
+1264
+00:46:30,260 --> 00:46:31,519
+De quinta rodada
+
+1265
+00:46:31,519 --> 00:46:33,639
+Que entrou no lugar do Kenneth Walker
+
+1266
+00:46:33,639 --> 00:46:35,340
+Estamos a 10
+
+1267
+00:46:35,340 --> 00:46:37,780
+E cara, debulhou
+
+1268
+00:46:37,780 --> 00:46:39,639
+A defesa do Jetson
+
+1269
+00:46:39,639 --> 00:46:41,539
+Fiquei muito tranquilo
+
+1270
+00:46:41,539 --> 00:46:43,480
+Depois do primeiro quarto, vendo aquilo melhor
+
+1271
+00:46:43,480 --> 00:46:45,920
+Porque assim, eu achei que eu senti mais falta
+
+1272
+00:46:46,619 --> 00:46:47,719
+E depois do jogo
+
+1273
+00:46:47,719 --> 00:46:48,179
+Eu falei assim
+
+1274
+00:46:49,099 --> 00:46:51,239
+Ele não é melhor que o Kenneth Walker, mas
+
+1275
+00:46:51,239 --> 00:46:54,099
+O Kenneth Walker agora pode se recuperar tranquilamente
+
+1276
+00:46:54,099 --> 00:46:55,940
+Se essa semana ele não jogar
+
+1277
+00:46:55,940 --> 00:46:57,159
+Eu tô tranquilo
+
+1278
+00:46:57,400 --> 00:46:59,880
+Porque vendo o que o Marromes fez,
+
+1279
+00:47:01,480 --> 00:47:03,420
+No último dia da janela também,
+
+1280
+00:47:03,579 --> 00:47:07,000
+Que foi na semana passada,
+
+1281
+00:47:07,980 --> 00:47:10,920
+Eles pegaram um novo wide receiver,
+
+1282
+00:47:11,820 --> 00:47:13,840
+Que é o Josh Downs, eu acho,
+
+1283
+00:47:14,039 --> 00:47:16,099
+Alguma coisa assim, camisa 12,
+
+1284
+00:47:17,179 --> 00:47:19,639
+Que também recebeu, recebeu o passe para o Petit Down.
+
+1285
+00:47:20,360 --> 00:47:23,039
+Então foi uma aula distribuindo a bola para todo mundo.
+
+1286
+00:47:23,260 --> 00:47:25,599
+Travis Kelsey parece que tem 28 anos de novo,
+
+1287
+00:47:27,900 --> 00:47:31,099
+Eu achei que ele não ia produzir nada
+
+1288
+00:47:31,099 --> 00:47:33,340
+Essa temporada, que ano passado ele foi bem mal
+
+1289
+00:47:33,960 --> 00:47:35,360
+Mas está indo bem
+
+1290
+00:47:35,360 --> 00:47:37,300
+O Marromes passando a bola depois de ter
+
+1291
+00:47:37,300 --> 00:47:39,539
+O braço quase arrancado
+
+1292
+00:47:39,539 --> 00:47:40,219
+Do Corcubira
+
+1293
+00:47:40,219 --> 00:47:41,880
+No jogo anterior
+
+1294
+00:47:41,880 --> 00:47:44,659
+Isso é novo demais
+
+1295
+00:47:44,659 --> 00:47:46,360
+Então foi uma bela surpresa
+
+1296
+00:47:46,360 --> 00:47:49,420
+Com a nova vitória dos Chiefs
+
+1297
+00:47:50,280 --> 00:47:50,380
+E
+
+1298
+00:47:50,380 --> 00:47:51,519
+Com
+
+1299
+00:47:52,239 --> 00:47:52,579
+A
+
+1300
+00:47:54,159 --> 00:47:54,760
+Quarta
+
+1301
+00:47:55,900 --> 00:47:57,059
+Quarta vez seguida
+
+1302
+00:47:57,059 --> 00:47:57,699
+Do Juan Rondes
+
+1303
+00:47:59,139 --> 00:48:00,059
+Seguida não, é
+
+1304
+00:48:00,059 --> 00:48:01,659
+Quarto título
+
+1305
+00:48:02,679 --> 00:48:03,760
+Barra quarto filho
+
+1306
+00:48:03,760 --> 00:48:06,300
+A esposa dele tá grávida
+
+1307
+00:48:06,300 --> 00:48:07,559
+Sempre que ela tava grávida
+
+1308
+00:48:08,440 --> 00:48:10,400
+Ele ganhou, inclusive
+
+1309
+00:48:10,400 --> 00:48:12,780
+Teve uma das temporadas em que o filho
+
+1310
+00:48:12,780 --> 00:48:14,119
+Tava agendado pra nascer
+
+1311
+00:48:14,980 --> 00:48:16,840
+Na semana da primeira
+
+1312
+00:48:16,840 --> 00:48:17,679
+Rodada dos playoffs
+
+1313
+00:48:18,739 --> 00:48:20,699
+E a esposa dele falou que
+
+1314
+00:48:20,699 --> 00:48:22,500
+Ele tinha que ficar em primeiro
+
+1315
+00:48:22,500 --> 00:48:24,460
+Na conferência
+
+1316
+00:48:24,760 --> 00:48:25,679
+Pra receber
+
+1317
+00:48:25,679 --> 00:48:28,340
+Quem fica em primeiro de cada lado
+
+1318
+00:48:28,340 --> 00:48:30,500
+Não joga a primeira rodada, já passa direto
+
+1319
+00:48:30,500 --> 00:48:33,179
+Então ele precisava
+
+1320
+00:48:33,179 --> 00:48:34,760
+Era obrigatório que ele ficasse em primeiro
+
+1321
+00:48:34,760 --> 00:48:37,019
+Pra poder acompanhar o nascimento do filho
+
+1322
+00:48:37,719 --> 00:48:38,800
+E depois de jogar
+
+1323
+00:48:39,460 --> 00:48:40,800
+Pra arrumar a vitória
+
+1324
+00:48:40,800 --> 00:48:42,420
+Do Super Bowl, e foi exatamente o que aconteceu
+
+1325
+00:48:42,420 --> 00:48:44,860
+Depois de acompanhar o nascimento
+
+1326
+00:48:44,860 --> 00:48:47,280
+De algum dos três filhos
+
+1327
+00:48:47,280 --> 00:48:49,639
+Eu acho que foi o segundo
+
+1328
+00:48:49,639 --> 00:48:50,900
+A esposa da melhor que o técnico
+
+1329
+00:48:50,900 --> 00:48:51,539
+Tá
+
+1330
+00:48:53,179 --> 00:48:54,139
+E aí
+
+1331
+00:48:54,760 --> 00:48:57,119
+Eles ganharam de novo e ela tá grávida
+
+1332
+00:48:57,119 --> 00:48:58,159
+No quarto fino.
+
+1333
+00:48:59,380 --> 00:49:01,280
+E o Tiff está bem,
+
+1334
+00:49:01,280 --> 00:49:02,260
+Com um time bom.
+
+1335
+00:49:02,460 --> 00:49:04,440
+Acho que tem que melhorar um pouquinho a defesa.
+
+1336
+00:49:05,039 --> 00:49:06,000
+O Kicker
+
+1337
+00:49:06,699 --> 00:49:07,880
+Dispensa um pouco de comentários.
+
+1338
+00:49:08,280 --> 00:49:09,599
+Acho que ele é só tencorado.
+
+1339
+00:49:09,960 --> 00:49:12,760
+Ele que tá jogando sem as pernas.
+
+1340
+00:49:13,119 --> 00:49:15,340
+Eu que venho do futebol,
+
+1341
+00:49:15,980 --> 00:49:16,800
+Não que eu
+
+1342
+00:49:16,800 --> 00:49:19,659
+Seja um jogador de futebol,
+
+1343
+00:49:19,779 --> 00:49:21,340
+Mas profissional.
+
+1344
+00:49:21,940 --> 00:49:23,320
+Mas que assisto futebol.
+
+1345
+00:49:25,280 --> 00:49:26,960
+Mim é inaceitável
+
+1346
+00:49:26,960 --> 00:49:27,659
+O cara não chuta.
+
+1347
+00:49:28,860 --> 00:49:30,539
+É, porque ele só faz isso, não?
+
+1348
+00:49:31,039 --> 00:49:32,820
+Exato. Ele não tem que driblar.
+
+1349
+00:49:33,139 --> 00:49:34,980
+Não tem. Não tem goleiro pra deslocar.
+
+1350
+00:49:35,179 --> 00:49:36,559
+Não tem. Vai em cima,
+
+1351
+00:49:36,559 --> 00:49:38,420
+Tá bem acima. O gol
+
+1352
+00:49:39,300 --> 00:49:40,820
+É imenso. É imenso.
+
+1353
+00:49:41,400 --> 00:49:42,239
+É muito grande.
+
+1354
+00:49:42,239 --> 00:49:44,119
+Tá longe, mas é muito grande.
+
+1355
+00:49:44,559 --> 00:49:46,900
+Ele não precisa parar a bola no chão.
+
+1356
+00:49:46,920 --> 00:49:48,699
+Tem alguém que para a bola pra ele. Exato.
+
+1357
+00:49:49,699 --> 00:49:50,659
+E ele vai lá e chuta.
+
+1358
+00:49:51,239 --> 00:49:51,760
+E é.
+
+1359
+00:49:53,340 --> 00:49:54,320
+Duas vezes seguidas.
+
+1360
+00:49:55,559 --> 00:49:56,579
+Não nesse jogo.
+
+1361
+00:49:56,679 --> 00:49:59,400
+É, nessas duas derrotas teve muito...
+
+1362
+00:50:00,000 --> 00:50:01,360
+E assim, teve um...
+
+1363
+00:50:02,760 --> 00:50:06,880
+Nos dois jogos, eu lembro de ver uma onda, assim, fazendo o que dava.
+
+1364
+00:50:07,360 --> 00:50:08,099
+Fazendo o que dava.
+
+1365
+00:50:08,179 --> 00:50:10,780
+E, tipo assim, ele fez tudo que pôde, assim.
+
+1366
+00:50:11,679 --> 00:50:17,659
+Teve aquele lance que, pra mim, não foi falta de false start que anulou o touchdown.
+
+1367
+00:50:18,099 --> 00:50:20,260
+Sim, foi ridículo. Foi ridículo.
+
+1368
+00:50:20,659 --> 00:50:23,219
+E gerou muito debate, né?
+
+1369
+00:50:23,320 --> 00:50:27,679
+Teve gente que ouviu de comentarista que falou que foi falta de fato, e a gente falou que não foi.
+
+1370
+00:50:27,739 --> 00:50:28,599
+E eu acho que não foi também.
+
+1371
+00:50:30,760 --> 00:50:31,920
+Muitas falsas táticas
+
+1372
+00:50:31,920 --> 00:50:33,860
+Que às vezes não marcam, que é bem pior do que aquilo ali.
+
+1373
+00:50:33,980 --> 00:50:35,739
+Com certeza. Mas assim,
+
+1374
+00:50:35,800 --> 00:50:38,079
+Se ele tivesse chutado certo, minimamente
+
+1375
+00:50:38,079 --> 00:50:39,800
+Teria... Talvez teve
+
+1376
+00:50:39,800 --> 00:50:42,039
+Um desses jogos que eu sei que impactou bem.
+
+1377
+00:50:42,920 --> 00:50:43,360
+Impactou.
+
+1378
+00:50:43,440 --> 00:50:45,739
+Acho que foi contra o Seahawks, que se
+
+1379
+00:50:45,739 --> 00:50:48,139
+Tivesse acertado os dois chutes, eles tinham ganhado.
+
+1380
+00:50:48,320 --> 00:50:50,059
+Tinha. O outro, de fato,
+
+1381
+00:50:50,139 --> 00:50:51,219
+Tava bem lá, ó.
+
+1382
+00:50:51,980 --> 00:50:53,940
+Então não ia fazer tanta diferença,
+
+1383
+00:50:54,119 --> 00:50:55,539
+Mas o fato é que...
+
+1384
+00:50:55,539 --> 00:50:57,880
+Dá uma moral. Teve um desses que ele errou
+
+1385
+00:50:57,880 --> 00:50:58,539
+O chute no começo.
+
+1386
+00:51:00,260 --> 00:51:01,639
+Mais empatado ali
+
+1387
+00:51:01,639 --> 00:51:02,920
+Não tinha nem pressão
+
+1388
+00:51:02,920 --> 00:51:04,639
+Não tinha pressão
+
+1389
+00:51:04,639 --> 00:51:07,579
+Mas em empatar
+
+1390
+00:51:07,579 --> 00:51:09,539
+Aquele chute
+
+1391
+00:51:09,539 --> 00:51:11,579
+Deu pra sentir que o time
+
+1392
+00:51:11,579 --> 00:51:12,760
+Deu uma abaixada
+
+1393
+00:51:12,760 --> 00:51:15,460
+Agora a gente vai ter que
+
+1394
+00:51:16,420 --> 00:51:17,559
+Criticar menos ele
+
+1395
+00:51:17,559 --> 00:51:18,559
+Torcer pra ele melhorar
+
+1396
+00:51:18,559 --> 00:51:20,539
+Esse rol de anual de transferência
+
+1397
+00:51:20,539 --> 00:51:23,599
+Não sei se tem outro
+
+1398
+00:51:23,599 --> 00:51:26,039
+Que não é perto desse squad lá do Chiefs
+
+1399
+00:51:26,860 --> 00:51:27,420
+Mas
+
+1400
+00:51:27,420 --> 00:51:29,719
+Agora eu tento torcer pra ele melhorar
+
+1401
+00:51:30,000 --> 00:51:31,599
+O resto do time tá bem, nós vamos estar
+
+1402
+00:51:31,599 --> 00:51:33,780
+Numa campanha de MVP
+
+1403
+00:51:33,780 --> 00:51:36,019
+Aí, que inclusive depois do último jogo
+
+1404
+00:51:36,019 --> 00:51:37,940
+Se tornou um compendio
+
+1405
+00:51:37,940 --> 00:51:39,820
+De MVP, anulando
+
+1406
+00:51:39,820 --> 00:51:41,659
+Muitos outros quarterbacks que estavam bem
+
+1407
+00:51:41,659 --> 00:51:42,980
+Que é impressionante porque
+
+1408
+00:51:42,980 --> 00:51:45,780
+Ele tava tendo jogos bons
+
+1409
+00:51:45,780 --> 00:51:47,800
+Vindo de uma campanha de duas derrotas
+
+1410
+00:51:47,800 --> 00:51:49,320
+Ele caiu um jogo
+
+1411
+00:51:51,480 --> 00:51:52,039
+Fantástico
+
+1412
+00:51:52,039 --> 00:51:53,760
+Mas já entrou de novo
+
+1413
+00:51:53,760 --> 00:51:55,559
+Na conversa de MVP dessa temporada
+
+1414
+00:51:56,280 --> 00:51:57,219
+Sim, então
+
+1415
+00:51:57,219 --> 00:51:58,760
+E eu acho que
+
+1416
+00:52:00,000 --> 00:52:01,760
+Não é um sendo clubista, né?
+
+1417
+00:52:02,280 --> 00:52:03,719
+Mas eu acho que realmente...
+
+1418
+00:52:03,719 --> 00:52:04,179
+Imparcial.
+
+1419
+00:52:04,780 --> 00:52:05,820
+Imparcial, mas eu acho que...
+
+1420
+00:52:05,820 --> 00:52:06,900
+Não tem parcialidade aqui.
+
+1421
+00:52:07,480 --> 00:52:08,739
+Não, hoje eu sei, velho.
+
+1422
+00:52:09,119 --> 00:52:10,360
+Eu vou ter que discordar de você,
+
+1423
+00:52:10,440 --> 00:52:11,159
+Não acho que a gente luta
+
+1424
+00:52:11,159 --> 00:52:12,139
+Antes de parar de criticar.
+
+1425
+00:52:13,019 --> 00:52:14,000
+Tem que criticar.
+
+1426
+00:52:14,079 --> 00:52:14,780
+Tem que criticar.
+
+1427
+00:52:14,860 --> 00:52:15,579
+Tem que criticar.
+
+1428
+00:52:15,679 --> 00:52:16,039
+Não.
+
+1429
+00:52:16,280 --> 00:52:17,320
+Vai ser pra melhorar?
+
+1430
+00:52:17,960 --> 00:52:18,780
+Não existe isso.
+
+1431
+00:52:19,460 --> 00:52:21,340
+É, então, mas é que depende muito, né?
+
+1432
+00:52:21,519 --> 00:52:22,639
+Tem que chutar toda hora.
+
+1433
+00:52:23,420 --> 00:52:25,099
+Porque o Marron se sinta de dar,
+
+1434
+00:52:25,139 --> 00:52:26,539
+É simples o último que ele tem que dar,
+
+1435
+00:52:26,619 --> 00:52:26,860
+No mínimo.
+
+1436
+00:52:28,280 --> 00:52:29,079
+Ai, foda-me.
+
+1437
+00:52:30,000 --> 00:52:30,900
+Chutes ele acerta.
+
+1438
+00:52:31,440 --> 00:52:33,800
+O chute de um ponto ele acerta, o de três ele não acerta.
+
+1439
+00:52:34,519 --> 00:52:36,219
+Eu acho que o Marrons percebeu isso.
+
+1440
+00:52:36,460 --> 00:52:37,860
+É. Ele falou assim, ah, não,
+
+1441
+00:52:37,880 --> 00:52:39,800
+Depender do chute não dá, vou ter que marcar
+
+1442
+00:52:39,800 --> 00:52:41,599
+Porque daí de um ponto ele tá
+
+1443
+00:52:41,599 --> 00:52:43,840
+Bem. De um ponto ele tá indo bem. De um ponto
+
+1444
+00:52:43,840 --> 00:52:46,019
+Ele acerta tudo. De um ponto
+
+1445
+00:52:46,019 --> 00:52:47,880
+Que não precisa, ele acerta tudo. Então é não fazer três
+
+1446
+00:52:47,880 --> 00:52:49,699
+Pontos. E às vezes tentar
+
+1447
+00:52:49,699 --> 00:52:51,780
+Os dois, mas nem deixar ele chutar.
+
+1448
+00:52:52,119 --> 00:52:53,920
+Exato. Já vai pros oito pontos
+
+1449
+00:52:53,920 --> 00:52:55,500
+Mesmo. Acho que tem time pra isso.
+
+1450
+00:52:55,739 --> 00:52:57,679
+Tem time. Bota no over.
+
+1451
+00:52:58,559 --> 00:52:59,820
+Hum, acho que
+
+1452
+00:53:00,000 --> 00:53:00,360
+Que é melhor.
+
+1453
+00:53:01,460 --> 00:53:03,800
+Mas é isso, eu não sei contra quem o Chiefs joga
+
+1454
+00:53:03,800 --> 00:53:05,639
+Essa semana, mas
+
+1455
+00:53:06,820 --> 00:53:07,940
+O Chiefs joga
+
+1456
+00:53:07,940 --> 00:53:09,119
+Contra o
+
+1457
+00:53:11,139 --> 00:53:11,539
+Scard.
+
+1458
+00:53:12,500 --> 00:53:13,579
+Outro jogo bom pra
+
+1459
+00:53:13,579 --> 00:53:15,380
+Ganhar confiança, não sei se o
+
+1460
+00:53:15,380 --> 00:53:16,639
+Oprey vai estar de volta, mas
+
+1461
+00:53:17,780 --> 00:53:19,480
+Enfim, eu acho que vai vir do bem
+
+1462
+00:53:19,480 --> 00:53:20,300
+Pra ficar
+
+1463
+00:53:21,980 --> 00:53:23,239
+Mais positivo ainda,
+
+1464
+00:53:23,320 --> 00:53:25,500
+O jogo do Giants no Monrégues, vamos esperar.
+
+1465
+00:53:26,260 --> 00:53:27,599
+Tem uma notícia que a gente pulou
+
+1466
+00:53:27,599 --> 00:53:28,480
+Aqui do futebol,
+
+1467
+00:53:30,420 --> 00:53:31,000
+ESports.
+
+1468
+00:53:31,239 --> 00:53:32,659
+Um clube que não só é um esporte.
+
+1469
+00:53:33,219 --> 00:53:33,800
+ESports.
+
+1470
+00:53:34,840 --> 00:53:35,699
+Que é
+
+1471
+00:53:35,699 --> 00:53:37,820
+Uma notícia que me deixou...
+
+1472
+00:53:37,820 --> 00:53:38,980
+Eu fiquei aqui
+
+1473
+00:53:40,260 --> 00:53:40,840
+Intrigado.
+
+1474
+00:53:43,039 --> 00:53:44,280
+Bustos do Flamengo.
+
+1475
+00:53:44,559 --> 00:53:45,139
+Tá.
+
+1476
+00:53:45,800 --> 00:53:47,739
+Vou abrir aqui a notícia.
+
+1477
+00:53:47,960 --> 00:53:50,400
+A torcida do Flamengo
+
+1478
+00:53:50,400 --> 00:53:52,059
+Vota em Pedro
+
+1479
+00:53:52,059 --> 00:53:52,880
+E Felipe Luiz
+
+1480
+00:53:53,619 --> 00:53:56,179
+Como favoritos de receber em novos bustos.
+
+1481
+00:53:56,300 --> 00:53:56,739
+Tá bom.
+
+1482
+00:53:59,940 --> 00:54:00,500
+Gabigol
+
+1483
+00:54:00,500 --> 00:54:02,860
+Diego Ripas e Adriano Imperador
+
+1484
+00:54:02,860 --> 00:54:05,219
+Completam o top 5 dos torcedores no Runex
+
+1485
+00:54:06,099 --> 00:54:07,699
+Felipe Luiz ficou na frente
+
+1486
+00:54:07,699 --> 00:54:08,860
+Do Adriano Imperador
+
+1487
+00:54:08,860 --> 00:54:10,219
+E do Gabigol
+
+1488
+00:54:10,219 --> 00:54:11,400
+Que não sei
+
+1489
+00:54:12,340 --> 00:54:14,179
+Porque que tá na frente do Adriano
+
+1490
+00:54:14,179 --> 00:54:15,599
+Tá vendo isso aí
+
+1491
+00:54:17,320 --> 00:54:19,019
+Entre Felipe Luiz
+
+1492
+00:54:19,019 --> 00:54:20,559
+E Pedro
+
+1493
+00:54:20,559 --> 00:54:22,460
+Eu sou ainda favorável do Pedro
+
+1494
+00:54:22,460 --> 00:54:24,440
+Porque ver um artista ter que esculpir
+
+1495
+00:54:25,179 --> 00:54:26,880
+Aquela queixada da pedra
+
+1496
+00:54:26,880 --> 00:54:27,579
+Vai ser bonito
+
+1497
+00:54:27,579 --> 00:54:28,940
+Eu acho que o V
+
+1498
+00:54:28,940 --> 00:54:32,679
+Ele fazendo a escultura vai ser bem melhor que o busto
+
+1499
+00:54:32,679 --> 00:54:34,239
+Cara, e vai ser difícil
+
+1500
+00:54:34,239 --> 00:54:36,760
+Do escultor também
+
+1501
+00:54:36,760 --> 00:54:38,440
+Fazendo o Felipe Luiz aquele coque
+
+1502
+00:54:38,440 --> 00:54:39,980
+De plástica
+
+1503
+00:54:39,980 --> 00:54:41,800
+O coque plástica
+
+1504
+00:54:41,800 --> 00:54:44,739
+Que você amarra aqui e já puxa um pouco
+
+1505
+00:54:44,739 --> 00:54:45,699
+Da testa e do pedra
+
+1506
+00:54:45,699 --> 00:54:46,340
+Exato
+
+1507
+00:54:48,019 --> 00:54:49,820
+Tira aquelas linhas de expressão
+
+1508
+00:54:49,820 --> 00:54:51,079
+Tira, tira
+
+1509
+00:54:53,239 --> 00:54:56,119
+Cara, seria difícil
+
+1510
+00:54:56,119 --> 00:54:58,420
+Deixar o cabelo maleável
+
+1511
+00:54:58,420 --> 00:54:58,760
+Ali
+
+1512
+00:55:00,000 --> 00:55:16,420
+Uma coisa que é interessante é que depois o Flamengo aproveitar, olha só, a notícia, por incitando parte da notícia, depois o Flamengo aproveitar seu aniversário de 131 anos para inaugurar os bustos de Arrascaeta e Bruno Henrique.
+
+1513
+00:55:17,739 --> 00:55:18,480
+Só a favor.
+
+1514
+00:55:19,059 --> 00:55:23,239
+Não, já foi inaugurado, os dois, tá, na gávea.
+
+1515
+00:55:25,079 --> 00:55:26,880
+Quem são os dois próximos
+
+1516
+00:55:26,880 --> 00:55:28,280
+E aí foi da onde
+
+1517
+00:55:29,099 --> 00:55:30,239
+Surgiu esses nomes
+
+1518
+00:55:30,239 --> 00:55:31,300
+Aí tá essa votação
+
+1519
+00:55:31,300 --> 00:55:34,780
+O que me deixa
+
+1520
+00:55:34,780 --> 00:55:36,139
+Intrigado é
+
+1521
+00:55:36,139 --> 00:55:38,659
+Porque que fizeram um busto do
+
+1522
+00:55:38,659 --> 00:55:39,480
+Bruno Henrique
+
+1523
+00:55:40,760 --> 00:55:42,760
+Porque ele já é um busto
+
+1524
+00:55:42,760 --> 00:55:44,400
+Ele não tem expressão
+
+1525
+00:55:44,400 --> 00:55:46,119
+Às vezes elas
+
+1526
+00:55:46,119 --> 00:55:48,139
+Encerrou o contato, deixa ele lá
+
+1527
+00:55:48,139 --> 00:55:50,079
+Às vezes estão usando o busto dele pra jogar
+
+1528
+00:55:51,000 --> 00:55:51,739
+Às vezes
+
+1529
+00:55:53,239 --> 00:55:54,400
+Se machucar menos
+
+1530
+00:55:54,960 --> 00:55:55,480
+Né
+
+1531
+00:55:57,579 --> 00:55:59,420
+Tem menos expressão ali
+
+1532
+00:55:59,420 --> 00:56:01,420
+Mas só tem esses dois, será?
+
+1533
+00:56:02,239 --> 00:56:03,280
+Tem Zico
+
+1534
+00:56:03,280 --> 00:56:04,420
+Acho que o primeiro
+
+1535
+00:56:04,420 --> 00:56:06,880
+Acho que eles fizeram isso
+
+1536
+00:56:07,500 --> 00:56:08,019
+Recentemente
+
+1537
+00:56:08,679 --> 00:56:09,940
+Mas já deve ter outros
+
+1538
+00:56:09,940 --> 00:56:12,480
+Se tiver um gusto assim
+
+1539
+00:56:12,480 --> 00:56:14,559
+Nada contra o Bruno Henrique e o Arrascaeta
+
+1540
+00:56:14,559 --> 00:56:16,340
+Mas se tiver um gosto desses dois
+
+1541
+00:56:16,340 --> 00:56:18,119
+E não tiver do Zico
+
+1542
+00:56:18,780 --> 00:56:20,179
+Ah não, tem que ter do Zico
+
+1543
+00:56:20,179 --> 00:56:22,239
+Eu espero que tenha
+
+1544
+00:56:23,539 --> 00:56:26,099
+Mas não ter do imperador também é sacanagem.
+
+1545
+00:56:26,219 --> 00:56:27,820
+Sacanagem não, tinha que ser o próximo.
+
+1546
+00:56:28,000 --> 00:56:30,599
+Eu acho que um coisinho depois do Zico tinha que ser ele mesmo.
+
+1547
+00:56:31,500 --> 00:56:32,260
+Sabe o que é triste?
+
+1548
+00:56:33,099 --> 00:56:36,059
+Tô vendo aqui as percentagens dos 15 primeiros.
+
+1549
+00:56:36,320 --> 00:56:36,699
+Não.
+
+1550
+00:56:38,880 --> 00:56:39,980
+Eu vou te fazer a pergunta.
+
+1551
+00:56:40,239 --> 00:56:43,000
+Quem é Diego Ribas?
+
+1552
+00:56:44,719 --> 00:56:47,400
+Ah, tava na campanha lá de 2019, né?
+
+1553
+00:56:48,079 --> 00:56:49,619
+Se lia o Flamengo agora tudo.
+
+1554
+00:56:50,800 --> 00:56:51,800
+Acho que era o Métricão.
+
+1555
+00:56:53,239 --> 00:56:54,219
+Com a Clique, tá bom.
+
+1556
+00:56:54,380 --> 00:56:55,659
+Mas com aquele time,
+
+1557
+00:56:56,199 --> 00:56:57,920
+A Pauqueta ganhava.
+
+1558
+00:56:58,539 --> 00:56:59,860
+Ah não, com o Cabo errava.
+
+1559
+00:57:00,079 --> 00:57:01,679
+Aquele time ali tava um fulano.
+
+1560
+00:57:01,800 --> 00:57:02,760
+Até o Kiger do...
+
+1561
+00:57:02,760 --> 00:57:07,619
+Porque o Diego Ribas tá com 8%
+
+1562
+00:57:07,619 --> 00:57:09,579
+E o Adriano Imperador tá com 5%.
+
+1563
+00:57:10,380 --> 00:57:11,760
+Cara, foi errado isso.
+
+1564
+00:57:11,920 --> 00:57:12,460
+Foi errado.
+
+1565
+00:57:12,599 --> 00:57:14,599
+E eu vou te falar outra informação aqui.
+
+1566
+00:57:14,860 --> 00:57:15,940
+Outra informação aqui.
+
+1567
+00:57:18,360 --> 00:57:19,579
+O Oscar Schmidt
+
+1568
+00:57:21,199 --> 00:57:22,599
+Tá nessa lista.
+
+1569
+00:57:23,239 --> 00:57:25,340
+Com aproximadamente 2%
+
+1570
+00:57:25,340 --> 00:57:26,059
+Tá bom
+
+1571
+00:57:27,139 --> 00:57:28,760
+Perto do Adriano Imperador
+
+1572
+00:57:28,760 --> 00:57:30,900
+Essa é a informação
+
+1573
+00:57:30,900 --> 00:57:33,199
+E na frente, o Oscar Schmidt
+
+1574
+00:57:33,199 --> 00:57:34,360
+Que
+
+1575
+00:57:34,360 --> 00:57:36,960
+Tá na frente
+
+1576
+00:57:36,960 --> 00:57:37,820
+Do Pet
+
+1577
+00:57:37,820 --> 00:57:39,699
+Do Cunga
+
+1578
+00:57:39,699 --> 00:57:43,579
+O Pet era outro que já tinha que ter
+
+1579
+00:57:43,579 --> 00:57:44,400
+Já tinha que ter
+
+1580
+00:57:44,400 --> 00:57:46,079
+Pra fazer o Olímpico, mano
+
+1581
+00:57:46,079 --> 00:57:47,280
+Será que eles fizeram?
+
+1582
+00:57:47,320 --> 00:57:50,579
+Será que eles viram o Cintinha antes de abrir essa votação?
+
+1583
+00:57:50,900 --> 00:57:52,320
+É uma possibilidade
+
+1584
+00:57:53,239 --> 00:57:55,019
+Mano, se eu colocar o nome do Oscar Schmidt aqui dentro,
+
+1585
+00:57:55,760 --> 00:57:57,460
+Ele deveria jogar no Flamengo
+
+1586
+00:57:57,460 --> 00:57:59,079
+No basquete. Deve ser.
+
+1587
+00:57:59,579 --> 00:58:00,340
+Deve ser, né?
+
+1588
+00:58:00,780 --> 00:58:03,320
+Deve ser, eu espero que sim, às vezes, ou não, né?
+
+1589
+00:58:04,599 --> 00:58:05,800
+Só torcedor do Flamengo.
+
+1590
+00:58:06,019 --> 00:58:06,800
+Não sei, porque
+
+1591
+00:58:06,800 --> 00:58:09,159
+Aqui temos nomes interessantes
+
+1592
+00:58:09,159 --> 00:58:11,119
+Aqui, né? Evaristo de Macedo.
+
+1593
+00:58:11,119 --> 00:58:12,300
+Quem que é Evaristo de Macedo?
+
+1594
+00:58:13,019 --> 00:58:13,820
+Só tá um...
+
+1595
+00:58:14,420 --> 00:58:16,679
+Tá na frente do Jorge Jesus e do Oscar Schmidt.
+
+1596
+00:58:17,300 --> 00:58:18,480
+E do Petkovic.
+
+1597
+00:58:18,500 --> 00:58:20,579
+O Jorge Jesus, que é um anjo, então acho que
+
+1598
+00:58:20,579 --> 00:58:21,420
+Todo mundo quer ler, não é?
+
+1599
+00:58:21,519 --> 00:58:22,119
+Não, não é.
+
+1600
+00:58:23,239 --> 00:58:26,179
+Se fosse o homem seria Jorge Anjo
+
+1601
+00:58:26,179 --> 00:58:27,079
+Perfeito
+
+1602
+00:58:27,079 --> 00:58:29,599
+Mas aquilo ali
+
+1603
+00:58:29,599 --> 00:58:32,019
+É de fato um enviado de Deus
+
+1604
+00:58:32,019 --> 00:58:34,199
+O que ele fez por Flamengo
+
+1605
+00:58:34,199 --> 00:58:35,679
+Eu queria de volta
+
+1606
+00:58:35,679 --> 00:58:36,079
+Mas
+
+1607
+00:58:36,079 --> 00:58:39,800
+E com 0,57
+
+1608
+00:58:39,800 --> 00:58:41,539
+Tem alguém chamado Sávio
+
+1609
+00:58:41,539 --> 00:58:43,440
+Ah não, Sávio
+
+1610
+00:58:43,440 --> 00:58:44,900
+Não, não é Sávio
+
+1611
+00:58:44,900 --> 00:58:46,800
+É Sávio, não, tô ligado
+
+1612
+00:58:46,800 --> 00:58:48,760
+Ele saiu do Flamengo
+
+1613
+00:58:48,760 --> 00:58:51,360
+Por real talvez
+
+1614
+00:58:53,239 --> 00:58:54,980
+Que é pouca gente, então ele é realmente
+
+1615
+00:58:54,980 --> 00:58:56,099
+Meio craque, assim.
+
+1616
+00:58:56,260 --> 00:58:58,480
+E tem o Atcherson também.
+
+1617
+00:58:59,340 --> 00:59:00,599
+Ah, esse daí é...
+
+1618
+00:59:00,599 --> 00:59:03,139
+Eu acho que o Atcherson é de um time
+
+1619
+00:59:03,139 --> 00:59:05,380
+Bem icônico, né? Não é com quem ele jogou.
+
+1620
+00:59:06,519 --> 00:59:07,480
+Se ele
+
+1621
+00:59:07,480 --> 00:59:09,199
+Tava no time
+
+1622
+00:59:09,199 --> 00:59:11,239
+Do Zico ou dessa galera.
+
+1623
+00:59:12,320 --> 00:59:13,199
+Mas ele tava
+
+1624
+00:59:13,199 --> 00:59:14,519
+Num time icônico, assim.
+
+1625
+00:59:14,659 --> 00:59:17,239
+Mas eu não lembro que posição que ele jogava,
+
+1626
+00:59:17,300 --> 00:59:18,300
+Inclusive, mas...
+
+1627
+00:59:18,300 --> 00:59:20,900
+Ele esteve presente numa boa fase.
+
+1628
+00:59:21,099 --> 00:59:21,820
+Olha aí.
+
+1629
+00:59:24,500 --> 00:59:26,599
+Curioso, né? Então acho que é um nome lembrado, né?
+
+1630
+00:59:26,679 --> 00:59:28,300
+O nome
+
+1631
+00:59:28,300 --> 00:59:30,039
+A Thirson, que eu não tei H,
+
+1632
+00:59:30,599 --> 00:59:32,279
+Então é a Thirson.
+
+1633
+00:59:33,619 --> 00:59:33,960
+Etherson.
+
+1634
+00:59:35,840 --> 00:59:36,279
+Crack, não?
+
+1635
+00:59:36,659 --> 00:59:37,739
+Crack, o nome de crack.
+
+1636
+00:59:38,380 --> 00:59:39,820
+Pelo nome merece um busto.
+
+1637
+00:59:40,579 --> 00:59:43,559
+Etherson. Mas ele tá com 0,16%.
+
+1638
+00:59:43,559 --> 00:59:45,699
+Acho que agora a gente já pode ir pra
+
+1639
+00:59:46,179 --> 00:59:46,519
+ESports.
+
+1640
+00:59:47,800 --> 00:59:49,400
+De esportes, o que a gente tem ali?
+
+1641
+00:59:49,639 --> 00:59:51,559
+Teve a notícia no
+
+1642
+00:59:52,260 --> 00:59:53,800
+CS2 que vão trazer
+
+1643
+00:59:54,239 --> 00:59:58,279
+Estou gostando de volta da rotação de mapas que estava fora.
+
+1644
+00:59:58,480 --> 00:59:59,599
+Eu acho que o CS2...
+
+1645
+01:00:03,920 --> 01:00:06,420
+Quando migrou, acho que veio sem a clube.
+
+1646
+01:00:06,699 --> 01:00:07,780
+Não sei, não tenho certeza.
+
+1647
+01:00:08,360 --> 01:00:13,880
+E aí anunciaram, provavelmente, quando anunciar sim, vai entrar no circuito de mapas ali.
+
+1648
+01:00:14,480 --> 01:00:22,199
+O que na minha visão é mais alguma entidade tentando fazer com que o Fallein não se apresente esse ano.
+
+1649
+01:00:22,300 --> 01:00:27,440
+Porque ele anunciou a aposentadoria no começo do ano, que ele ia ser o último da carreira B.
+
+1650
+01:00:27,719 --> 01:00:28,159
+Exato.
+
+1651
+01:00:28,320 --> 01:00:32,960
+Só que a Clube é um grande mapa histórico do Fallein.
+
+1652
+01:00:33,559 --> 01:00:37,300
+Tanto que tem aquele tiro, não sei se você já viu esse vídeo, mas eu acho que ele tava no V3.
+
+1653
+01:00:38,320 --> 01:00:45,400
+Ele mata o cara na janelinha e tem uma porta esmocada que ele não tá vendo nada e ele simplesmente atira e mata o cara.
+
+1654
+01:00:46,179 --> 01:00:53,280
+Ele não abre nem o scope da AWP. Ele dá um tiro e mata. E aí, por conta desse tiro, ele fica no V1 e ganha o round.
+
+1655
+01:00:54,019 --> 01:01:00,199
+Então assim, é um mapa muito marcante, é um mapa bem legal. Quando eu comecei a jogar CS e eu gostava muito de jogar Cruble.
+
+1656
+01:01:00,199 --> 01:01:02,000
+O FalleN tá com quantos anos?
+
+1657
+01:01:02,480 --> 01:01:03,699
+Acho que ele tem uns 35
+
+1658
+01:01:03,699 --> 01:01:06,579
+Mas cara, o FalleN tá bem assim
+
+1659
+01:01:06,579 --> 01:01:08,000
+Tá bem rico, ganhou agora
+
+1660
+01:01:08,000 --> 01:01:10,219
+Foi o top 1 do mundo, não sei se você sabia
+
+1661
+01:01:10,219 --> 01:01:12,019
+Eu acho que caiu talvez
+
+1662
+01:01:12,800 --> 01:01:13,599
+Nesse último
+
+1663
+01:01:13,599 --> 01:01:16,239
+É que assim, o ranking da Valve não faz sentido
+
+1664
+01:01:16,239 --> 01:01:17,519
+Eles ganharam o campeonato
+
+1665
+01:01:17,519 --> 01:01:19,940
+Aí ficaram top 1, uma semana depois
+
+1666
+01:01:19,940 --> 01:01:21,059
+Tava top 2
+
+1667
+01:01:21,059 --> 01:01:23,519
+Acho que a Mousesports
+
+1668
+01:01:24,179 --> 01:01:26,219
+Ficou em primeiro e eu não sei porquê
+
+1669
+01:01:26,219 --> 01:01:28,760
+Mas enfim
+
+1670
+01:01:30,199 --> 01:01:32,000
+É que a FURIA é no mínimo
+
+1671
+01:01:32,000 --> 01:01:34,179
+Um dos três melhores times do mundo
+
+1672
+01:01:34,179 --> 01:01:36,000
+E jogou o último campeonato a Blast
+
+1673
+01:01:36,000 --> 01:01:38,039
+Que eles ganharam. Cara, excelente
+
+1674
+01:01:38,039 --> 01:01:39,780
+Campeonato. Jogaram muito.
+
+1675
+01:01:39,940 --> 01:01:41,719
+E o FAL tá parecendo um moleque.
+
+1676
+01:01:41,719 --> 01:01:43,840
+Esse aqui é o Levan Bale. Ele não é mais a
+
+1677
+01:01:43,840 --> 01:01:46,019
+WP, né? O Moulin é o
+
+1678
+01:01:46,019 --> 01:01:46,579
+Menino.
+
+1679
+01:01:47,800 --> 01:01:49,920
+É, ele tá parecendo. É que o FAL
+
+1680
+01:01:49,920 --> 01:01:51,940
+Ele tem a forma de professor já, né?
+
+1681
+01:01:51,980 --> 01:01:54,260
+Então ele é o inverso
+
+1682
+01:01:54,260 --> 01:01:55,380
+Do Neymar. Entendi.
+
+1683
+01:01:55,679 --> 01:01:58,119
+Ele novo já era velho, entendeu?
+
+1684
+01:01:58,380 --> 01:01:59,820
+O Neymar agora velho,
+
+1685
+01:02:00,199 --> 01:02:01,920
+Da menina. Ele era o
+
+1686
+01:02:02,679 --> 01:02:04,019
+Aquele cara que nasceu velho.
+
+1687
+01:02:04,260 --> 01:02:06,260
+É, o Benjamin Button.
+
+1688
+01:02:06,480 --> 01:02:07,780
+É, então ele sempre foi o
+
+1689
+01:02:07,780 --> 01:02:10,059
+Professor ali, o verdadeiro, né? Então...
+
+1690
+01:02:10,059 --> 01:02:12,079
+E dá aula, né? Dá aula.
+
+1691
+01:02:12,139 --> 01:02:13,619
+Dá aula, ensina os outros.
+
+1692
+01:02:13,980 --> 01:02:16,159
+O Fênix apanhou muito na mão
+
+1693
+01:02:16,159 --> 01:02:18,099
+Dele pra aprender smoking. Na cama,
+
+1694
+01:02:18,159 --> 01:02:18,340
+Inclusive.
+
+1695
+01:02:20,300 --> 01:02:21,719
+Então, vamos ver se
+
+1696
+01:02:21,719 --> 01:02:24,099
+Esse movimento da Valve aí
+
+1697
+01:02:24,099 --> 01:02:25,840
+Que tá todo mundo querendo que o FalleN fique
+
+1698
+01:02:26,940 --> 01:02:27,639
+Jogando, porque
+
+1699
+01:02:27,639 --> 01:02:29,780
+Ele realmente tá muito denso.
+
+1700
+01:02:30,199 --> 01:02:31,639
+E aí fica naquela de...
+
+1701
+01:02:31,639 --> 01:02:32,480
+E ele querendo sair.
+
+1702
+01:02:33,039 --> 01:02:34,460
+É, às vezes ele...
+
+1703
+01:02:35,059 --> 01:02:36,559
+Aposentar no áudio também é bom, né?
+
+1704
+01:02:36,719 --> 01:02:37,119
+É bom.
+
+1705
+01:02:37,280 --> 01:02:39,380
+Porque daí daqui uns anos ele pode falar, imagina se eu continuo.
+
+1706
+01:02:39,760 --> 01:02:40,739
+Imagina se eu continuasse.
+
+1707
+01:02:40,960 --> 01:02:41,360
+Aí...
+
+1708
+01:02:41,360 --> 01:02:43,019
+Aí ele pode fazer um Fallen vs Popó.
+
+1709
+01:02:43,599 --> 01:02:44,539
+Fallen vs Popó.
+
+1710
+01:02:45,239 --> 01:02:45,639
+É.
+
+1711
+01:02:45,780 --> 01:02:48,559
+Pode lançar um mix ali com...
+
+1712
+01:02:48,559 --> 01:02:50,820
+Porque eu jogo um mix com o Neymar, que joga CS também.
+
+1713
+01:02:51,039 --> 01:02:51,639
+Joga CS?
+
+1714
+01:02:51,780 --> 01:02:54,780
+Se ele perder essa posição de CEO dando vídeo,
+
+1715
+01:02:55,760 --> 01:02:57,800
+No mínimo ele vai conseguir umas placas de vídeo,
+
+1716
+01:02:57,900 --> 01:02:59,739
+Mas vai conseguir jogar um CS dele.
+
+1717
+01:03:00,199 --> 01:03:02,199
+E o salário
+
+1718
+01:03:02,199 --> 01:03:03,440
+Do Neymar eu acho que ajuda ainda
+
+1719
+01:03:03,440 --> 01:03:05,340
+Pelo menos uma placa de vídeo
+
+1720
+01:03:05,340 --> 01:03:07,579
+Dá, acho que um salário
+
+1721
+01:03:07,579 --> 01:03:10,219
+Dá pra parcelar
+
+1722
+01:03:10,219 --> 01:03:11,460
+Uma placa de vídeo
+
+1723
+01:03:11,460 --> 01:03:12,260
+E
+
+1724
+01:03:13,880 --> 01:03:15,179
+Falando em FA ainda
+
+1725
+01:03:15,179 --> 01:03:17,400
+A preocupação que é
+
+1726
+01:03:18,039 --> 01:03:19,699
+É que assim, a FURIA tá muito bem
+
+1727
+01:03:20,500 --> 01:03:21,360
+Top 1
+
+1728
+01:03:21,360 --> 01:03:23,000
+Top 3
+
+1729
+01:03:23,920 --> 01:03:24,440
+Oscilando
+
+1730
+01:03:25,099 --> 01:03:27,119
+Ponto de um ranking que eu não sei como funciona
+
+1731
+01:03:27,119 --> 01:03:27,980
+Certo
+
+1732
+01:03:27,980 --> 01:03:30,300
+Mas, e ele tá jogando bem
+
+1733
+01:03:30,300 --> 01:03:32,019
+Vai ter o Major
+
+1734
+01:03:32,019 --> 01:03:33,340
+Agora, eu acho que é
+
+1735
+01:03:33,340 --> 01:03:34,739
+Novembro, dezembro
+
+1736
+01:03:35,719 --> 01:03:37,539
+Que é o, eu não sei
+
+1737
+01:03:37,539 --> 01:03:39,360
+O Major é o último campeonato dele
+
+1738
+01:03:39,360 --> 01:03:41,139
+Se até o final do ano tem mais um
+
+1739
+01:03:42,500 --> 01:03:43,719
+Mas, vai ser um
+
+1740
+01:03:43,719 --> 01:03:45,760
+Se for o último, é o penúltimo campeonato dele
+
+1741
+01:03:46,280 --> 01:03:47,900
+Mas tá bem, a furia tá
+
+1742
+01:03:47,900 --> 01:03:49,940
+No topo, só que assim
+
+1743
+01:03:49,940 --> 01:03:51,679
+Tem um mês e pouco pra
+
+1744
+01:03:51,679 --> 01:03:52,840
+Acabar, inclusive
+
+1745
+01:03:53,780 --> 01:03:55,639
+E aí se de fato ele aposentar
+
+1746
+01:03:55,639 --> 01:03:57,500
+Que eu acho que é o que vai acontecer mesmo
+
+1747
+01:03:57,980 --> 01:04:01,260
+Vai assumir o lugar dele, né? De de capitão ali da Flore,
+
+1748
+01:04:01,340 --> 01:04:05,139
+Porque ele é uma galera que é muito boa assim junto e eu não
+
+1749
+01:04:05,139 --> 01:04:07,820
+Sei se vai ficar junto com a série do né? Seria uma pena
+
+1750
+01:04:09,099 --> 01:04:12,719
+Desse time, né? Acho que seria legal achar alguém a altura,
+
+1751
+01:04:12,900 --> 01:04:17,380
+Mas quem que seria, né? O Neymar tá tá por aí. Ele tá
+
+1752
+01:04:17,960 --> 01:04:21,320
+Investindo em segurança, né? Ah, ele tá investindo, tá
+
+1753
+01:04:21,860 --> 01:04:25,679
+Investindo também na cadeira fora dos gramados. Exato.
+
+1754
+01:04:27,559 --> 01:04:29,559
+De LOL, o que que tem, meus amigos?
+
+1755
+01:04:30,000 --> 01:04:35,739
+De LOL, aconteceu algumas coisas interessantes, eu na janela de transferências.
+
+1756
+01:04:38,360 --> 01:04:39,659
+Alexa, acende a luz do quarto.
+
+1757
+01:04:41,220 --> 01:04:41,920
+Tudo bem.
+
+1758
+01:04:43,400 --> 01:04:44,940
+Alexa, acende a luz da sacada.
+
+1759
+01:04:45,920 --> 01:04:46,679
+Tudo bem.
+
+1760
+01:04:47,079 --> 01:04:49,900
+Às vezes, pra uma palha elétrica, num dia 17.
+
+1761
+01:04:50,420 --> 01:04:53,119
+É, atrasou um dia, dois dias, né, que é meia-noite agora.
+
+1762
+01:04:54,280 --> 01:04:55,599
+É, a gente tá gravando.
+
+1763
+01:04:56,199 --> 01:04:57,460
+É que deve ser
+
+1764
+01:04:58,199 --> 01:04:58,980
+Na Austrália, ó,
+
+1765
+01:04:59,000 --> 01:04:59,860
+Como eu tô te dizendo.
+
+1766
+01:05:01,219 --> 01:05:29,519
+Tá, então voltando aqui pro nosso depoição, mas no UOL teve o BRTT, que é um jogador icônico, ali do, a posição de AD Carry, assumiu um cargo executivo na Penguini, que teve um ano péssimo no campeonato esse ano, e o mais interessante é que ele tem um cargo de, tipo, um executivo como diretor de cultura,
+
+1767
+01:05:30,280 --> 01:05:31,199
+Diretor de cultura
+
+1768
+01:05:31,199 --> 01:05:33,460
+Que não sabe o que é isso
+
+1769
+01:05:33,460 --> 01:05:35,019
+Mas aparentemente deve atuar
+
+1770
+01:05:35,019 --> 01:05:38,199
+E ao lado do maestro
+
+1771
+01:05:38,199 --> 01:05:39,860
+Que era um head coach
+
+1772
+01:05:39,860 --> 01:05:41,579
+Que agora assume uma posição de
+
+1773
+01:05:41,579 --> 01:05:42,860
+General manager
+
+1774
+01:05:44,019 --> 01:05:46,199
+Então um ex-jogador assume uma posição
+
+1775
+01:05:46,199 --> 01:05:47,739
+Executiva que ninguém sabe o que é
+
+1776
+01:05:47,739 --> 01:05:49,760
+E um coach
+
+1777
+01:05:49,760 --> 01:05:51,739
+Assume uma posição de gerente
+
+1778
+01:05:51,739 --> 01:05:54,539
+Da line-up
+
+1779
+01:05:54,539 --> 01:05:54,940
+De wall
+
+1780
+01:05:54,940 --> 01:05:58,500
+E aí quem é o coach
+
+1781
+01:05:58,500 --> 01:05:59,619
+Também ninguém sabe
+
+1782
+01:06:00,000 --> 01:06:03,480
+Mas vai se formar esse time da Pain aí
+
+1783
+01:06:04,179 --> 01:06:05,219
+Pra 2027.
+
+1784
+01:06:06,179 --> 01:06:07,579
+Jason Wayne e...
+
+1785
+01:06:07,579 --> 01:06:08,179
+Hum?
+
+1786
+01:06:09,099 --> 01:06:10,739
+Jason Wayne e...
+
+1787
+01:06:10,739 --> 01:06:12,000
+É, vai ser coach.
+
+1788
+01:06:12,539 --> 01:06:13,320
+Exato, exato.
+
+1789
+01:06:13,500 --> 01:06:15,780
+Se precisar de alguém, um milhão de jogadores ali.
+
+1790
+01:06:15,940 --> 01:06:16,300
+Exato.
+
+1791
+01:06:16,440 --> 01:06:18,139
+Ou às vezes o próprio Robert Pattinson
+
+1792
+01:06:18,139 --> 01:06:19,199
+Pode entrar nessa posição.
+
+1793
+01:06:19,340 --> 01:06:20,559
+É meio ad-coach também.
+
+1794
+01:06:20,739 --> 01:06:21,239
+Da Pain.
+
+1795
+01:06:21,480 --> 01:06:24,579
+A FURIA no LoL, né,
+
+1796
+01:06:24,619 --> 01:06:26,039
+Que ao contrário do CS,
+
+1797
+01:06:26,199 --> 01:06:27,199
+Que é o topo do mundo,
+
+1798
+01:06:27,199 --> 01:06:29,940
+A FURIA não tá nem no topo
+
+1799
+01:06:29,940 --> 01:06:31,820
+Do Brasil, porque ficou um segundo
+
+1800
+01:06:31,820 --> 01:06:32,900
+Lá no último campeonato
+
+1801
+01:06:32,900 --> 01:06:35,420
+E nem no topo do Vietnã
+
+1802
+01:06:35,420 --> 01:06:36,559
+Inclusive
+
+1803
+01:06:38,519 --> 01:06:39,440
+Frenou bastante
+
+1804
+01:06:39,440 --> 01:06:41,440
+O Vietnã no play-in ali
+
+1805
+01:06:42,659 --> 01:06:43,920
+O topo do
+
+1806
+01:06:43,920 --> 01:06:45,460
+Energigo foi demitido
+
+1807
+01:06:45,460 --> 01:06:47,900
+O que eu acho que demorou um pouco
+
+1808
+01:06:47,900 --> 01:06:48,599
+Mas assim
+
+1809
+01:06:50,780 --> 01:06:52,360
+Mas tá no começo
+
+1810
+01:06:52,360 --> 01:06:53,699
+Ainda do Jornal da Transferência
+
+1811
+01:06:53,699 --> 01:06:55,500
+Porque tem muito contato com o Serra
+
+1812
+01:06:57,300 --> 01:06:59,079
+Dezembro, que daí eu acho que quando começa
+
+1813
+01:06:59,079 --> 01:07:00,659
+A ter mais movimentações,
+
+1814
+01:07:00,679 --> 01:07:03,199
+E os times fazem contratos,
+
+1815
+01:07:03,219 --> 01:07:04,800
+Os times não vão ter uma grande sacada,
+
+1816
+01:07:04,860 --> 01:07:07,340
+Que como o campeonato eles jogam no máximo
+
+1817
+01:07:07,340 --> 01:07:09,000
+Até essa janela de novembro,
+
+1818
+01:07:10,099 --> 01:07:10,980
+Considerando melhor
+
+1819
+01:07:10,980 --> 01:07:11,880
+As hipóteses,
+
+1820
+01:07:13,199 --> 01:07:14,980
+Dezembro e janeiro eu acho que eles não jogam.
+
+1821
+01:07:15,539 --> 01:07:17,239
+Então os times fazem o contrato
+
+1822
+01:07:17,239 --> 01:07:18,940
+Até o fim de novembro,
+
+1823
+01:07:18,960 --> 01:07:19,840
+Começo de dezembro,
+
+1824
+01:07:20,619 --> 01:07:23,360
+Aí encerra, e aí se renovar,
+
+1825
+01:07:23,840 --> 01:07:25,119
+Eles assinam o contrato
+
+1826
+01:07:25,119 --> 01:07:26,900
+Que começa um pouco antes
+
+1827
+01:07:27,800 --> 01:07:29,079
+Do campeonato
+
+1828
+01:07:29,079 --> 01:07:30,219
+Pra encerrar
+
+1829
+01:07:30,980 --> 01:07:33,159
+Então o contrato às vezes tem 10 meses
+
+1830
+01:07:33,159 --> 01:07:35,559
+Porque daí em vez de pagar
+
+1831
+01:07:35,559 --> 01:07:36,860
+Os 12 meses, eles pagam 10
+
+1832
+01:07:36,860 --> 01:07:39,639
+É tipo um décimo terceiro invertido
+
+1833
+01:07:39,639 --> 01:07:41,159
+Exato, eles recebem
+
+1834
+01:07:41,159 --> 01:07:42,519
+Só horas ou menos
+
+1835
+01:07:43,720 --> 01:07:45,599
+Então vai rolar
+
+1836
+01:07:45,599 --> 01:07:46,199
+Bastante coisa
+
+1837
+01:07:46,199 --> 01:07:48,119
+Podia fazer isso em futebol
+
+1838
+01:07:49,380 --> 01:07:50,739
+Décimo terceiro nem mais
+
+1839
+01:07:50,739 --> 01:07:51,280
+É caro
+
+1840
+01:07:51,860 --> 01:07:55,500
+É uns 3 campos de treinamento
+
+1841
+01:07:57,440 --> 01:07:59,139
+Pra empresa do Neymar
+
+1842
+01:07:59,139 --> 01:08:01,559
+Pra conseguir pagar esse décimo terceiro
+
+1843
+01:08:01,559 --> 01:08:04,179
+Teve a final
+
+1844
+01:08:04,179 --> 01:08:04,880
+Do Mundial também
+
+1845
+01:08:05,739 --> 01:08:06,960
+Que foi muito interessante
+
+1846
+01:08:06,960 --> 01:08:09,380
+Porque ferrou com o meu bolão do Mundial
+
+1847
+01:08:10,079 --> 01:08:12,019
+Que eu achei que a gente ia ganhar
+
+1848
+01:08:12,980 --> 01:08:13,980
+Eu acreditei
+
+1849
+01:08:13,980 --> 01:08:15,920
+Que o Faker velho
+
+1850
+01:08:16,600 --> 01:08:17,920
+Não iria ganhar de novo
+
+1851
+01:08:17,920 --> 01:08:19,899
+Depois de ter ganhado sete vezes
+
+1852
+01:08:19,899 --> 01:08:20,380
+Eu achei que
+
+1853
+01:08:21,340 --> 01:08:22,340
+Deu né
+
+1854
+01:08:22,340 --> 01:08:25,779
+Fui me preocupando muito porque ele chegou
+
+1855
+01:08:25,779 --> 01:08:26,600
+Até a semifinal
+
+1856
+01:08:27,199 --> 01:08:29,340
+E perdeu pra Bilibili
+
+1857
+01:08:29,340 --> 01:08:30,539
+O time chinês
+
+1858
+01:08:30,539 --> 01:08:33,300
+Que foi pra final com a Jinji
+
+1859
+01:08:33,300 --> 01:08:34,760
+Que eu tinha colocado como campeã
+
+1860
+01:08:34,760 --> 01:08:37,399
+Que vinha como top 1
+
+1861
+01:08:37,399 --> 01:08:39,079
+Da Coreia ali, tava muito bem
+
+1862
+01:08:39,840 --> 01:08:41,520
+Mas o jogador
+
+1863
+01:08:41,520 --> 01:08:42,119
+Chouvi
+
+1864
+01:08:42,119 --> 01:08:44,319
+É supostamente
+
+1865
+01:08:45,720 --> 01:08:47,079
+O herdeiro
+
+1866
+01:08:47,079 --> 01:08:49,659
+Do trono do LoL do Faker
+
+1867
+01:08:49,659 --> 01:08:51,640
+Mas ele tem
+
+1868
+01:08:51,640 --> 01:08:52,899
+Ele é um belo jogador
+
+1869
+01:08:52,899 --> 01:08:53,979
+Tá
+
+1870
+01:08:55,560 --> 01:08:56,739
+Mas ele
+
+1871
+01:08:57,199 --> 01:08:58,399
+Com muitas habilidades
+
+1872
+01:08:59,500 --> 01:09:00,520
+Ele tem muitas qualidades
+
+1873
+01:09:00,520 --> 01:09:03,619
+Ele é elegante de todo mundo
+
+1874
+01:09:03,619 --> 01:09:05,560
+Inclusive já ganhou
+
+1875
+01:09:05,560 --> 01:09:06,000
+Do Faker
+
+1876
+01:09:06,000 --> 01:09:09,659
+O único defeito dele, talvez os dois
+
+1877
+01:09:09,659 --> 01:09:10,859
+Defeitos dele, seja
+
+1878
+01:09:10,859 --> 01:09:13,640
+Perder pro Faker em final
+
+1879
+01:09:13,640 --> 01:09:14,119
+Do Mundial
+
+1880
+01:09:14,119 --> 01:09:17,180
+E um erro
+
+1881
+01:09:17,180 --> 01:09:19,600
+Mais amplo, que é simplesmente perder
+
+1882
+01:09:19,600 --> 01:09:20,479
+A final do Mundial
+
+1883
+01:09:21,260 --> 01:09:23,399
+Os dois grandes defeitos dele
+
+1884
+01:09:23,399 --> 01:09:25,600
+Então vamos ver se a gente
+
+1885
+01:09:27,760 --> 01:09:29,279
+São defeitos consideráveis
+
+1886
+01:09:29,279 --> 01:09:32,680
+O Thiogo não está conseguindo assumir
+
+1887
+01:09:32,680 --> 01:09:33,600
+Essa posição aí
+
+1888
+01:09:33,600 --> 01:09:36,079
+O Butcher só tem um defeito
+
+1889
+01:09:36,699 --> 01:09:37,539
+Que é rápido
+
+1890
+01:09:37,539 --> 01:09:40,520
+Que é uma das duas coisas
+
+1891
+01:09:40,520 --> 01:09:41,039
+Que ele faz
+
+1892
+01:09:41,039 --> 01:09:44,340
+O Thiogo faz um pouco mais
+
+1893
+01:09:44,340 --> 01:09:46,680
+De algumas coisas a mais
+
+1894
+01:09:46,680 --> 01:09:47,140
+Do que o Butcher
+
+1895
+01:09:47,140 --> 01:09:49,899
+Mas aparentemente em final de mundial
+
+1896
+01:09:49,899 --> 01:09:52,079
+Ele não consegue
+
+1897
+01:09:52,079 --> 01:09:54,260
+Performar, então às vezes nessa janela
+
+1898
+01:09:54,260 --> 01:09:54,979
+De transferência
+
+1899
+01:09:54,979 --> 01:09:59,880
+Isso aí, ó, tem, tem nem mais, tem esse outro...
+
+1900
+01:10:01,000 --> 01:10:01,659
+Tem
+
+1901
+01:10:01,659 --> 01:10:06,640
+Tem Robert Pattinson
+
+1902
+01:10:06,640 --> 01:10:08,619
+Tem Robert Pattinson, tem a Zendaya
+
+1903
+01:10:08,619 --> 01:10:09,520
+Tem a Zendaya
+
+1904
+01:10:11,500 --> 01:10:13,140
+Temas gerais aí
+
+1905
+01:10:13,140 --> 01:10:15,079
+Vamos finalmente falar de
+
+1906
+01:10:15,079 --> 01:10:15,539
+GTA
+
+1907
+01:10:15,539 --> 01:10:18,500
+Nota 99
+
+1908
+01:10:18,500 --> 01:10:20,539
+E lançamento recorde
+
+1909
+01:10:20,539 --> 01:10:22,260
+É, tudo que
+
+1910
+01:10:22,260 --> 01:10:25,060
+Vem em alta eu já desconfio um pouco
+
+1911
+01:10:25,060 --> 01:10:26,920
+Não sei se eu confio tanto no gostalheio
+
+1912
+01:10:26,920 --> 01:10:28,359
+Cara, é
+
+1913
+01:10:28,359 --> 01:10:29,319
+O gostalheio
+
+1914
+01:10:31,000 --> 01:10:31,199
+Tá
+
+1915
+01:10:31,199 --> 01:10:35,239
+Não tá indo bem, assim, nos últimos tempos
+
+1916
+01:10:35,239 --> 01:10:36,899
+Mas as duas coisas
+
+1917
+01:10:36,899 --> 01:10:38,699
+De GTA que eu acho que mais impressionou
+
+1918
+01:10:38,699 --> 01:10:40,399
+Que a gente, por goleiro, conhece
+
+1919
+01:10:40,399 --> 01:10:42,640
+É que o jogo
+
+1920
+01:10:42,640 --> 01:10:44,779
+Ele já podia baixar antes de
+
+1921
+01:10:44,779 --> 01:10:46,220
+Ele se tornar drogável
+
+1922
+01:10:46,779 --> 01:10:48,960
+Ele tem 200 e poucos GB
+
+1923
+01:10:49,699 --> 01:10:50,180
+Certo
+
+1924
+01:10:50,180 --> 01:10:52,699
+Sendo que o console de Play já tem 800
+
+1925
+01:10:52,699 --> 01:10:54,739
+Entendeu? Um quarto, pelo menos, do
+
+1926
+01:10:54,739 --> 01:10:56,039
+Do console, certo?
+
+1927
+01:10:56,739 --> 01:10:58,760
+Ok. E aí eles vão lançar
+
+1928
+01:10:58,760 --> 01:11:00,060
+Um giga e meio a mais
+
+1929
+01:11:01,100 --> 01:11:02,479
+Pra alguma coisa
+
+1930
+01:11:02,479 --> 01:11:03,380
+Anti-pirataria
+
+1931
+01:11:04,760 --> 01:11:06,000
+Anti-pirataria
+
+1932
+01:11:06,000 --> 01:11:08,659
+Que é talvez a primeira empresa
+
+1933
+01:11:09,380 --> 01:11:10,960
+A se movimentar
+
+1934
+01:11:10,960 --> 01:11:13,239
+Contra a engenharia reversa
+
+1935
+01:11:13,239 --> 01:11:14,000
+Com o uso de A
+
+1936
+01:11:14,819 --> 01:11:15,439
+Como?
+
+1937
+01:11:15,979 --> 01:11:19,180
+Não faço ideia, mas aparentemente é a tentativa deles
+
+1938
+01:11:20,060 --> 01:11:20,680
+E
+
+1939
+01:11:20,680 --> 01:11:23,060
+Isso pode se dar certo com o adicionar um produto
+
+1940
+01:11:23,060 --> 01:11:24,619
+Pra Rockstar que só faz videogames
+
+1941
+01:11:24,619 --> 01:11:27,000
+Com espaço de tempo muito
+
+1942
+01:11:27,000 --> 01:11:29,140
+Muito longo, mas fazem belos videogames
+
+1943
+01:11:31,000 --> 01:11:31,699
+E o código de data.
+
+1944
+01:11:32,039 --> 01:11:32,560
+Certo.
+
+1945
+01:11:32,760 --> 01:11:34,899
+Mas se isso virar um produto,
+
+1946
+01:11:35,079 --> 01:11:36,039
+Tem certeza que a Adobe
+
+1947
+01:11:36,039 --> 01:11:37,300
+E a própria Microsoft,
+
+1948
+01:11:38,180 --> 01:11:40,260
+Que se tivesse uma engenharia reversa
+
+1949
+01:11:40,260 --> 01:11:41,140
+Na época do Steve Jobs,
+
+1950
+01:11:41,460 --> 01:11:42,220
+Tava fugido.
+
+1951
+01:11:42,539 --> 01:11:44,979
+Não, o PowerPoint estava lá na Apple.
+
+1952
+01:11:45,140 --> 01:11:45,380
+Tava.
+
+1953
+01:11:45,680 --> 01:11:46,659
+Mas não teve,
+
+1954
+01:11:46,819 --> 01:11:47,880
+Ele acabou surtando.
+
+1955
+01:11:48,279 --> 01:11:49,600
+Mas a Adobe e a Microsoft,
+
+1956
+01:11:49,699 --> 01:11:50,840
+Com certeza, tem interesse.
+
+1957
+01:11:51,020 --> 01:11:53,000
+O problema que eu imagino é
+
+1958
+01:11:53,000 --> 01:11:55,659
+Se a IA consegue fazer
+
+1959
+01:11:55,659 --> 01:11:56,819
+Uma engenharia reversa
+
+1960
+01:11:56,819 --> 01:11:58,220
+Desse produto
+
+1961
+01:11:58,220 --> 01:11:59,979
+Que impede a
+
+1962
+01:11:59,979 --> 01:12:01,960
+Engineering reverse. Entendi. E isso
+
+1963
+01:12:01,960 --> 01:12:03,539
+Ficar num ciclo e aí
+
+1964
+01:12:03,539 --> 01:12:05,479
+Mais persistente vai ganhar essa grana. Porque
+
+1965
+01:12:05,479 --> 01:12:08,140
+A IA olha pra engineering reverse do jogo
+
+1966
+01:12:08,140 --> 01:12:09,899
+Não tem nada pra ela. Exato.
+
+1967
+01:12:10,739 --> 01:12:12,000
+Se você fizer engineering reverse
+
+1968
+01:12:12,000 --> 01:12:13,800
+A dela, você consegue fazer a dela e do jogo.
+
+1969
+01:12:14,039 --> 01:12:16,000
+Exatamente. Então às vezes facilita
+
+1970
+01:12:16,000 --> 01:12:17,159
+O teu processo. E
+
+1971
+01:12:17,159 --> 01:12:20,119
+Nada impede de fazer engineering reverse da IA
+
+1972
+01:12:20,119 --> 01:12:21,199
+De engineering reverse pra
+
+1973
+01:12:21,199 --> 01:12:23,819
+Não fazer engineering reverse de outra plataforma.
+
+1974
+01:12:24,260 --> 01:12:24,520
+Exato.
+
+1975
+01:12:25,439 --> 01:12:27,340
+Então vamos ver se a Rockstar
+
+1976
+01:12:28,220 --> 01:12:29,119
+Consegue ganhar essa guerra,
+
+1977
+01:12:29,159 --> 01:12:30,500
+Que eu acho pouco provável.
+
+1978
+01:12:31,239 --> 01:12:31,760
+Exato.
+
+1979
+01:12:32,439 --> 01:12:33,260
+Se ganhar,
+
+1980
+01:12:34,380 --> 01:12:35,619
+Vou ficar curioso.
+
+1981
+01:12:35,880 --> 01:12:37,899
+Tem que ver o que eles fizeram,
+
+1982
+01:12:37,920 --> 01:12:38,539
+Porque...
+
+1983
+01:12:38,539 --> 01:12:39,960
+E vão ter que vender pro Tesla.
+
+1984
+01:12:40,220 --> 01:12:41,520
+Vão ter que vender pro Tesla
+
+1985
+01:12:41,520 --> 01:12:43,899
+Para os carros de assinatura no Texas.
+
+1986
+01:12:44,020 --> 01:12:44,579
+Os carros de assinatura,
+
+1987
+01:12:44,680 --> 01:12:46,060
+Porque pra você fazer engenharia reversa
+
+1988
+01:12:46,060 --> 01:12:46,739
+No carro de assinatura,
+
+1989
+01:12:47,859 --> 01:12:49,039
+Um firmware ali,
+
+1990
+01:12:49,079 --> 01:12:49,479
+Um mindset,
+
+1991
+01:12:49,760 --> 01:12:52,039
+E deixar rodando ali de graça.
+
+1992
+01:12:52,779 --> 01:12:53,840
+Acho que é bem possível.
+
+1993
+01:12:54,100 --> 01:12:54,439
+É possível.
+
+1994
+01:12:55,199 --> 01:12:57,140
+O GTL está tão presente,
+
+1995
+01:12:57,140 --> 01:12:57,739
+Porque...
+
+1996
+01:12:58,220 --> 01:12:59,760
+Que o Zelda lançou
+
+1997
+01:12:59,760 --> 01:13:00,859
+Quando deu no Switch 2.
+
+1998
+01:13:01,859 --> 01:13:03,739
+Um remake do Ocarina of Time.
+
+1999
+01:13:04,399 --> 01:13:05,880
+Mas uma semana depois
+
+2000
+01:13:05,880 --> 01:13:08,100
+Já estava saindo um vídeo de pessoas jogando o Zelda
+
+2001
+01:13:08,760 --> 01:13:09,680
+Usando o CJ
+
+2002
+01:13:09,680 --> 01:13:11,159
+Com uma bazuca.
+
+2003
+01:13:11,760 --> 01:13:14,100
+Ou seja, nem o Zelda fugiu do GTA.
+
+2004
+01:13:14,500 --> 01:13:15,279
+Não fugiu do GTA.
+
+2005
+01:13:15,680 --> 01:13:17,300
+E é muito bom porque, assim,
+
+2006
+01:13:17,340 --> 01:13:19,439
+Não sei o quanto deve facilitar a jornada.
+
+2007
+01:13:19,560 --> 01:13:21,420
+Mas, assim, Zelda me parece um jogo mais
+
+2008
+01:13:22,500 --> 01:13:23,180
+Místico ali,
+
+2009
+01:13:23,380 --> 01:13:24,199
+Mais, né,
+
+2010
+01:13:24,680 --> 01:13:27,260
+Sem muita tecnologia. Uma bazuca
+
+2011
+01:13:28,479 --> 01:13:29,300
+Parece... Com o CJ
+
+2012
+01:13:29,300 --> 01:13:31,699
+E uma mochila jata.
+
+2013
+01:13:31,699 --> 01:13:34,020
+Uma mochila jata e uma bazuca, cara.
+
+2014
+01:13:34,159 --> 01:13:36,340
+Me parece um belo adianto, não se vê nada aí.
+
+2015
+01:13:36,539 --> 01:13:38,119
+Uma coisa que é interessante também aqui
+
+2016
+01:13:38,119 --> 01:13:39,859
+É, fiquei sabendo, né,
+
+2017
+01:13:39,859 --> 01:13:42,000
+Por boatos, que no GTA
+
+2018
+01:13:42,000 --> 01:13:44,140
+Não tem o carro do Elon Musk.
+
+2019
+01:13:44,520 --> 01:13:46,159
+Não. Quando eles olharam
+
+2020
+01:13:46,159 --> 01:13:46,699
+Pra ele e falaram
+
+2021
+01:13:48,000 --> 01:13:48,979
+Isso aí é demais.
+
+2022
+01:13:49,460 --> 01:13:50,100
+O quê?
+
+2023
+01:13:51,579 --> 01:13:54,000
+Fizeram isso aí, pô, isso aí é demais.
+
+2024
+01:13:54,279 --> 01:13:55,880
+Não sei o que foi agora.
+
+2025
+01:13:56,180 --> 01:13:57,979
+O Elon Musk podia lançar um carro
+
+2026
+01:13:58,220 --> 01:13:58,840
+A assinatura no GTA
+
+2027
+01:13:59,420 --> 01:14:01,500
+O dinheiro que você paga por assinatura
+
+2028
+01:14:01,500 --> 01:14:02,300
+No GTA
+
+2029
+01:14:03,079 --> 01:14:04,539
+Num jogo que já nasceu
+
+2030
+01:14:04,539 --> 01:14:07,840
+Se amanhã a Rockstar decide desligar
+
+2031
+01:14:07,840 --> 01:14:10,079
+O servidor, acabou o GTA
+
+2032
+01:14:10,079 --> 01:14:10,420
+Acabou
+
+2033
+01:14:11,699 --> 01:14:14,319
+Mas aí tá aí, vai lançar daqui a algumas horas
+
+2034
+01:14:15,279 --> 01:14:15,760
+Já
+
+2035
+01:14:15,760 --> 01:14:18,180
+Que tem acesso antecipado já tá rodando
+
+2036
+01:14:18,180 --> 01:14:19,659
+Aí, mas
+
+2037
+01:14:20,300 --> 01:14:22,140
+A fanbase de GTA é muito
+
+2038
+01:14:22,140 --> 01:14:24,239
+Contra ver, então aparentemente as views
+
+2039
+01:14:24,239 --> 01:14:26,000
+Não estão tão altas porque eles não querem ver
+
+2040
+01:14:26,600 --> 01:14:28,079
+Eles querem jogar, porque todo mundo
+
+2041
+01:14:28,079 --> 01:14:29,520
+Está esperando ali
+
+2042
+01:14:29,520 --> 01:14:32,479
+E a minha
+
+2043
+01:14:32,479 --> 01:14:34,220
+Grande preocupação, na verdade
+
+2044
+01:14:34,220 --> 01:14:35,359
+É que a gente está num
+
+2045
+01:14:36,359 --> 01:14:37,720
+Cenário, a gente está num
+
+2046
+01:14:37,720 --> 01:14:39,899
+Tem a galera
+
+2047
+01:14:39,899 --> 01:14:41,920
+Adormecida, estava adormecida um tempo
+
+2048
+01:14:41,920 --> 01:14:42,359
+Estava
+
+2049
+01:14:43,460 --> 01:14:44,039
+Bem
+
+2050
+01:14:46,380 --> 01:14:47,779
+Nem adormecida, estava
+
+2051
+01:14:47,779 --> 01:14:48,779
+Em bernação
+
+2052
+01:14:50,020 --> 01:14:51,359
+Mas está aí
+
+2053
+01:14:52,399 --> 01:14:53,600
+Recorde de venda
+
+2054
+01:14:53,600 --> 01:14:54,939
+O hype veio aí
+
+2055
+01:14:56,000 --> 01:14:59,979
+Mas essa mesma galera, boa parte dela é a mesma galera que...
+
+2056
+01:15:00,000 --> 01:15:07,420
+Entre jogos da Rockstar, eles se contentam com o mesmo jogo que o Don't Go FIFA, né?
+
+2057
+01:15:07,500 --> 01:15:08,439
+Que eu guardo tanto nome.
+
+2058
+01:15:09,079 --> 01:15:09,960
+É, EA.
+
+2059
+01:15:10,260 --> 01:15:10,760
+EA, né?
+
+2060
+01:15:10,960 --> 01:15:11,960
+EA, tem que ter isso.
+
+2061
+01:15:12,180 --> 01:15:17,000
+Mas a minha preocupação é, a gente tá no fim do ano, o dólar tá em alta.
+
+2062
+01:15:17,319 --> 01:15:17,840
+Certo.
+
+2063
+01:15:18,020 --> 01:15:19,359
+A placa de vídeo tá cara.
+
+2064
+01:15:19,600 --> 01:15:20,119
+Certo.
+
+2065
+01:15:20,539 --> 01:15:23,279
+E o GTA veio custando 500 reais.
+
+2066
+01:15:23,560 --> 01:15:24,939
+500 a 600 reais.
+
+2067
+01:15:25,020 --> 01:15:27,539
+Porque a audição de loot é 600 reais.
+
+2068
+01:15:27,859 --> 01:15:28,300
+Certo.
+
+2069
+01:15:30,000 --> 01:15:31,840
+Fim do ano, que é
+
+2070
+01:15:31,840 --> 01:15:33,060
+O momento em que
+
+2071
+01:15:33,979 --> 01:15:35,300
+Essa mesma galera que
+
+2072
+01:15:35,300 --> 01:15:37,680
+Tava esperando GTA, comprou GTA
+
+2073
+01:15:37,680 --> 01:15:39,119
+Já gastou dinheiro com GTA
+
+2074
+01:15:39,920 --> 01:15:41,619
+Vai ter que gastar dinheiro
+
+2075
+01:15:41,619 --> 01:15:43,140
+Pra ir mesmo ver o que eles já tem
+
+2076
+01:15:43,140 --> 01:15:45,859
+Mas com um número diferente que é o EA
+
+2077
+01:15:45,859 --> 01:15:47,039
+Spots 27
+
+2078
+01:15:47,699 --> 01:15:50,180
+E vai perder todo o dinheiro
+
+2079
+01:15:50,180 --> 01:15:51,500
+Que eles gastaram ao longo do ano
+
+2080
+01:15:52,079 --> 01:15:53,819
+No EA 27, 26
+
+2081
+01:15:53,819 --> 01:15:56,140
+Pra construir o time
+
+2082
+01:15:56,140 --> 01:15:57,239
+Das melhores cartas
+
+2083
+01:15:57,840 --> 01:16:00,100
+E aí pagar de novo pelo mesmo jogo
+
+2084
+01:16:01,060 --> 01:16:02,300
+Sem o investimento
+
+2085
+01:16:02,300 --> 01:16:02,859
+Que ele fez
+
+2086
+01:16:02,859 --> 01:16:05,560
+E aí ter que gastar isso tudo de novo
+
+2087
+01:16:05,560 --> 01:16:06,500
+Então vamos ver o que é
+
+2088
+01:16:06,500 --> 01:16:09,319
+Esses jogadores que aparentemente já
+
+2089
+01:16:09,319 --> 01:16:11,439
+Vão ter investido todo o seu recurso
+
+2090
+01:16:11,439 --> 01:16:12,600
+Em GTA
+
+2091
+01:16:12,600 --> 01:16:14,560
+No mesmo jogo
+
+2092
+01:16:14,560 --> 01:16:17,000
+E as pessoas vão criticar o Tigrinho
+
+2093
+01:16:17,000 --> 01:16:18,680
+Vão criticar o Tibinho
+
+2094
+01:16:19,260 --> 01:16:21,600
+Ah não
+
+2095
+01:16:21,600 --> 01:16:23,300
+Porque a VESTA está acabando com o Brasil
+
+2096
+01:16:23,300 --> 01:16:25,899
+O FIFA já faz muito pior
+
+2097
+01:16:28,020 --> 01:16:30,220
+Uma parte menor da população
+
+2098
+01:16:30,220 --> 01:16:32,439
+Mas assim, o único mais gasto
+
+2099
+01:16:32,439 --> 01:16:33,319
+Eu não sei se é menor
+
+2100
+01:16:34,479 --> 01:16:35,960
+Tem que ver aí como que tá
+
+2101
+01:16:35,960 --> 01:16:37,779
+O play tá caro também, né, GTA
+
+2102
+01:16:39,180 --> 01:16:39,939
+Carioca, play
+
+2103
+01:16:39,939 --> 01:16:41,060
+Legal, assim
+
+2104
+01:16:43,340 --> 01:16:44,659
+Eu acho que é isso
+
+2105
+01:16:44,659 --> 01:16:45,520
+Falamos aí de
+
+2106
+01:16:46,520 --> 01:16:47,359
+Joguinho GTA
+
+2107
+01:16:47,359 --> 01:16:50,699
+O Robert Pattinson no papel de 007
+
+2108
+01:16:52,140 --> 01:16:53,119
+Last one seat
+
+2109
+01:16:53,899 --> 01:16:54,699
+Aparentemente vai
+
+2110
+01:16:54,699 --> 01:16:56,840
+É mais um papel aí que ele tá
+
+2111
+01:16:58,539 --> 01:17:00,020
+Acho que até o
+
+2112
+01:17:00,520 --> 01:17:01,659
+Até o fim do ano
+
+2113
+01:17:01,659 --> 01:17:03,039
+Ele aparece em mais umas
+
+2114
+01:17:03,039 --> 01:17:04,720
+Três franquias aí
+
+2115
+01:17:05,600 --> 01:17:07,560
+Como personagem da Marvel
+
+2116
+01:17:07,560 --> 01:17:09,619
+Da DC e do Star Wars
+
+2117
+01:17:09,619 --> 01:17:10,359
+Acho que é bem
+
+2118
+01:17:10,359 --> 01:17:13,319
+É, da DC ele já é
+
+2119
+01:17:13,319 --> 01:17:14,539
+E é o Batman com a NMU
+
+2120
+01:17:15,460 --> 01:17:17,180
+Que não tá cumprindo com a NMU
+
+2121
+01:17:17,180 --> 01:17:19,779
+E é burro, que não é nem detetive nem forte
+
+2122
+01:17:19,779 --> 01:17:20,920
+Então é um Batman
+
+2123
+01:17:21,659 --> 01:17:23,460
+Não só é depressivo mesmo
+
+2124
+01:17:24,239 --> 01:17:25,739
+Se você chamasse ele de
+
+2125
+01:17:27,239 --> 01:17:28,600
+Porque seria mais tranquilo
+
+2126
+01:17:28,600 --> 01:17:29,720
+Não pega o nome do Batman
+
+2127
+01:17:29,720 --> 01:17:32,300
+Ele vai assumir o papel de 007
+
+2128
+01:17:32,300 --> 01:17:33,359
+Não sei como vai ser
+
+2129
+01:17:33,359 --> 01:17:34,960
+O que me interessa é que na lista
+
+2130
+01:17:34,960 --> 01:17:36,520
+Deveria ser o 008
+
+2131
+01:17:37,479 --> 01:17:38,760
+Não, eles mataram o nome
+
+2132
+01:17:38,760 --> 01:17:39,760
+Sempre o 006
+
+2133
+01:17:40,800 --> 01:17:42,819
+Não sei se na lore ali teve
+
+2134
+01:17:42,819 --> 01:17:45,359
+Mas é sempre o 007
+
+2135
+01:17:45,880 --> 01:17:46,600
+Pode crer
+
+2136
+01:17:46,600 --> 01:17:47,539
+Ficou igual
+
+2137
+01:17:47,539 --> 01:17:49,880
+Mas o que eu achei legal é que na lista
+
+2138
+01:17:49,880 --> 01:17:53,340
+De pessoas pra atuar nesse filme com o Robert Pattinson
+
+2139
+01:17:53,340 --> 01:17:54,359
+Sabe quem tava?
+
+2140
+01:17:55,579 --> 01:17:56,460
+Fernando Torres
+
+2141
+01:17:57,239 --> 01:17:57,960
+O papel de vilã.
+
+2142
+01:17:58,539 --> 01:18:00,979
+A Fernanda Torres é o papel de vilã? Exato.
+
+2143
+01:18:01,739 --> 01:18:03,119
+Interessante. E essa premissa
+
+2144
+01:18:03,119 --> 01:18:04,779
+Já, assim, o Robert Pattinson tá lá
+
+2145
+01:18:04,779 --> 01:18:07,119
+Na surpresa, né? Então, é mais um filme
+
+2146
+01:18:07,119 --> 01:18:09,020
+Pra ele. Não, eu tava esperando
+
+2147
+01:18:09,020 --> 01:18:10,840
+Que ele aparecesse. Mas ter alguém
+
+2148
+01:18:10,840 --> 01:18:13,319
+Que é o Batman e é o vampiro
+
+2149
+01:18:13,319 --> 01:18:14,460
+No preto do chão
+
+2150
+01:18:14,460 --> 01:18:16,619
+E mais 800 personagens
+
+2151
+01:18:16,619 --> 01:18:18,880
+Só desse ano, com o
+
+2152
+01:18:18,880 --> 01:18:20,020
+Fernando Torres de vilã,
+
+2153
+01:18:21,539 --> 01:18:22,739
+Cara, é uma
+
+2154
+01:18:22,739 --> 01:18:25,060
+Boa premissa com o filme. E eu já gostei.
+
+2155
+01:18:25,220 --> 01:18:26,840
+É uma forma pro sucesso, eu acho que
+
+2156
+01:18:28,239 --> 01:18:29,920
+Que vale a pena e eu acho que é o que falta
+
+2157
+01:18:29,920 --> 01:18:32,340
+Pros Araneiros 7 conquistar mais o público brasileiro
+
+2158
+01:18:32,340 --> 01:18:34,000
+O que pode acontecer também é que
+
+2159
+01:18:34,000 --> 01:18:36,000
+Às vezes a Zendé vai
+
+2160
+01:18:36,000 --> 01:18:37,939
+Interpretar a Fernanda Torres
+
+2161
+01:18:38,579 --> 01:18:39,420
+Interpretando o vilão
+
+2162
+01:18:40,239 --> 01:18:41,659
+É uma possibilidade também
+
+2163
+01:18:41,659 --> 01:18:42,460
+Sim
+
+2164
+01:18:43,359 --> 01:18:45,960
+Mas acho que é isso, podemos partir
+
+2165
+01:18:45,960 --> 01:18:47,319
+Pro bloco final que é
+
+2166
+01:18:48,199 --> 01:18:50,420
+A agenda Ronaldinho
+
+2167
+01:18:50,420 --> 01:18:51,319
+Que a gente
+
+2168
+01:18:52,279 --> 01:18:53,619
+Gosta muito do
+
+2169
+01:18:53,619 --> 01:18:56,140
+Do programa do Tracnet e ele faz
+
+2170
+01:18:56,140 --> 01:18:57,800
+A agenda do Neymar
+
+2171
+01:18:58,239 --> 01:19:00,039
+Da Neymar. Um objetivo de
+
+2172
+01:19:01,840 --> 01:19:02,699
+Humilhar, não, né?
+
+2173
+01:19:02,739 --> 01:19:03,640
+Mas talvez expor
+
+2174
+01:19:04,340 --> 01:19:04,819
+Coincidências.
+
+2175
+01:19:05,720 --> 01:19:08,239
+Não. Ninguém aqui trabalha
+
+2176
+01:19:08,239 --> 01:19:09,579
+Com a informação. Não.
+
+2177
+01:19:10,420 --> 01:19:11,399
+Nem o Cartané.
+
+2178
+01:19:11,640 --> 01:19:14,119
+Nem o Cartané. A agenda dele
+
+2179
+01:19:14,119 --> 01:19:16,000
+Lá é pra dar visibilidade
+
+2180
+01:19:16,000 --> 01:19:17,800
+Porque a gente quer acompanhar o Neymar.
+
+2181
+01:19:18,619 --> 01:19:19,880
+Mas quem anda pra Neymar?
+
+2182
+01:19:20,060 --> 01:19:20,779
+Pois o Deus.
+
+2183
+01:19:21,239 --> 01:19:21,720
+E...
+
+2184
+01:19:23,260 --> 01:19:24,640
+É difícil acompanhar ele no campo?
+
+2185
+01:19:25,460 --> 01:19:26,119
+Não é difícil.
+
+2186
+01:19:27,079 --> 01:19:28,520
+Jogando ou não jogando
+
+2187
+01:19:28,520 --> 01:19:30,899
+Se estiver jogando com ele lá também é difícil de acompanhar
+
+2188
+01:19:30,899 --> 01:19:32,880
+Mas aí a gente pensou em algo melhor
+
+2189
+01:19:32,880 --> 01:19:34,699
+Algo mais divertido de acompanhar
+
+2190
+01:19:34,699 --> 01:19:35,880
+Que é a agenda
+
+2191
+01:19:35,880 --> 01:19:38,760
+A agenda completamente aleatória
+
+2192
+01:19:38,760 --> 01:19:39,920
+E avulsa
+
+2193
+01:19:39,920 --> 01:19:41,920
+Do Ronaldinho Veloso
+
+2194
+01:19:41,920 --> 01:19:42,300
+Que
+
+2195
+01:19:44,239 --> 01:19:46,000
+Não posta nada
+
+2196
+01:19:46,000 --> 01:19:46,859
+Em nenhum dos sitios
+
+2197
+01:19:46,859 --> 01:19:48,600
+Um grande mistério
+
+2198
+01:19:48,600 --> 01:19:50,199
+Muita coisa aqui é
+
+2199
+01:19:50,199 --> 01:19:53,039
+Uma grande suposição
+
+2200
+01:19:53,039 --> 01:19:54,560
+Baseada em
+
+2201
+01:19:56,199 --> 01:19:58,340
+Eventos do que no Ronaldinho Gaúcho. É baseado em evidências.
+
+2202
+01:19:58,939 --> 01:19:59,279
+Exato.
+
+2203
+01:20:00,000 --> 01:20:00,600
+Fazendo evidências.
+
+2204
+01:20:01,359 --> 01:20:07,899
+A gente olhando ali o perfil do Ronaldinho Gaúcho, entendendo o que ele vai estar afim de fazer.
+
+2205
+01:20:08,420 --> 01:20:08,859
+Exato.
+
+2206
+01:20:09,000 --> 01:20:10,380
+Nessa semana, inclusive, né?
+
+2207
+01:20:10,460 --> 01:20:12,199
+Porque a gente vai estar acompanhando semanalmente.
+
+2208
+01:20:13,100 --> 01:20:13,880
+Semanalmente a notícia.
+
+2209
+01:20:13,920 --> 01:20:17,979
+A gente vai ver o pão e a gente pode puxar aí, ó, a agenda dele.
+
+2210
+01:20:18,199 --> 01:20:18,699
+Vamos lá.
+
+2211
+01:20:19,140 --> 01:20:25,859
+Então hoje, hoje à noite, um evento aí em Mogi das Cruzes.
+
+2212
+01:20:26,039 --> 01:20:26,500
+Qual nome?
+
+2213
+01:20:27,880 --> 01:20:28,520
+Coach
+
+2214
+01:20:28,520 --> 01:20:31,119
+Da masterclass
+
+2215
+01:20:31,119 --> 01:20:33,399
+Ou comportamento por trás dos resultados.
+
+2216
+01:20:33,960 --> 01:20:34,600
+Legal.
+
+2217
+01:20:35,100 --> 01:20:37,619
+Ele tá voltando pra carreira
+
+2218
+01:20:37,619 --> 01:20:38,859
+De atleta, é importante
+
+2219
+01:20:38,859 --> 01:20:41,340
+Estar em cima de resultado.
+
+2220
+01:20:41,859 --> 01:20:43,380
+Exato, ele tem que estar...
+
+2221
+01:20:43,380 --> 01:20:44,460
+Antes
+
+2222
+01:20:45,359 --> 01:20:47,399
+De fazer resultado, você tem que
+
+2223
+01:20:47,399 --> 01:20:48,640
+Ser coach, né?
+
+2224
+01:20:48,739 --> 01:20:51,619
+Porque daí você vira coach de você mesmo
+
+2225
+01:20:51,619 --> 01:20:53,300
+Pra você conseguir gerar resultado.
+
+2226
+01:20:53,819 --> 01:20:54,460
+Perfeito.
+
+2227
+01:20:54,460 --> 01:20:56,520
+O porto de você mesmo consegue
+
+2228
+01:20:56,520 --> 01:20:56,899
+De resultado
+
+2229
+01:20:58,380 --> 01:21:00,359
+Amanhã vai ter uma
+
+2230
+01:21:00,359 --> 01:21:01,939
+Aula de
+
+2231
+01:21:01,939 --> 01:21:03,539
+Workshop
+
+2232
+01:21:03,539 --> 01:21:05,399
+Ele vai participar
+
+2233
+01:21:05,399 --> 01:21:06,579
+De
+
+2234
+01:21:10,020 --> 01:21:10,859
+Upcycling
+
+2235
+01:21:10,859 --> 01:21:11,819
+Criativo
+
+2236
+01:21:12,739 --> 01:21:13,920
+Upcycling criativo
+
+2237
+01:21:13,920 --> 01:21:15,880
+É a cara dele, em Londres
+
+2238
+01:21:15,880 --> 01:21:18,880
+De Mojito das Curias pra Londres
+
+2239
+01:21:18,880 --> 01:21:19,739
+Exatamente
+
+2240
+01:21:19,739 --> 01:21:21,760
+Legal, é uma conexão interessante
+
+2241
+01:21:21,760 --> 01:21:23,479
+É isso aí
+
+2242
+01:21:24,460 --> 01:21:31,539
+E na sexta a gente entra em um evento em Blumenau.
+
+2243
+01:21:31,979 --> 01:21:32,800
+Vai voltar.
+
+2244
+01:21:33,079 --> 01:21:33,760
+Vai voltar.
+
+2245
+01:21:33,840 --> 01:21:35,880
+Já pega uma conexão no Lisboa e no Nol.
+
+2246
+01:21:35,979 --> 01:21:37,939
+Santa Catarina, ali direto.
+
+2247
+01:21:37,979 --> 01:21:39,479
+A festa é 80 por horas.
+
+2248
+01:21:40,819 --> 01:21:42,060
+É uma festa.
+
+2249
+01:21:42,420 --> 01:21:43,520
+Que dura 80 horas?
+
+2250
+01:21:43,859 --> 01:21:45,300
+Em Blumenau.
+
+2251
+01:21:46,180 --> 01:21:51,279
+Não, é uma festa que é dos anos 80.
+
+2252
+01:21:52,119 --> 01:21:52,819
+80 por
+
+2253
+01:21:52,819 --> 01:21:54,800
+Algumas horas.
+
+2254
+01:21:55,300 --> 01:21:57,300
+Tá bom. Não por 80.
+
+2255
+01:21:57,739 --> 01:21:59,180
+80 por horas.
+
+2256
+01:21:59,760 --> 01:22:01,220
+Entendi. Ele é dos anos 80.
+
+2257
+01:22:01,739 --> 01:22:02,239
+Ronaldinho.
+
+2258
+01:22:03,079 --> 01:22:05,180
+Esse Natalino. Tá por aí, né?
+
+2259
+01:22:05,380 --> 01:22:07,380
+Às vezes, já já ele aparece nos anos 80.
+
+2260
+01:22:07,600 --> 01:22:08,359
+Em algum momento.
+
+2261
+01:22:08,840 --> 01:22:09,579
+É isso.
+
+2262
+01:22:10,060 --> 01:22:11,100
+Acho que é improvável.
+
+2263
+01:22:11,500 --> 01:22:13,859
+No sábado, jogar...
+
+2264
+01:22:13,859 --> 01:22:15,119
+Ver um joguinho de futebol.
+
+2265
+01:22:15,619 --> 01:22:17,319
+Full em Manchester City.
+
+2266
+01:22:17,979 --> 01:22:19,659
+Manchester. Na Inglaterra.
+
+2267
+01:22:21,279 --> 01:22:23,359
+Vai fazer esse... É, bate e volta.
+
+2268
+01:22:23,380 --> 01:22:24,800
+É, conexão aqui.
+
+2269
+01:22:24,979 --> 01:22:26,659
+Ele pega a paz e o bom.
+
+2270
+01:22:27,439 --> 01:22:28,880
+Aí no domingo tem
+
+2271
+01:22:30,000 --> 01:22:31,300
+Um evento de
+
+2272
+01:22:31,300 --> 01:22:32,920
+Cultura. Tá bom.
+
+2273
+01:22:33,399 --> 01:22:34,659
+Nós estamos a favor do
+
+2274
+01:22:34,659 --> 01:22:37,359
+Fernando Arantes
+
+2275
+01:22:38,140 --> 01:22:39,199
+Do Ribeirão
+
+2276
+01:22:39,199 --> 01:22:40,300
+Comedien, Ribeirão Preto.
+
+2277
+01:22:41,279 --> 01:22:43,300
+Ah, chegando na iguatragem de novo.
+
+2278
+01:22:43,520 --> 01:22:45,340
+Não, Ribeirão Comedien da Inglaterra
+
+2279
+01:22:45,340 --> 01:22:45,899
+Seria...
+
+2280
+01:22:48,340 --> 01:22:48,880
+Diferenciado.
+
+2281
+01:22:49,380 --> 01:22:50,220
+Seria o único?
+
+2282
+01:22:51,380 --> 01:22:51,779
+É.
+
+2283
+01:22:51,939 --> 01:22:54,119
+Se ele for no Ribeirão Comer, eu não quero.
+
+2284
+01:22:54,500 --> 01:22:55,539
+Esse nome dele tá perto.
+
+2285
+01:22:55,779 --> 01:22:59,300
+Ele vai lá presenciar um show de stand up, né?
+
+2286
+01:23:00,500 --> 01:23:00,899
+Não.
+
+2287
+01:23:03,539 --> 01:23:04,739
+É stand up, é stand up.
+
+2288
+01:23:04,800 --> 01:23:05,760
+Vamos esconder, vamos esconder.
+
+2289
+01:23:06,180 --> 01:23:10,600
+Eu ia falar que Hernando Dorentz era uma tonteira, não sei como é Hernando Dorentz. Desculpa, Hernando Dorentz.
+
+2290
+01:23:11,500 --> 01:23:17,500
+Eu não sei quem é também, mas aparentemente o Ronaldinho sabe e vai dar prestigiando o trabalho do artista.
+
+2291
+01:23:17,579 --> 01:23:17,979
+Prestigiar.
+
+2292
+01:23:19,300 --> 01:23:20,859
+Melhor que a gente, né?
+
+2293
+01:23:21,300 --> 01:23:23,579
+Apoiando a cultura local.
+
+2294
+01:23:23,800 --> 01:23:24,439
+A cultura local.
+
+2295
+01:23:25,760 --> 01:23:26,600
+Segunda-feira.
+
+2296
+01:23:27,180 --> 01:23:28,119
+Ele vai assistir
+
+2297
+01:23:28,119 --> 01:23:30,159
+O jogo de futebol americano.
+
+2298
+01:23:30,380 --> 01:23:31,739
+Tá bom. Já vai para os Estados Unidos.
+
+2299
+01:23:32,100 --> 01:23:34,159
+Dos Bengals vs. Commanders.
+
+2300
+01:23:34,380 --> 01:23:35,460
+Bom jogo para ver.
+
+2301
+01:23:35,779 --> 01:23:36,260
+Landover.
+
+2302
+01:23:38,779 --> 01:23:40,840
+É um bom jogo para ver.
+
+2303
+01:23:41,039 --> 01:23:41,420
+Tá bom.
+
+2304
+01:23:41,500 --> 01:23:43,960
+Está bem essa temporada.
+
+2305
+01:23:44,239 --> 01:23:45,500
+Desde a Cinebillos Montes.
+
+2306
+01:23:45,899 --> 01:23:47,319
+E de repente
+
+2307
+01:23:48,800 --> 01:23:50,699
+Uma batida de fio de gol
+
+2308
+01:23:50,699 --> 01:23:51,520
+De letra
+
+2309
+01:23:51,520 --> 01:23:53,220
+Do Ronaldinho Gaúcho
+
+2310
+01:23:53,220 --> 01:23:56,039
+Vai tornar o evento muito mais interessante
+
+2311
+01:23:56,039 --> 01:23:57,100
+Debaixo da barreira?
+
+2312
+01:23:58,319 --> 01:24:00,819
+Ele chutou um fio de gol por debaixo da barreira
+
+2313
+01:24:00,819 --> 01:24:03,020
+Se fosse outra pessoa
+
+2314
+01:24:03,020 --> 01:24:04,060
+Eu duvido, mas ele
+
+2315
+01:24:04,060 --> 01:24:05,500
+Eu acho bem provável
+
+2316
+01:24:05,500 --> 01:24:08,819
+Eu sou dramatizado
+
+2317
+01:24:08,819 --> 01:24:09,500
+Com essa batida
+
+2318
+01:24:09,500 --> 01:24:11,300
+Eu sou muito feliz
+
+2319
+01:24:12,460 --> 01:24:13,960
+Chora com isso
+
+2320
+01:24:14,800 --> 01:24:16,380
+Terça-feira, evento
+
+2321
+01:24:18,279 --> 01:24:18,840
+Síndico
+
+2322
+01:24:19,560 --> 01:24:20,680
+Em Santarém.
+
+2323
+01:24:20,859 --> 01:24:22,659
+Na Paraíba.
+
+2324
+01:24:22,960 --> 01:24:24,939
+Já vai lá pra Paraíba depois de ver
+
+2325
+01:24:24,939 --> 01:24:25,680
+O jogo.
+
+2326
+01:24:26,600 --> 01:24:27,659
+Conexão síndico.
+
+2327
+01:24:28,399 --> 01:24:30,680
+Pra ele reclamar dos síndicos
+
+2328
+01:24:30,680 --> 01:24:32,779
+Na quadra do PSG.
+
+2329
+01:24:33,260 --> 01:24:35,399
+É, eu acho que provavelmente ele deve ter
+
+2330
+01:24:35,399 --> 01:24:37,220
+Jogador no campeonato, na quadra.
+
+2331
+01:24:37,800 --> 01:24:39,199
+Com seus defeitos.
+
+2332
+01:24:39,439 --> 01:24:41,020
+Porque os jogadores, eles saem, mas
+
+2333
+01:24:41,020 --> 01:24:42,119
+Esse jogo aqui do Curry,
+
+2334
+01:24:42,840 --> 01:24:44,680
+Vendo o problema na tábua de Madeira,
+
+2335
+01:24:44,760 --> 01:24:47,520
+Desse nível, desse calibre,
+
+2336
+01:24:48,560 --> 01:24:52,779
+Conhecem bem, sabem quando não tá legal, tá desaminhado,
+
+2337
+01:24:53,460 --> 01:24:56,619
+Tem uma lasca faltando, um ferrujado.
+
+2338
+01:24:56,760 --> 01:24:59,979
+Então, acho que tem propriedade pra reclamar.
+
+2339
+01:25:00,000 --> 01:25:04,300
+De repente, provavelmente ele ganhou o estacionato, mas tá no direito de reclamar também, né?
+
+2340
+01:25:04,319 --> 01:25:06,199
+Com certeza, ele tem todo o direito de reclamar.
+
+2341
+01:25:06,680 --> 01:25:08,279
+Todo mundo tem todo o direito.
+
+2342
+01:25:08,340 --> 01:25:18,279
+Então ele vai estar lá, com certeza, não só de corpo presente, mas assim, munido de informações e dados pra poder reclamar da quadra dele.
+
+2343
+01:25:18,500 --> 01:25:24,000
+E aliviado depois de ter visto o show da Fernanda Arantes ali, tá, em Tretino.
+
+2344
+01:25:24,000 --> 01:25:26,640
+Vai estar presente lá
+
+2345
+01:25:27,220 --> 01:25:29,600
+Provavelmente um dos que mais vai falar
+
+2346
+01:25:29,600 --> 01:25:30,760
+Nessa reunião
+
+2347
+01:25:30,760 --> 01:25:34,020
+E pronto, acho que é isso
+
+2348
+01:25:34,020 --> 01:25:36,460
+Semana que vem tem mais Agenda Ronaldinho Gaúcho
+
+2349
+01:25:37,399 --> 01:25:38,619
+Encerramos por aqui
+
+2350
+01:25:38,619 --> 01:25:39,600
+Na terça-feira
+
+2351
+01:25:39,600 --> 01:25:42,460
+Quarta-feira então, provavelmente na semana que vem
+
+2352
+01:25:43,159 --> 01:25:44,819
+Ou algum outro dia
+
+2353
+01:25:44,819 --> 01:25:45,079
+Qualquer
+
+2354
+01:25:45,720 --> 01:25:47,159
+Nosso programa é flexível
+
+2355
+01:25:47,779 --> 01:25:49,659
+Nós temos essa possibilidade
+
+2356
+01:25:50,340 --> 01:25:50,699
+Perfeito
+
+2357
+01:25:51,260 --> 01:25:51,779
+Então
+
+2358
+01:25:52,880 --> 01:25:55,020
+Em algum momento no futuro, que não vai ser hoje
+
+2359
+01:25:55,020 --> 01:25:55,680
+Tem certeza
+
+2360
+01:25:56,979 --> 01:25:58,939
+A gente não sabe nem quando vai sair
+
+2361
+01:25:58,939 --> 01:26:01,159
+Vai sair
+
+2362
+01:26:01,159 --> 01:26:02,720
+Em algum momento vai
+
+2363
+01:26:02,720 --> 01:26:05,079
+Então o que fica a registrar que isso
+
+2364
+01:26:05,079 --> 01:26:06,060
+Foi a agenda
+
+2365
+01:26:06,979 --> 01:26:08,600
+Das notícias da semana
+
+2366
+01:26:10,640 --> 01:26:12,100
+Até o dia 19
+
+2367
+01:26:12,100 --> 01:26:13,460
+Da última semana
+
+2368
+01:26:13,460 --> 01:26:15,960
+Anterior ao dia 19 de novembro
+
+2369
+01:26:16,819 --> 01:26:17,819
+Anterior a onde?
+
+2370
+01:26:19,920 --> 01:26:21,079
+A partir de 20
+
+2371
+01:26:21,079 --> 01:26:23,680
+Não, as notícias foram
+
+2372
+01:26:24,659 --> 01:26:25,220
+Antes
+
+2373
+01:26:25,220 --> 01:26:28,539
+E a agenda Ronaldinho é pra próxima semana
+
+2374
+01:26:28,539 --> 01:26:29,539
+Você tem essa qualidade
+
+2375
+01:26:29,539 --> 01:26:32,600
+As notícias são passadas e a agenda
+
+2376
+01:26:32,600 --> 01:26:33,939
+É pro futuro
+
+2377
+01:26:34,619 --> 01:26:35,180
+O Bruxo ele
+
+2378
+01:26:36,220 --> 01:26:37,680
+Todos os tempos na verdade
+
+2379
+01:26:37,680 --> 01:26:39,439
+Nos anos 80 aparentemente
+
+2380
+01:26:39,439 --> 01:26:41,260
+E semana que vem a gente vai
+
+2381
+01:26:41,899 --> 01:26:44,079
+Ver se a gente acha algum registro dele
+
+2382
+01:26:44,079 --> 01:26:45,159
+Em algum desses eventos
+
+2383
+01:26:45,159 --> 01:26:46,119
+Tomara, tomara
+
+2384
+01:26:47,859 --> 01:26:49,439
+No próximo a gente acerta
+
+2385
+01:26:49,439 --> 01:26:52,239
+Uma hora a gente vai conseguir esse registro
+
+2386
+01:26:52,239 --> 01:26:53,180
+Com certeza
+
+2387
+01:26:53,180 --> 01:26:55,600
+Estamos trabalhando pra isso
+
+2388
+01:26:55,600 --> 01:26:57,439
+Me cansa a mão
+
+2389
+01:26:58,460 --> 01:26:59,560
+Mas é isso
+
+2390
+01:26:59,560 --> 01:27:00,600
+Encerramos
+
+2391
+01:27:02,319 --> 01:27:03,840
+E valeu
+
+2392
+01:27:03,840 --> 01:27:04,600
+Até mais

@@ -4,7 +4,9 @@ Run 24–48h before recording.
 
 ## Content
 - [ ] Weekly news digest generated (`podcast-news-scraper` skill) — 10 per area
-- [ ] Hosts each pick their top stories (3–4 each) and add to episode brief
+- [ ] Hosts trim to **12–14 stories**: 3 âncoras + 6 apoio + 4 quick hits (+1 coringa), com tier e ficha por item
+- [ ] Assets anexados nos itens de Design/Pop (print, frame, imagem)
+- [ ] Cold open e fechamento (top pick + CTA) escritos
 - [ ] Guest briefed (if any): topics, tone, no-go list
 - [ ] Episode brief filled: `episodes/epXXX/brief.md`
 - [ ] Thumbnail concept decided
