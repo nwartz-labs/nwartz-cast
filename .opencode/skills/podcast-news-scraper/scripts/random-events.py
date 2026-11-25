@@ -106,6 +106,27 @@ BORING = [
     "fórum", "forum", "gestalt", "terapia", "preparatório", "preparatorio",
     "curso", "avcb", "iaocp", "pmpe", "concurso", "carga pesada",
     "festivalpass",
+    # Beauty/treatment appointments are not events in the agenda sense.
+    "limpeza facial", "limpeza de pele", "estética", "estetica", "botox",
+    "harmonização", "harmonizacao", "sobrancelha", "depilação", "depilacao",
+    "massagem", "unhas", "lipo", "enzimática", "enzimatica", "peeling",
+    "drenagem", "criolipólise", "criolipolise", "agulhamento", "microagulh",
+    "mesoterapia", "preenchimento", "limpeza de pele", "procedimento",
+    # Tax/accounting workshops kill the bit.
+    "tributária", "tributaria", "planilha", "precificação", "precificacao",
+    "contábil", "contabil", "fiscal",
+]
+
+ONLINE_KWS = [
+    "online", "ao vivo no", "transmissão", "transmissao", "youtube", "zoom",
+    "google meet", "teams", "aula online", "evento digital", "100% online",
+]
+
+RELIGIOUS_KWS = [
+    "church", "igreja", "paróquia", "paroquia", "templo", "culto", "missa",
+    "cathedral", "catedral", "apostólica", "apostolica", "cristã", "crista",
+    "evangélic", "evangelic", "santuário", "santuario", "capela", "diocese",
+    "pastoral", "assembleia de deus", "batista",
 ]
 
 COUNTRY_FIX = {
@@ -181,23 +202,26 @@ def categorize(name):
         ("sports", ["badminton", "football", "soccer", "basketball", "tennis", "boxing",
                     "mma", "volleyball", "handball", "rugby", "cricket", "match",
                     "tournament", "cup", "league", "derby", " vs ", "race",
-                    "superbike", "motociclismo", "etapa", "corrida"]),
+                    "superbike", "motociclismo", "etapa", "corrida", "run club",
+                    "charity run", "maratona", "parkrun", "5k", "10k"]),
+        ("show", ["show", "concert", "concerto", "live", "dj", "band", "banda",
+                  "tour", "gig", "session", "apresentação", "smash hits", "quartet",
+                  "quarteto", "jazz", "acústico", "acustico", "pagode",
+                  "sertanejo", "tributo", "tribute", "orquestra", "orchestra",
+                  "orchestre", "sinfônica", "sinfonica", "symphony", "blues",
+                  "rock", "metal", "punk", "reggae", "cantor", "cantora", "singer",
+                  "unplugged", "acoustic", "musical", "greatest hits", "hits tour"]),
         ("party", ["halloween", "party", "festa", "rave", "night", "club", "baile",
                    "soirée", "soiree", "open bar", "after", "cringe"]),
-        ("festival", ["festival", "fest ", "fair", "feira", "market", "mercado",
+        ("festival", ["festival", "fest ", "fair", "feira ", "market", "mercado",
                       "expo", "exposição", "exhibition"]),
         ("food", ["food", "comida", "beer", "cerveja", "wine", "vinho", "tasting",
                   "degustação", "dinner", "jantar", "brunch", "pub"]),
         ("class", ["class", "aula", "lesson", "workshop", "curso", "treinamento",
                    "palestra", "seminário", "seminar"]),
-        ("show", ["show", "concert", "concerto", "live", "dj", "band", "tour",
-                  "gig", "session", "apresentação", "smash hits", "quartet",
-                  "quarteto", "jazz", "banda", "acústico", "acustico", "pagode",
-                  "sertanejo", "tributo", "orquestra", "sinfônica", "sinfonica",
-                  "blues", "rock", "metal", "punk", "reggae"]),
         ("culture", ["art", "arte", "museum", "museu", "theatre", "theater",
                      "cinema", "film", "comedy", "comédia", "stand up", "standup",
-                     "poetry", "book"]),
+                     "poetry", "book", "ballet", "dança", "danca", "ópera", "opera"]),
     ]
     for cat, kws in rules:
         if any(has(k) for k in kws):
@@ -286,7 +310,14 @@ def parse_sympla(html, dates, keep_boring=False):
         venue = re.search(r'"location":\{.*?"name":"([^"]*)"', chunk, re.S)
         if not (url and name and start and city):
             continue
+        venue_name = venue.group(1) if venue else ""
         if (not keep_boring) and any(b in name.group(1).lower() for b in BORING):
+            continue
+        # Agenda needs a concrete venue in a specific city — skip online/remote events.
+        blob = f"{name.group(1)} {venue_name}".lower()
+        if any(k in blob for k in ONLINE_KWS) or not venue_name:
+            continue
+        if any(k in blob for k in RELIGIOUS_KWS):
             continue
         date = start.group(1)[:10]
         if date not in wanted:
@@ -296,7 +327,7 @@ def parse_sympla(html, dates, keep_boring=False):
             "name": name.group(1),
             "city": city.group(1),
             "country": "Brasil",
-            "venue": venue.group(1) if venue else "",
+            "venue": venue_name,
             "url": url.group(1),
             "category": categorize(name.group(1)),
             "source": "Sympla (real event)",
@@ -316,7 +347,8 @@ def thesportsdb_pool(d):
     for e in events:
         name = e.get("strEvent") or ""
         venue = e.get("strVenue") or ""
-        city = e.get("strCity") or e.get("strHomeTeam") or venue
+        # strCity is the only trustworthy city field here; team/venue names break the agenda.
+        city = e.get("strCity") or ""
         country = COUNTRY_FIX.get(e.get("strCountry") or "", e.get("strCountry") or "Mundo")
         if not name or not city:
             continue
@@ -399,6 +431,14 @@ def eventbrite_pool(dates, sample_size=10):
                     "source": "Eventbrite (real event)",
                 })
     return out
+
+def tm_family_pool(date, hint="Reino Unido", site="https://www.ticketmaster.co.uk"):
+    """Real international non-concert events (museums, attractions, exhibitions)."""
+    html = fetch(f"{site}/discover/family?date={date}")
+    evs = parse_ticketmaster(html, date, hint)
+    for e in evs:
+        e["source"] = "Ticketmaster family (real event)"
+    return evs
 
 def br_pool(dates, sample_size=8):
     rng = random.Random(dates[0].toordinal() * 17)
@@ -483,6 +523,7 @@ def pick():
             options.sort(key=lambda e: (
                 1 if (e["category"] == "show" and br_show_count >= 2) else 0,
                 1 if e["category"] == "show" else 0,
+                1 if any(c["category"] == e["category"] for c in br_chosen.values()) else 0,
                 ("halloween" in e["name"].lower()),
                 random.random(),
             ))
@@ -574,6 +615,11 @@ def pick():
             # Try Eventbrite for a real international non-show event.
             pool = eventbrite_pool([d], sample_size=14)
             pool = [e for e in pool if e["category"] in allowed_nonmatch and e.get("country_code")]
+        if not pool and ds not in match_days:
+            # Fall back to real international attractions/exhibitions (museums, family venues).
+            pool = tm_family_pool(ds)
+            pool = [e for e in pool if e.get("country_code")]
+            pool = [e for e in pool if e["category"] not in ("sports", "show", "party")]
         if not pool:
             # Last resort: use a Brazilian event rather than breaking the rules.
             pool = br_pool([d], sample_size=6)

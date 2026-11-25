@@ -1,6 +1,6 @@
 ---
 name: Podcast News Scraper
-description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds a digest of 10 items per area (Tech, Design, Sports & Esports, Movies & Series) for live comic reaction on the weekly episode. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "scrape", or "10 de cada area".
+description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds a digest of 10 items per area (Tech, Design, Sports & Esports, Pop News) for live comic reaction on the weekly episode. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", or "10 de cada area".
 ---
 
 # Podcast News Scraper
@@ -15,7 +15,7 @@ with links and a short "comic angle" hook — never fabricate headlines.
 
 1. **Tech** — software, AI, gadgets, internet drama, big tech (global + Brazil)
 2. **Design** — UI/UX, branding, product design, architecture, visual culture (global + Brazil)
-3. **Sports & Esports** — soccer/football, NFL, Valorant, CS, LoL, fighting games, and sports drama (global + Brazil)
+3. **Sports & Esports** — soccer/football, NFL, Valorant, CS, LoL, fighting games, and sports drama (global + Brazil). **NFL is mandatory:** at least 2 NFL items per edition, and always at least 1 Kansas City Chiefs item (Augusto and Thiago are Chiefs fans).
 4. **Pop News** — celebrity, music, TV, streaming, viral internet, pop culture (global + Brazil)
 
 ## Hard filters
@@ -43,12 +43,23 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 ## Sports & Esports (10)
 ...
 
+## NFL — Picks da Semana
+### Chiefs — <opponent>, <weekday DD/MM>, <time> — <venue>, <city>
+- Link: https://www.espn.com/nfl/game/_/gameId/<id>
+- Contexto: one factual line (record, injury, stakes)
+- Palpite do episódio: <score + one-line reason, clearly labelled as a pick>
+- Comic angle: one short hook
+
+### Outros picks da rodada
+- <Team A> x <Team B> — <venue> — Palpite: <score / pick>
+...
+
 ## Pop News (10)
 ...
 ```
 
 Also append:
-- "Pauta sugerida (ordem de gravação)" — top 5 most reactable items across all areas.
+- "Pauta sugerida (ordem de gravação)" — top 5 most reactable items across all areas (the Chiefs pick is always a candidate).
 - "Agenda Ronaldinho Gaúcho" — 1 real random event per day (Mon–Sun) with a joke claim that Ronaldinho will allegedly be there, plus an AI image generation prompt for each.
 
 ## Agenda Ronaldinho Gaúcho (new segment)
@@ -85,6 +96,18 @@ Format inside the digest:
 - Prompt de imagem (IA): <english prompt>
 ```
 
+## NFL — Picks da Semana (mandatory segment)
+
+The hosts are Kansas City Chiefs fans. Every edition must have an NFL block, even in a week with no juicy NFL headline.
+
+Rules:
+- **Always include the Chiefs' next real game**: opponent, weekday, date, kickoff time (Brasília), venue and city. Get it from the ESPN scoreboard API (`https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=YYYYMMDD`), scanning the next 7-10 days for a `KC`/`Chiefs` event.
+- **One "Palpite do episódio" for the Chiefs game** — a score prediction plus a one-line reason. It is a pick/opinion, so label it clearly ("Palpite do episódio") and never present it as fact or as sourced odds.
+- Add **up to 3 more picks** for other games of the same round (Thanksgiving, primetime, divisional). Only real fixtures from the same scoreboard response.
+- If there is fresh Chiefs news in the feeds (roster, injury, Mahomes/Reid, AFC West race), include it in the Sports list as one of the 2 mandatory NFL items. If not, the picks block plus the fantasy/matchup item is enough — say it is a preview, do not invent a story.
+- Link every game to its ESPN page: `https://www.espn.com/nfl/game/_/gameId/<event id>`.
+- Keep the section in Portuguese; team names and brands stay as-is.
+
 ## Sources (RSS / feeds)
 
 Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news page. Skip paywalled/broken feeds; never invent items.
@@ -116,10 +139,14 @@ Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news pa
 - https://www.espn.com/espn/rss/soccer/news
 - https://www.theguardian.com/football/rss
 - https://www.espn.com/espn/rss/news
+- https://www.espn.com/espn/rss/nfl/news
 - https://www.hltv.org/rss/news
 - https://dotesports.com/feed
 - https://www.dexerto.com/feed
 - https://www.formula1.com/content/fom-website/en/latest/all.xml
+
+**NFL fixtures (no RSS — JSON API)**
+- https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=YYYYMMDD — real games, venue, city and event id for the picks block.
 
 **Sports & Esports (Brazil)**
 - https://ge.globo.com/rss/ge
@@ -141,13 +168,14 @@ Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news pa
 1. **Create output dir**: `mkdir -p topics/news`.
 2. **Fetch feeds in parallel**: run the helper script `scripts/fetch-feeds.sh` (it writes raw XML to `topics/news/.raw/`). If a feed fails, log it and continue — do not stop.
 3. **Parse & filter**: from each feed, take items published in the last **7 days**. Deduplicate by title similarity. Keep items that are concrete, verifiable, and "reactable" (drama, weird, funny, surprising, or strongly opinionated). Drop pure press releases and paywalled stubs. Apply the hard filters above.
-4. **Select 10 per area**: rank by recency + reactability; ensure variety of sources (no more than 3 from one source per area). For Sports & Esports, only the allowed categories.
-5. **Write digest**: follow the output template. **Write every headline, TL;DR and comic angle in Portuguese.** Keep proper nouns and brand names as-is. Comic angles must be short and in the TV-Quase voice.
-6. **Build the Agenda Ronaldinho**: run `python3 scripts/random-events.py` and turn its 7 real events into the "Agenda Ronaldinho Gaúcho" section (1 per day + AI prompt). Use the real concert/fixture names, venues and cities — no "National Day" observances.
-7. **Suggested pauta**: pick top 5 most reactable across all areas, with a one-line reason.
-8. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
-9. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
-10. **Report**: print the file path and a count summary (10 per area + 7 agenda days). If an area has fewer than 10 viable items, say so explicitly and list how many were found.
+4. **Select 10 per area**: rank by recency + reactability; ensure variety of sources (no more than 3 from one source per area). For Sports & Esports, only the allowed categories, and **at least 2 NFL items — one of them Chiefs-related**.
+5. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
+6. **Write digest**: follow the output template. **Write every headline, TL;DR and comic angle in Portuguese.** Keep proper nouns and brand names as-is. Comic angles must be short and in the TV-Quase voice.
+7. **Build the Agenda Ronaldinho**: run `python3 scripts/random-events.py` and turn its 7 real events into the "Agenda Ronaldinho Gaúcho" section (1 per day + AI prompt). Use the real concert/fixture names, venues and cities — no "National Day" observances.
+8. **Suggested pauta**: pick top 5 most reactable across all areas, with a one-line reason.
+9. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
+10. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
+11. **Report**: print the file path and a count summary (10 per area + NFL picks + 7 agenda days). If an area has fewer than 10 viable items, say so explicitly and list how many were found.
 
 ## Quality rules
 
@@ -160,6 +188,7 @@ Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news pa
 - No duplicate stories across areas (e.g., a sports-tech story goes in the area where it's most native).
 - **No Brazilian political themes.** Skip any Brazilian story about politics, elections, government, or policy.
 - **Sports & Esports allowlist:** soccer/football, NFL, Valorant, CS, LoL, fighting games + related drama. Skip other sports.
+- **NFL never drops out.** Each edition needs at least 2 NFL items and the dedicated picks block with the Chiefs' next game. If the week is dry, the picks block is the NFL content — no invented Chiefs story.
 
 ## Helper scripts
 
