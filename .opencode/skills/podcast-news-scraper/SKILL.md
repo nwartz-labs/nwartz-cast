@@ -277,9 +277,9 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 
 1. **Create output dir**: `mkdir -p topics/news`.
 2. **Fetch feeds in parallel**: run the helper script `scripts/fetch-feeds.sh` (it writes raw XML to `topics/news/.raw/`). If a feed fails, log it and continue — do not stop.
-3. **Parse & filter**: from each feed, take items published in the last **7 days**. Deduplicate by title similarity. Keep items that are concrete, verifiable, and "reactable" (drama, weird, funny, surprising, or strongly opinionated). Drop pure press releases and paywalled stubs. Apply the hard filters above.
+3. **Parse & filter**: run `python3 scripts/collect.py --days 7 --out .tmp/candidates.json` — it applies the date window, cleans titles and dedupes (985 candidates is normal). Then keep items that are concrete, verifiable and reactable. Drop pure press releases and paywalled stubs. Apply the hard filters above.
 4. **Score and select 10 per area**: score each candidate 0–10 (objeto 2, pessoa em situação vexatória 2, número no bolso 2, anedota pessoal 2, lista/ranking 1, opinião forte 1). Keep items ≥4; anything below that only survives as a quick hit with a screenshot. Ensure variety of sources (no more than 3 from one source per area). For Sports & Esports, only the allowed categories, and **at least 2 NFL items — one of them Chiefs-related**.
-5. **Harvest an asset per item**: fetch the article's `og:image` (or the main image) and put the direct URL in `Asset:`. An item with no image can stay in the pool but cannot be an âncora.
+5. **Harvest an asset per item**: put the chosen URLs in a text file and run `python3 scripts/harvest-assets.py --urls .tmp/picks.txt --out .tmp/assets.json`. It returns `og:image` and `og:description` per URL — the description is the safest base for the TL;DR. An item with no image can stay in the pool but cannot be an âncora.
 6. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
 7. **Write digest**: follow the output template. Headlines use the show's formula — subject + verb of moral action + number ("Tidal vai apagar 27 milhões de faixas"), never the wire headline ("Tidal anuncia nova política"). **Write every headline, TL;DR, number line and comic angle in Portuguese.** Keep proper nouns and brand names as-is.
 8. **Build the Agenda Ronaldinho**: run `python3 scripts/random-events.py` and turn its 7 real events into the "Agenda Ronaldinho Gaúcho" section (1 per day + AI prompt). Use the real concert/fixture names, venues and cities — no "National Day" observances.
@@ -312,7 +312,9 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 ## Helper scripts
 
 - `scripts/fetch-feeds.sh` — fetches all RSS feeds into `topics/news/.raw/<area>-<source>.xml`.
-- `scripts/parse-feeds.py` — parses raw feeds and prints candidate items.
+- `scripts/collect.py` — date filter + dedupe of everything in `.raw/` into one JSON per run.
+- `scripts/harvest-assets.py` — `og:image` / `og:description` for the shortlist (the print that makes an item air).
+- `scripts/parse-feeds.py` — parses raw feeds and prints candidate items (quick eyeball, 15 per feed).
 - `scripts/random-events.py` — builds the 7-day Agenda Ronaldinho from real Ticketmaster shows, ESPN fixtures, and at least one Sympla event in a small Brazilian city.
 - `scripts/build-artifact.sh` — converts the Markdown digest into a self-contained HTML artifact where every external link opens in a new tab.
 
