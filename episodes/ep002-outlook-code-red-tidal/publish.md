@@ -12,27 +12,27 @@ nwartz cast — Augusto e Thiago reagindo às notícias da semana em Tech, Desig
 ## Capítulos
 
 00:00 Abertura e boas-vindas
-01:20 Tech — Microsoft declara Code Red depois do apagão de Outlook e Teams
-06:17 Tech — Tidal vai apagar 27 milhões de faixas geradas por IA
-10:14 Tech — Todoist confirma vazamento de dados de 6% dos clientes
-19:51 Tech — Nvidia: Jensen Huang volta, pede desculpas e fala em terapia
-24:31 Deriva — moradia-cápsula, banheiro compartilhado e o mercado do sabonete
-32:18 Tech — Huawei condenada nos EUA
-35:27 Tech — o CEO da Anthropic
-36:22 Pop — GTA 6: preço, port de 15 anos e o antipirataria da Rockstar
-48:47 Pausa técnica (o episódio para pra um xixi)
-50:01 Tech — Black Friday de Bitcoin na Kraken
-52:19 Design — árvores de Natal de sucata, Edinburgh College of Art e Lego
-55:39 Design — como YouTube, Lego, Pokémon e McDonald's fisgam a Geração Alpha
-59:07 Futebol — Flamengo, Arrascaeta e os bustos do Zico
-61:02 Futebol — Corinthians pode cair e a final do Palmeiras
-64:03 NFL — Chiefs, Thanksgiving e o pick da semana
-70:30 CS2 — FalleN canonizado
-71:05 Futebol — Guardiola quer treinar seleção
-75:50 LoL — BLG consultou uma vidente pra vencer o Faker
-78:27 Pop — Miss Universo, Ronaldinho e Vingadores 5
-83:30 Agenda Ronaldinho Gaúcho
-88:12 Fechamento
+01:11 Tech — Microsoft declara Code Red depois do apagão de Outlook e Teams
+06:08 Tech — Tidal vai apagar 27 milhões de faixas geradas por IA
+10:05 Tech — Todoist confirma vazamento de dados de 6% dos clientes
+19:42 Tech — Nvidia: Jensen Huang volta, pede desculpas e fala em terapia
+24:22 Deriva — moradia-cápsula, banheiro compartilhado e o mercado do sabonete
+32:09 Tech — Huawei condenada nos EUA
+35:18 Tech — o CEO da Anthropic
+36:13 Pop — GTA 6: preço, port de 15 anos e o antipirataria da Rockstar
+48:38 Pausa técnica (o episódio para pra um xixi)
+49:52 Tech — Black Friday de Bitcoin na Kraken
+52:10 Design — árvores de Natal de sucata, Edinburgh College of Art e Lego
+55:30 Design — como YouTube, Lego, Pokémon e McDonald's fisgam a Geração Alpha
+58:58 Futebol — Flamengo, Arrascaeta e os bustos do Zico
+60:53 Futebol — Corinthians pode cair e a final do Palmeiras
+63:54 NFL — Chiefs, Thanksgiving e o pick da semana
+70:21 CS2 — FalleN canonizado
+70:56 Futebol — Guardiola quer treinar seleção
+75:41 LoL — BLG consultou uma vidente pra vencer o Faker
+78:18 Pop — Miss Universo, Ronaldinho e Vingadores 5
+83:21 Agenda Ronaldinho Gaúcho
+88:03 Fechamento
 
 ## Tags
 podcast brasileiro, tecnologia, design, futebol, nfl, esports, cultura pop, microsoft, outlook, tidal, nvidia, gta 6, kansas city chiefs, ronaldinho
