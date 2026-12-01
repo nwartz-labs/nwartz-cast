@@ -60,5 +60,5 @@ Chiefs no Thanksgiving. Pop com Miss Universo, Ronaldinho e Vingadores.
 - Câmera 1: `tempo_sala = tempo_cam1 − 20,61 s`.
 - Câmera 2: `tempo_sala = tempo_cam2 + 2932,03 s`.
 - Corte final: 9,0 s → 5419,5 s do áudio da sala (duração 5410,5 s = 90:10).
-- Virada de câmera: cam1 até 2952 s, tela preta de 2952 s a 2986 s (pausa técnica),
-  cam2 de 2986 s até o fim (a cam2 entra desfocada antes disso).
+- Virada de câmera: cam1 até 2939 s (48:50 do master), tela preta de 2939 s a 2986 s
+  (48:50–49:37, pausa técnica), cam2 de 2986 s até o fim (a cam2 entra desfocada antes disso).

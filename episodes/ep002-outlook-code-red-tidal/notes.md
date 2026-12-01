@@ -51,7 +51,9 @@
 
 ## O que corrigir na próxima
 - Câmera 1 e câmera 2 com enquadramentos diferentes: a virada aparece no corte.
-- Áudio da sala muito baixo (−36,8 LUFS): conferir nível antes de gravar.
+- Áudio da sala muito baixo (−36,8 LUFS) e desbalanceado: o celular mudou de lugar na pausa e o Thiago
+  caiu ~11 dB na segunda parte. O master ganhou automação de ganho por locutor (corrigido).
+- Conferir nível antes de gravar.
 - Faltou checar foco/enquadramento depois da pausa ("tá desfocado?").
 
 ## Métricas (preencher 7 dias depois)
