@@ -137,14 +137,14 @@ e de **tratar empresa como pessoa com defeito moral**.
 
 ### 6.1 Dimensionamento
 
-- Digest pode varrer 10 por editoria, mas a seção **"Pauta do dia" sai com 12–14 itens**, marcados:
-  **4 âncoras** (4–6 min), **5 de apoio** (2–3 min), **3 quick hits** (30–45 s), **1 coringa**,
-  **2–3 cortáveis**.
+- O digest varre 10 por editoria e entrega o pool pontuado. **A pauta do episódio é montada à mão
+  pelo dono** — o digest não traz seção de pauta. Quando montada, fica com **12–14 itens**: 4 âncoras
+  (4–6 min), 5 de apoio (2–3 min), 3 quick hits (30–45 s), 1 coringa, 2–3 cortáveis.
 - Ordem da pauta = grade real do programa: **tech → design → futebol → NFL → esports → pop → agenda**.
   Manchete da semana no 1º ou 2º bloco, nunca no fim.
 - Reservar **8–10 min de deriva** e **6–8 min de agenda** no orçamento.
 
-### 6.2 Cota por editoria na pauta do dia (não no digest)
+### 6.2 Cota por editoria quando a pauta for montada
 
 | Editoria | Itens | Tempo alvo |
 |---|---:|---:|

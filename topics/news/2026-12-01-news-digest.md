@@ -1,7 +1,7 @@
 # News Digest — 2026-12-01 (nwartz-cast)
 
-> Pauta montada com o formato novo (`topics/pauta-insights.md`): 40 candidatos, 14 blocos na Pauta do dia,
-> tier, número do bolso, asset obrigatório e pergunta-isca. Gravação sugerida: quarta 02/12.
+> 40 candidatos (10 por editoria), cada um com número do bolso, quem se dá mal, consequência para o Brasil,
+> pergunta-isca, print e nota de rendimento. NFL fixo + Agenda Ronaldinho. Gravação: quarta 02/12.
 
 ## Tech (10)
 
@@ -463,200 +463,53 @@
     - Rendimento: 5/10 (objeto 0, vergonha 0, bolso 1, anedota 1, lista 0, opinião 3)
     - Comic angle: a abertura do Super Bowl virando show à parte.
 
-## Pauta do dia (14 blocos, nesta ordem)
-
-Grade: tech → design → futebol → NFL → esports → pop → agenda.
-
-### Tech — 3 itens + 1 rodada
-
-#### 1. Âncora · GTA 6: a trilha no topo, o encanador e o cassino que não abre · 5 min
-- Número que fica: 80 milhões de streams na primeira semana; 2 cassinos fechados.
-- Quem se dá mal: a Rockstar (encanamento e porta trancada).
-- Por que o Brasil se importa: é o jogo de R$ 600 que todo mundo já comprou.
-- Pergunta-isca: "você já comprou jogo pela trilha? e já tentou entrar em lugar que não abre?"
-- Asset: https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/30/GTA-6-becomes-first-video-game-soundtrack-to-top-Billboard-200.jpg / https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/30/gta-6-plumbing.jpg / https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/18/gta-6-jason-lucia-intimate.jpg
-- Ponte com: o bordão do encanamento ("chama o encanador").
-- Short? sim — o encanador oferecendo serviço à Rockstar é um short de 40 s.
-
-#### 2. Apoio · A Anthropic freia a própria IA (e "quase" quebra a criptografia) · 3 min
-- Número que fica: 6 semanas de atraso; 0 bitcoins roubados.
-- Quem se dá mal: quem tuitou que a criptografia tinha caído.
-- Por que o Brasil se importa: quem tem cripto no app do banco passou o domingo checando.
-- Pergunta-isca: "você vendeu no boato?"
-- Asset: https://tl.ctcdn.com.br/GhwoHoSBvi99hLjpS7Npuodz8qg=/1200x675/smart/filters:format(webp):quality(85)/921c1328-0b0f-4c8d-a7fb-5515adbccec1.png / https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/191:100/w_1280,c_limit/113026-Abtrophic.jpg
-- Ponte com: Jensen (o mercado de IA em pânico).
-- Short? não (é conversa, não tem imagem).
-
-#### 3. Apoio · Jensen Huang no Congresso: "cometi erros graves" · 3 min
-- Número que fica: 1 frase de abertura.
-- Quem se dá mal: o Jensen.
-- Por que o Brasil se importa: a placa de vídeo mais cara do brasileiro depende dele.
-- Pergunta-isca: "o que você diria se seu chefe abrisse a reunião assim?"
-- Asset: https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200
-- Ponte com: a Nvidia do ep001/ep002.
-- Short? sim — "cometi erros graves" é bordão pronto.
-
-#### 4. Quick hits de tech (rodada de 30–45 s, com print na tela)
-- Bitcoin em US$ 61 mil, pior mês desde 2022 — https://portaldobitcoin.uol.com.br/wp-content/uploads/sites/6/2025/07/bitcoin-codigo-desenvolvimento.jpg
-- FCC libera 1 milhão de satélites para a SpaceX — https://s2-g1.glbimg.com/YGI1NSKYyuZGF5vL5X5D0FGN1L8=/4096x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/x/6cSdSsTYerAHHHmQWfXw/hs8acxbw0aagman.jfif
-- "Slopaganda" é a palavra do ano — https://olhardigital.com.br/wp-content/uploads/2026/12/slopaganda.jpg
-
-### Design — 2 itens
-
-#### 5. Âncora · IKEA Kulturell: US$ 71 por uma caixa de som que parece um abajur · 4 min
-- Número que fica: US$ 71.
-- Quem se dá mal: as caixas de som sem graça.
-- Por que o Brasil se importa: aqui chega por R$ 700.
-- Pergunta-isca: "você compraria uma caixa que não parece caixa?"
-- Asset: https://media.wired.com/photos/6b0e7ffdfbde81b736b2e52c/191:100/w_1280,c_limit/KULTURELL_03.jpg
-- Ponte com: o design de objeto do episódio 002 (árvore de sucata).
-- Short? sim — o objeto é o short.
-
-#### 6. Apoio · Apple (RED) sem iPhone vermelho · 3 min
-- Número que fica: 0 iPhones vermelhos.
-- Quem se dá mal: quem esperava o iPhone RED.
-- Por que o Brasil se importa: a linha voltou ao Brasil sem o produto que vende.
-- Pergunta-isca: "você pagaria mais caro por um iPhone vermelho?"
-- Asset: https://cdn.mos.cms.futurecdn.net/rFjvEJbPjNwC2RJo8hDQzX-832-80.jpg
-- Ponte com: a Apple do episódio 001.
-- Short? sim — campanha contra a AIDS sem o produto.
-
-### Deriva da semana (semente, 8 min)
-
-#### 7. Quem decide a cor do ano? · Pantone Aqua Splash 2027
-- Objeto/tema: a cor do ano, o comitê que escolhe e a indústria que obedece.
-- Notícia que puxa: Pantone elegeu Aqua Splash como "antídoto à cultura de tela e à IA".
-- Três perguntas para abrir:
-  1. "Quem são as pessoas que se reúnem para escolher uma cor?"
-  2. "Quantas paredes do Brasil vão ser pintadas de Aqua Splash em 2027?"
-  3. "Se a cor é antídoto pra IA, o problema é a tela ou a cor da tela?"
-- Asset: https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg
-
-### Futebol — 2 itens
-
-#### 8. Âncora · Torcida do Fluminense pede derrota para prejudicar o Vasco · 5 min
-- Número que fica: 3 pontos que a torcida não quer.
-- Quem se dá mal: o Vasco.
-- Por que o Brasil se importa: é o clássico carioca em estado puro.
-- Pergunta-isca: "você já torceu contra o seu time? conta."
-- Asset: https://s2-ge.glbimg.com/3EFH_pDbvHAXpaal9oZa2qN62eQ=/3000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/x/OvqfMuQKegJNtPwnqkxA/agif26090521442579.jpg
-- Ponte com: a lógica de torcida que apareceu nos bustos do Zico.
-- Short? sim — "torcida pede derrota" é o melhor short do episódio.
-
-#### 9. Apoio · Flamengo decacampeão com festa de portão fechado (e o Palmeiras provocando) · 3 min
-- Número que fica: 1 festa fechada na Barra.
-- Quem se dá mal: o vizinho da Barra.
-- Por que o Brasil se importa: o título é do time do povo, a comemoração é privada.
-- Pergunta-isca: "qual foi a maior festa que você já foi sem ser convidado?"
-- Asset: https://s2-ge.glbimg.com/_GAP7cKVIPSmKtDVn4E6_In-nso=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/X/Cpwh34Spu204S0XOJZCw/whatsapp-image-2026-11-29-at-18.25.10.jpeg
-- Ponte com: a rivalidade Palmeiras/Flamengo (Palmeiras celebrou o tetra da Libertadores provocando).
-- Short? não (o short é a festa).
-
-### NFL — fixo, 6 min
-
-#### 10. Chiefs x Rams + picks da rodada
-- Número que fica: 8-3.
-- Quem se dá mal: quem trabalha na sexta cedo.
-- Por que o Brasil se importa: é o jogo que vira café da manhã.
-- Pergunta-isca: "placar?"
-- Asset: —
-- Ponte com: "Chiefs de estimação".
-- Short? sim — o palpite do episódio.
-
-### Esports — 1
-
-#### 11. Apoio · FalleN desiste da aposentadoria e fica na FURIA · 4 min
-- Número que fica: 1000 pontos no ranking da HLTV.
-- Quem se dá mal: quem já tinha feito a despedida.
-- Por que o Brasil se importa: só o FalleN ganha aposentadoria e volta.
-- Pergunta-isca: "quantas aposentadorias do FalleN você já viu?"
-- Asset: https://media.maisesports.com.br/uploads/2025/11/fallen-furia-iem-chengdu-2025.jpg
-- Ponte com: FalleN "canonizado" no ep002.
-- Short? sim — "a aposentadoria é uma atualização do Windows".
-
-### Pop — 2 itens + 1 rodada
-
-#### 12. Âncora · Netflix multada por piada com o David de Michelangelo · 5 min
-- Número que fica: R$ 2,4 milhões.
-- Quem se dá mal: o David.
-- Por que o Brasil se importa: aqui piada com estátua ainda é aula de história.
-- Pergunta-isca: "você já riu de algo que virou processo?"
-- Asset: https://s2-g1.glbimg.com/QHafI7UIMARbYDlcGxTxi6O39oE=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/3/2/FzURYtRfqjq0MP6ihziQ/esquadrao6.jpg
-- Ponte com: o museu/arte do bloco de design.
-- Short? sim — "a obra de arte mais processada da Itália".
-
-#### 13. Apoio · Kojima e as fraldas na edição especial de OD · 3 min
-- Número que fica: 1 fralda na caixa.
-- Quem se dá mal: quem compra edição especial.
-- Por que o Brasil se importa: a edição chega aqui por R$ 900, sem fralda.
-- Pergunta-isca: "o que você quer na caixa do próximo jogo?"
-- Asset: https://tl.ctcdn.com.br/l3TRvdLfWBVBvxLKOZXdLs3jEyI=/1200x675/smart/filters:format(webp):quality(85)/816f313a-c457-4219-aa7b-e2106024a95f.jpg
-- Ponte com: o game design do bloco de tech.
-- Short? sim — o item de colecionador que o jogador vai usar.
-
-#### 14. Quick hits de pop (rodada de 30–45 s)
-- Hatsune Miku com cereal de US$ 14,99 — https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/30/Hatsune-Miku-gets-her-own-15-cinnamon-crunch-cereal.jpg
-- The Town 2027 anuncia Bon Jovi, único show no Brasil — https://s2-g1.glbimg.com/deCRGOQPZqU-Z1nojuF14mLjko0=/2564x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/d/2/J9fxyISBaZdv8YTJhcUA/dsc-3098-bon-jovi-alexandre-durao.jpg
-- KFC Dune com 12º tempero — https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/30/dune-kfc.jpg
-
-### Coringa
-- **Homem que dizia ser o Jason de GTA 6 é preso após onda de crimes** — usar se o bloco de GTA render e precisar de mais 3 min, ou se algum item morrer. https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/30/jason-duval-arrest.jpg
-
-### Cortáveis (2–3)
-- Jensen Huang no Congresso — corta se o bloco de tech passar de 20 min.
-- Apple (RED) sem iPhone — corta se design passar de 10 min.
-- Inter x rebaixamento — corta se futebol passar de 12 min.
-
-### Personagens da semana
-- **Jensen Huang** — aparece em: tech (Congresso), ponte com a Nvidia dos episódios anteriores.
-- **FalleN** — aparece em: esports (aposentadoria), ponte com o "canonizado" do ep002.
-- Bordão: **"cometi erros graves"** (usar em 3 blocos: tech, design e fechamento).
-
 ## Agenda Ronaldinho Gaúcho
 
-### Terça — 01/12 — Evento: MEGARREVISÃO - Seriado UFMG, em Uberlândia, Brasil
-- Onde: Colégio Nacional Unidade Pré-Vest, Uberlândia, Brasil
-- Fonte: https://www.sympla.com.br/evento/megarrevisao-seriado-ufmg/3665219
-- Alegação: "Ronaldinho alegadamente vai estar lá revisando o Seriado UFMG, porque nunca passou no vestibular."
-- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, sitting in a crowded exam-prep classroom in Uberlândia, Brazil, holding a highlighter, photorealistic, fluorescent light, 8k, viral meme aesthetic
+Começa amanhã, quarta 02/12, dia de gravação — e vai até a terça seguinte.
 
-### Quarta — 02/12 — Festa: Goodnight Texas (US), em København N, Dinamarca
-- Onde: Rust, København N, Dinamarca
-- Fonte: https://www.ticketmaster.dk/event/goodnight-texas-us--billetter/544457063
-- Alegação: "Ronaldinho alegadamente vai estar lá, segundo fontes não confirmadas."
-- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, at a Copenhagen club night called Goodnight Texas, neon lights and crowd, photorealistic, wide angle, 8k, viral meme aesthetic
+### Quarta — 02/12 — Evento: ECHO Talks - Maringá, em Maringá, Brasil
+- Onde: Bar da Cervejaria, Maringá, Brasil
+- Fonte: https://www.sympla.com.br/evento/echo-talks-maringa/3650025
+- Alegação: "Ronaldinho alegadamente vai palestrar no ECHO Talks, porque bar com palestra é o único lugar onde ele usa terno."
+- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey over a blazer, Havaianas flip-flops, gap-toothed smile, speaking on a small stage inside a brewery bar in Maringá, Brazil, pint glasses on the table, photorealistic, warm light, 8k, viral meme aesthetic
 
-### Quinta — 03/12 — Esporte (Futebol Americano): Kansas City Chiefs at Los Angeles Rams, em Inglewood, EUA
-- Onde: SoFi Stadium, Inglewood, EUA
-- Fonte: https://www.espn.com/event/401873096
-- Alegação: "Ronaldinho alegadamente vai estar na arquibancada atrás do Mahomes."
-- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, wearing a Chiefs cap at SoFi Stadium, Inglewood, USA, photorealistic, stadium lights, 8k, viral meme aesthetic
-
-### Sexta — 04/12 — Esporte (Futebol): AS Roma at Bologna, em Bologna, Itália
-- Onde: Renato Dall'Ara, Bologna, Itália
-- Fonte: https://www.espn.com/event/401874984
-- Alegação: "Ronaldinho alegadamente vai estar lá, porque confunde Roma com Bologna."
-- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, in the stands at a Serie A match in Bologna, Italy, photorealistic, 8k, viral meme aesthetic
-
-### Sábado — 05/12 — Coach: Workshop Engaja+ (3ª Edição), em Oriximiná, Brasil
-- Onde: Hotel Mapuera, Oriximiná, Brasil
-- Fonte: https://www.sympla.com.br/evento/workshop-engaja-3a-edicao/3461471
-- Alegação: "Ronaldinho alegadamente vai estar lá dando palestra sobre alta performance."
-- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, holding a microphone at a corporate coaching workshop in Oriximiná, Brazil, banner behind him, photorealistic, 8k, viral meme aesthetic
-
-### Domingo — 06/12 — Esporte (Automobilismo): 4° CORRIDA ESPALHANDO AMOR, em Vitória de Santo Antão, Brasil
-- Onde: Praça Leão Coroado, Vitória de Santo Antão, Brasil
-- Fonte: https://www.sympla.com.br/evento/4deg-corrida-espalhando-amor/3573635
-- Alegação: "Ronaldinho alegadamente vai largar na corrida — de Havaianas."
-- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, at the starting line of a street race in Vitória de Santo Antão, Brazil, runners around him, photorealistic, morning light, 8k, viral meme aesthetic
-
-### Segunda — 07/12 — Cultura: SELEÇÃO BLACK com VALDECI PROENÇA, JOÃO VALIO + 1 convidado, em Sorocaba, Brasil
+### Quinta — 03/12 — Cultura: TUCA GRAÇA em SOROCABA, stand-up comedy, em Sorocaba, Brasil
 - Onde: Black House - Clube de Comédia, Sorocaba, Brasil
-- Fonte: https://www.sympla.com.br/evento/selecao-black-com-valdeci-proenca-joao-valio-1-convidado-stand-up-comedy/3661696
-- Alegação: "Ronaldinho alegadamente vai estar lá rindo da piada de RH."
+- Fonte: https://www.sympla.com.br/evento/tuca-graca-em-sorocaba-stand-up-comedy/3661684
+- Alegação: "Ronaldinho alegadamente vai estar na plateia rindo da piada de RH."
 - Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, laughing in the audience of a stand-up comedy club in Sorocaba, Brazil, photorealistic, warm stage light, 8k, viral meme aesthetic
 
-## Backlog (bons itens que não couberam)
+### Sexta — 04/12 — Esporte (Futebol): Espanyol at Alavés, em Vitoria-Gasteiz, Espanha
+- Onde: Mendizorrotza, Vitoria-Gasteiz, Espanha
+- Fonte: https://www.espn.com/event/401882786
+- Alegação: "Ronaldinho alegadamente vai estar lá, porque confunde Vitoria-Gasteiz com Vitória."
+- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, in the stands of a small La Liga stadium in Vitoria-Gasteiz, Spain, photorealistic, 8k, viral meme aesthetic
+
+### Sábado — 05/12 — Coach: Escala 5x2: e agora?, em Concórdia, Brasil
+- Onde: UCEFF, Concórdia, Brasil
+- Fonte: https://www.sympla.com.br/evento/escala-5x2-e-agora-curso-presencial-em-concordia/3669496
+- Alegação: "Ronaldinho alegadamente vai estar no curso explicando por que nunca trabalhou 5x2."
+- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, sitting at a corporate training desk in Concórdia, Brazil, whiteboard behind him, photorealistic, fluorescent light, 8k, viral meme aesthetic
+
+### Domingo — 06/12 — Gastronomia: Belfast Brunch Co, em Edinburgh, Reino Unido
+- Onde: Edinburgh Corn Exchange, Edinburgh, Reino Unido
+- Fonte: https://www.ticketmaster.co.uk/belfast-brunch-co-edinburgh-06-12-2026/event/3E006452BA925D27
+- Alegação: "Ronaldinho alegadamente vai estar no brunch, segundo fontes não confirmadas."
+- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, holding a plate at a brunch event in Edinburgh, Scotland, photorealistic, soft daylight, 8k, viral meme aesthetic
+
+### Segunda — 07/12 — Evento: BUNKER EXPERIENCE, uma imersão 360° no Bunker e no Rancho, em Chapecó, Brasil
+- Onde: Bunker Hamburgueria, Chapecó, Brasil
+- Fonte: https://www.sympla.com.br/evento/07-12-bunker-experience-uma-imersao-360deg-no-bunker-e-no-rancho/3551140
+- Alegação: "Ronaldinho alegadamente vai estar na imersão 360°, porque o Rancho é logo ali."
+- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, inside a burger joint doing a 360° immersive experience in Chapecó, Brazil, photorealistic, neon light, 8k, viral meme aesthetic
+
+### Terça — 08/12 — Esporte (Futebol Americano): Seattle Seahawks vs Dallas Cowboys, em Seattle, EUA
+- Onde: Lumen Field, Seattle, EUA
+- Fonte: https://www.thesportsdb.com/event/2475566
+- Alegação: "Ronaldinho alegadamente vai estar no Lumen Field fazendo embaixadinha no intervalo."
+- Prompt de imagem (IA): Ronaldinho Gaúcho, Brazil 2002 yellow jersey, Havaianas flip-flops, gap-toothed smile, juggling a football on the sideline of an NFL stadium in Seattle, USA, photorealistic, stadium lights, 8k, viral meme aesthetic
+
+## Backlog (para as próximas semanas)
 
 - Inter x rebaixamento (Ge) — entra se o bloco de futebol pedir drama.
 - Jogador do Milan não reconhece ídolo (Ge) — short de vergonha alheia.

@@ -1,6 +1,6 @@
 ---
 name: Podcast News Scraper
-description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds the weekly digest — 10 candidates per area (Tech, Design, Sports & Esports, Pop News) plus a 12–14 item "Pauta do dia" with tiers, absurd numbers, assets, quem se dá mal and pergunta-isca, written in the voice the show actually airs. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", "pauta do dia", "10 de cada area".
+description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds the weekly digest — 10 candidates per area (Tech, Design, Sports & Esports, Pop News) with absurd numbers, assets, "quem se dá mal" and pergunta-isca per item, written in the voice the show actually airs. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", "pauta do dia", "10 de cada area".
 ---
 
 # Podcast News Scraper
@@ -19,8 +19,8 @@ as the spec for this digest.
 
 The short version:
 
-- **The digest is a pool, not the episode.** 40 items yield 12–17 usable blocks. Scan 10 per area,
-  but deliver a **Pauta do dia with 12–14 items**, tiered and ordered.
+- **The digest is a pool, not the episode.** 40 items yield 12–17 usable blocks. Scan 10 per area and
+  keep the scoring so the hosts can choose fast — the pauta itself is assembled by the owner, not here.
 - **Objeto vence assunto.** A bust, a hoodie, a car without a steering wheel, a to-do list app.
   No image/object → quick hit at most.
 - **Número no bolso, não no balanço.** "27 milhões de faixas", "6% dos clientes", "R$ 600", "200 GB".
@@ -113,58 +113,17 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 
 Then append, **in this order**:
 
-- **Pauta do dia (12–14 itens, na ordem de gravação)** — not a top-5 list. Tiered fichas as below.
-  Deriva, personagens and bordão live inside this section, as blocks of the episode.
-- **Agenda Ronaldinho Gaúcho** — 1 real random event per day (Mon–Sun) with a joke claim.
-- **Backlog** — the good items that did not fit, one line each, with why they are being parked.
+- **Agenda Ronaldinho Gaúcho** — 1 real random event per day, starting on the recording day (Wednesday).
+- **Backlog** — good items for the coming weeks, one line each.
 
-### Pauta do dia the digest must produce
-
-Order is the real grade: **tech → design → futebol → NFL → esports → pop → agenda**. The week's
-biggest story goes in the first or second block, never last.
-
-```markdown
-## Pauta do dia (12–14 itens, nesta ordem)
-
-Grade: tech → design → futebol → NFL → esports → pop → agenda.
-
-### Tech (3 âncoras/apoio + 1 quick hit)
-#### Âncora — <título no formato do programa> · 5 min
-- Número que fica:
-- Quem se dá mal:
-- Por que o Brasil se importa:
-- Pergunta-isca:
-- Asset: <URL> (sem asset, cai para apoio)
-- Ponte com: <personagem/bordão>
-- Short? sim/não — <por quê>
-
-#### Apoio — <título> · 2–3 min
-- (mesma ficha)
-
-#### Quick hit (rodada de 30–45 s, com print na tela)
-- <título> — 1 frase — asset
-
-### Design (2, ambos com asset)
-### Futebol (2: 1 âncora absurda + placar 60–90 s)
-### NFL (fixo, 1 item + picks, 6 min)
-### Esports (1, narrativa de jogador/torcida)
-### Pop (2–3: 1 âncora absurda + quick hits)
-### Coringa (1, item absurdo para tapar buraco)
-### Cortáveis (2–3, com "corta se passar de X min")
-### Deriva da semana (semente, 8 min)
-- Objeto/tema:
-- Notícia que puxa:
-- Três perguntas para abrir:
-### Personagens da semana
-- <personagem 1> — onde aparece:
-- <personagem 2> — onde aparece:
-- Bordão: "<frase>" (usar em 3 blocos)
-```
+Do **not** add a "Pauta do dia" section: the owner assembles the episode pauta by hand from this pool.
+The per-item fields (número, quem se dá mal, Brasil, pergunta-isca, asset, rendimento) are what make
+that choice fast, so never drop them.
 
 
 ## Agenda Ronaldinho Gaúcho (new segment)
 
-Parody of "Agenda Neymar" (Programa do Neto). The joke: nobody knows Ronaldinho's real agenda, and he always turns up at the most random real events on the planet. One event per day, rolling 7 days starting today.
+Parody of "Agenda Neymar" (Programa do Neto). The joke: nobody knows Ronaldinho's real agenda, and he always turns up at the most random real events on the planet. One event per day, rolling 7 days **starting on the recording day (Wednesday)** — never today.
 
 Rules:
 - Events must be **real and specific**: actual concerts, shows, sports fixtures, tournaments, festivals happening on that date. Source them from `scripts/random-events.py` (Ticketmaster country sites + ESPN scoreboards).
@@ -282,11 +241,14 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 5. **Harvest an asset per item**: put the chosen URLs in a text file and run `python3 scripts/harvest-assets.py --urls .tmp/picks.txt --out .tmp/assets.json`. It returns `og:image` and `og:description` per URL — the description is the safest base for the TL;DR. An item with no image can stay in the pool but cannot be an âncora.
 6. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
 7. **Write digest**: follow the output template. Headlines use the show's formula — subject + verb of moral action + number ("Tidal vai apagar 27 milhões de faixas"), never the wire headline ("Tidal anuncia nova política"). **Write every headline, TL;DR, number line and comic angle in Portuguese.** Keep proper nouns and brand names as-is.
-8. **Build the Agenda Ronaldinho**: run `python3 scripts/random-events.py` and turn its 7 real events into the "Agenda Ronaldinho Gaúcho" section (1 per day + AI prompt). Use the real concert/fixture names, venues and cities — no "National Day" observances.
-9. **Build the Pauta do dia**: from the 40 scored items pick **12–14** and tier them (4 âncoras, 5 apoio, 3 quick hits, 1 coringa, 2–3 cortáveis). Follow the real grade order, put the week's biggest story in the first two blocks, and honour the per-area quota (Tech 4, Pop 3, Futebol 2, NFL 1, Design 2, Esports 1, Deriva 1, Agenda). Add the deriva seed and the 2 personagens + 1 bordão. Everything that scored well but did not fit goes to **Backlog**, not into the episode.
-10. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
-11. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
-12. **Report**: print the file path and a count summary (10 per area + NFL picks + 7 agenda days + 12–14 in the Pauta do dia). If an area has fewer than 10 viable items, say so explicitly and list how many were found.
+8. **Build the Agenda Ronaldinho**: the show is recorded on **Wednesday**, so the agenda always starts
+   on the recording day, not today:
+   `python3 scripts/random-events.py --start YYYY-MM-DD` (the upcoming Wednesday). Turn its 7 real events
+   into the "Agenda Ronaldinho Gaúcho" section (1 per day + AI prompt). Use the real event names, venues
+   and cities — no "National Day" observances.
+9. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
+10. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
+11. **Report**: print the file path and a count summary (10 per area + NFL picks + 7 agenda days). If an area has fewer than 10 viable items, say so explicitly and list how many were found.
 
 ## Quality rules
 
@@ -296,11 +258,9 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 - If a feed is unreachable, skip it and note it in a "Feeds with issues" footer.
 - Keep TL;DRs factual and neutral; put the comedy only in "Comic angle".
 - **Never invent the punchline.** The comic angle is one line; the real hook is the "Pergunta-isca", which must force a personal anecdote or a strong opinion, not a joke the host has to perform.
-- **Every Pauta do dia item ships with an asset** (direct image URL). No asset, no âncora.
+- **Every item ships with an asset** (direct image URL). No asset, no chance of airing.
 - **Show the score.** Every pool item carries `Rendimento: N/10` with the breakdown, so the tier is auditable.
-- **Pauta do dia always has**: 4 âncoras, 5 apoio, 3 quick hits, 1 coringa, 2–3 cortáveis, 1 deriva seed, 2 personagens, 1 bordão.
-- **Respect the quota per area** (Tech 4, Pop 3, Futebol 2, NFL 1, Design 2, Esports 1). Ten items of one area in the pauta means the show spends 20 minutes on it and rushes the rest.
-- **The week's biggest story goes in the first two blocks**, never the last. ep001 put GTA 6 at minute 70 and it arrived cold.
+- **No pauta section.** The owner assembles the episode from this pool; deliver 10 scored items per area, the NFL block, the agenda and the backlog — nothing that duplicates them in another structure.
 - **Never leave a story without a Brazilian consumer consequence.** "Por que o Brasil se importa" is about price, routine, work, consumption — not geopolitics.
 - **Prefira pessoa a empresa, objeto a conceito, número a tendência.** If the item is about a market, a segment or a strategy, it is not an item.
 - Prefer stories from the last 48–72h; older items only if exceptional.

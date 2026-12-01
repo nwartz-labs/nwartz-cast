@@ -16,6 +16,8 @@ import random
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
+START = None  # set by --start (YYYY-MM-DD); the agenda starts on the recording day
+
 TM_SITES = [
     ("https://www.ticketmaster.co.uk", "Reino Unido"),
     ("https://www.ticketmaster.es", "Espanha"),
@@ -171,7 +173,10 @@ def fetch(url, timeout=18):
         return ""
 
 def next_days(n=7):
-    today = datetime.now(timezone.utc).date()
+    if START:
+        today = datetime.strptime(START, "%Y-%m-%d").date()
+    else:
+        today = datetime.now(timezone.utc).date()
     return [today + timedelta(days=i) for i in range(n)]
 
 def infer_sport(name):
@@ -683,6 +688,14 @@ def ai_prompt(e):
     )
 
 if __name__ == "__main__":
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--start", default=None,
+                    help="first agenda day, YYYY-MM-DD (default: today). "
+                         "The show records on Wednesday, so the agenda starts there.")
+    args = ap.parse_args()
+    START = args.start
     events = pick()
     for e in events:
         e["ai_prompt"] = ai_prompt(e)
