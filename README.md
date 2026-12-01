@@ -40,9 +40,11 @@ treating trends like football matches. Authentic reactions, not scripted bits.
 2. Promote picks to an episode folder under `episodes/` using `production/episode-template.md`.
 3. Prep hosts (and any guest) using `production/prep-checklist.md`.
 4. Record following `production/run-of-show.md`.
-5. Edit + cut shorts per `production/shorts-workflow.md`.
-6. Publish per `production/publishing-checklist.md`.
-7. Track dates in `schedule/`.
+5. Post-production: run the `episode-media-pipeline` skill on the raw folder — it aligns the cameras
+   against the room audio, transcribes, labels the speakers and renders the master + podcast audio.
+6. Edit + cut shorts per `production/shorts-workflow.md`.
+7. Publish per `production/publishing-checklist.md`.
+8. Track dates in `schedule/`.
 
 ## Status
 
