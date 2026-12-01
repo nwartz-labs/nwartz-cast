@@ -1,6 +1,6 @@
 ---
 name: Podcast News Scraper
-description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds a digest of 10 items per area (Tech, Design, Sports & Esports, Pop News) for live comic reaction on the weekly episode. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", or "10 de cada area".
+description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds the weekly digest — 10 candidates per area (Tech, Design, Sports & Esports, Pop News) plus a 12–14 item "Pauta do dia" with tiers, absurd numbers, assets, quem se dá mal and pergunta-isca, written in the voice the show actually airs. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", "pauta do dia", "10 de cada area".
 ---
 
 # Podcast News Scraper
@@ -11,6 +11,25 @@ over-analyzing trivial news, mispronouncing tech/design terms, treating trends l
 to mundane headlines. The goal is **authentic reactions live on air**, so the digest must give hosts real, verifiable news
 with links and a short "comic angle" hook — never fabricate headlines.
 
+## Read this first
+
+`topics/pauta-insights.md` has the measured record: which stories actually aired in ep001/ep002, for
+how many minutes, and why the rest died. Two episodes in a row showed the same pattern, so treat it
+as the spec for this digest.
+
+The short version:
+
+- **The digest is a pool, not the episode.** 40 items yield 12–17 usable blocks. Scan 10 per area,
+  but deliver a **Pauta do dia with 12–14 items**, tiered and ordered.
+- **Objeto vence assunto.** A bust, a hoodie, a car without a steering wheel, a to-do list app.
+  No image/object → quick hit at most.
+- **Número no bolso, não no balanço.** "27 milhões de faixas", "6% dos clientes", "R$ 600", "200 GB".
+  A valuation in the trillions is a 1-minute item.
+- **Pessoa em situação vexatória.** A CEO apologising, a company in "Code Red", a 15-year-old
+  pirating GTA. No human embarrassment → footnote.
+- **A pauta existe para puxar anedota pessoal**, não para entregar piada pronta.
+
+
 ## Areas (4) × 10 items
 
 1. **Tech** — software, AI, gadgets, internet drama, big tech (global + Brazil)
@@ -18,11 +37,39 @@ with links and a short "comic angle" hook — never fabricate headlines.
 3. **Sports & Esports** — soccer/football, NFL, Valorant, CS, LoL, fighting games, and sports drama (global + Brazil). **NFL is mandatory:** at least 2 NFL items per edition, and always at least 1 Kansas City Chiefs item (Augusto and Thiago are Chiefs fans).
 4. **Pop News** — celebrity, music, TV, streaming, viral internet, pop culture (global + Brazil)
 
+### How much each area actually gets (ep002, 90 min)
+
+| Area | Share of airtime | Items from the digest that aired |
+|---|---:|---:|
+| Tech | 30% | 7/10 |
+| Pop | 19% | 2/10 |
+| Futebol | 11% | 4/10 |
+| Design | 8% | 4/10 |
+| NFL | 7% | 1/1 (fixed block) |
+| Esports | 4% | 1/10 |
+
+Pop and Design pools are the most wasteful: what airs there is the celebrity doing something absurd and
+the design object with a photo. Industrial news (trailers, casting, awards, architecture festivals)
+never airs. Weight the effort accordingly.
+
 ## Hard filters
 
 - **Avoid Brazilian political themes entirely.** Do not include Brazilian politics, elections, government, or policy stories. Brazilian *sports, tech, design, entertainment* are welcome.
 - **Sports & Esports filter:** only include soccer/football, NFL, Valorant, CS (Counter-Strike), LoL (League of Legends), and fighting games (FGC), plus sports drama tied to those. Skip other sports (baseball, hockey, golf, etc.) unless exceptionally reactable.
 - Merge soccer/football into Sports & Esports — do not create a separate soccer section.
+
+### Blacklist — measured, not opinion
+
+These categories were in the pool and generated **zero minutes** across ep001 and ep002. Only include
+one if it carries an absurd object, a humiliating human detail or a price in reais:
+
+- Product launch/announcement with no Brazilian consequence (a new MacBook, a model release).
+- Reports, studies, surveys, market forecasts, "company X announces partnership", funding rounds.
+- Awards, institutional rankings, architecture festivals, biennales, facades, museum openings.
+- Hollywood trailers, casting, box office, "should dominate the weekend", industry trades.
+- Match previews/results with no character and no Brazilian hook.
+- Anything that only exists as a link. If you cannot point to an image, it is not an item.
+- Death, tragedy, illness, violent crime, and (already) Brazilian politics.
 
 ## Output
 
@@ -32,16 +79,22 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 # News Digest — YYYY-MM-DD (nwartz-cast)
 
 ## Tech (10)
-1. **Title** — Source (date)
+1. **Tidal vai apagar 27 milhões de faixas de IA** — Ars Technica (2026-11-24)
    - Link: URL
-   - TL;DR: one sentence, factual
+   - Asset: https://... (direct og:image URL, or —)
+   - TL;DR: one factual sentence
+   - Número que fica: 27 milhões de faixas
+   - Quem se dá mal: quem publicou música com IA
+   - Por que o Brasil se importa: consumo, preço, rotina — never geopolitics
+   - Pergunta-isca: "você pagaria por uma música que ninguém fez?"
+   - Rendimento: 8/10 (objeto 2, vergonha 0, bolso 2, anedota 2, lista 0, opinião 2)
    - Comic angle: one short hook in the TV-Quase voice
 
 ## Design (10)
-...
+... (same item shape)
 
 ## Sports & Esports (10)
-...
+... (same item shape)
 
 ## NFL — Picks da Semana
 ### Chiefs — <opponent>, <weekday DD/MM>, <time> — <venue>, <city>
@@ -55,12 +108,59 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 ...
 
 ## Pop News (10)
-...
+... (same item shape)
 ```
 
-Also append:
-- "Pauta sugerida (ordem de gravação)" — top 5 most reactable items across all areas (the Chiefs pick is always a candidate).
-- "Agenda Ronaldinho Gaúcho" — 1 real random event per day (Mon–Sun) with a joke claim that Ronaldinho will allegedly be there, plus an AI image generation prompt for each.
+Then append, **in this order**:
+
+- **Pauta do dia (12–14 itens, na ordem de gravação)** — not a top-5 list. Tiered fichas as below.
+  Deriva, personagens and bordão live inside this section, as blocks of the episode.
+- **Agenda Ronaldinho Gaúcho** — 1 real random event per day (Mon–Sun) with a joke claim.
+- **Backlog** — the good items that did not fit, one line each, with why they are being parked.
+
+### Pauta do dia the digest must produce
+
+Order is the real grade: **tech → design → futebol → NFL → esports → pop → agenda**. The week's
+biggest story goes in the first or second block, never last.
+
+```markdown
+## Pauta do dia (12–14 itens, nesta ordem)
+
+Grade: tech → design → futebol → NFL → esports → pop → agenda.
+
+### Tech (3 âncoras/apoio + 1 quick hit)
+#### Âncora — <título no formato do programa> · 5 min
+- Número que fica:
+- Quem se dá mal:
+- Por que o Brasil se importa:
+- Pergunta-isca:
+- Asset: <URL> (sem asset, cai para apoio)
+- Ponte com: <personagem/bordão>
+- Short? sim/não — <por quê>
+
+#### Apoio — <título> · 2–3 min
+- (mesma ficha)
+
+#### Quick hit (rodada de 30–45 s, com print na tela)
+- <título> — 1 frase — asset
+
+### Design (2, ambos com asset)
+### Futebol (2: 1 âncora absurda + placar 60–90 s)
+### NFL (fixo, 1 item + picks, 6 min)
+### Esports (1, narrativa de jogador/torcida)
+### Pop (2–3: 1 âncora absurda + quick hits)
+### Coringa (1, item absurdo para tapar buraco)
+### Cortáveis (2–3, com "corta se passar de X min")
+### Deriva da semana (semente, 8 min)
+- Objeto/tema:
+- Notícia que puxa:
+- Três perguntas para abrir:
+### Personagens da semana
+- <personagem 1> — onde aparece:
+- <personagem 2> — onde aparece:
+- Bordão: "<frase>" (usar em 3 blocos)
+```
+
 
 ## Agenda Ronaldinho Gaúcho (new segment)
 
@@ -125,6 +225,11 @@ Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news pa
 - https://g1.globo.com/rss/g1/tecnologia/
 - https://rss.uol.com.br/feed/tecnologia.xml
 
+**Tech — money and absurd numbers** (ep002 aired a Kraken "Black Friday de Bitcoin" item that was not in
+the pool; a big number in reais always works)
+- https://www.coindesk.com/arc/outboundfeeds/rss/
+- https://portaldobitcoin.uol.com.br/feed/
+
 **Design (global)**
 - https://www.dezeen.com/feed/
 - https://www.smashingmagazine.com/feed/
@@ -153,6 +258,11 @@ Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news pa
 - https://rss.uol.com.br/feed/esporte.xml
 - https://maisesports.com.br/feed/
 
+**Watchlist — Google News RSS** (the hosts keep bringing items the pool missed: Flamengo busts, FalleN
+canonizado. These queries are the fix; keep them narrow and replace the names each week if needed)
+- https://news.google.com/rss/search?q=Flamengo&hl=pt-BR&gl=BR&ceid=BR:pt-419
+- https://news.google.com/rss/search?q=FalleN%20OR%20FURIA&hl=pt-BR&gl=BR&ceid=BR:pt-419
+
 **Pop News (global)**
 - https://variety.com/feed/
 - https://deadline.com/feed/
@@ -168,14 +278,15 @@ Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news pa
 1. **Create output dir**: `mkdir -p topics/news`.
 2. **Fetch feeds in parallel**: run the helper script `scripts/fetch-feeds.sh` (it writes raw XML to `topics/news/.raw/`). If a feed fails, log it and continue — do not stop.
 3. **Parse & filter**: from each feed, take items published in the last **7 days**. Deduplicate by title similarity. Keep items that are concrete, verifiable, and "reactable" (drama, weird, funny, surprising, or strongly opinionated). Drop pure press releases and paywalled stubs. Apply the hard filters above.
-4. **Select 10 per area**: rank by recency + reactability; ensure variety of sources (no more than 3 from one source per area). For Sports & Esports, only the allowed categories, and **at least 2 NFL items — one of them Chiefs-related**.
-5. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
-6. **Write digest**: follow the output template. **Write every headline, TL;DR and comic angle in Portuguese.** Keep proper nouns and brand names as-is. Comic angles must be short and in the TV-Quase voice.
-7. **Build the Agenda Ronaldinho**: run `python3 scripts/random-events.py` and turn its 7 real events into the "Agenda Ronaldinho Gaúcho" section (1 per day + AI prompt). Use the real concert/fixture names, venues and cities — no "National Day" observances.
-8. **Suggested pauta**: pick top 5 most reactable across all areas, with a one-line reason.
-9. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
-10. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
-11. **Report**: print the file path and a count summary (10 per area + NFL picks + 7 agenda days). If an area has fewer than 10 viable items, say so explicitly and list how many were found.
+4. **Score and select 10 per area**: score each candidate 0–10 (objeto 2, pessoa em situação vexatória 2, número no bolso 2, anedota pessoal 2, lista/ranking 1, opinião forte 1). Keep items ≥4; anything below that only survives as a quick hit with a screenshot. Ensure variety of sources (no more than 3 from one source per area). For Sports & Esports, only the allowed categories, and **at least 2 NFL items — one of them Chiefs-related**.
+5. **Harvest an asset per item**: fetch the article's `og:image` (or the main image) and put the direct URL in `Asset:`. An item with no image can stay in the pool but cannot be an âncora.
+6. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
+7. **Write digest**: follow the output template. Headlines use the show's formula — subject + verb of moral action + number ("Tidal vai apagar 27 milhões de faixas"), never the wire headline ("Tidal anuncia nova política"). **Write every headline, TL;DR, number line and comic angle in Portuguese.** Keep proper nouns and brand names as-is.
+8. **Build the Agenda Ronaldinho**: run `python3 scripts/random-events.py` and turn its 7 real events into the "Agenda Ronaldinho Gaúcho" section (1 per day + AI prompt). Use the real concert/fixture names, venues and cities — no "National Day" observances.
+9. **Build the Pauta do dia**: from the 40 scored items pick **12–14** and tier them (4 âncoras, 5 apoio, 3 quick hits, 1 coringa, 2–3 cortáveis). Follow the real grade order, put the week's biggest story in the first two blocks, and honour the per-area quota (Tech 4, Pop 3, Futebol 2, NFL 1, Design 2, Esports 1, Deriva 1, Agenda). Add the deriva seed and the 2 personagens + 1 bordão. Everything that scored well but did not fit goes to **Backlog**, not into the episode.
+10. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
+11. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
+12. **Report**: print the file path and a count summary (10 per area + NFL picks + 7 agenda days + 12–14 in the Pauta do dia). If an area has fewer than 10 viable items, say so explicitly and list how many were found.
 
 ## Quality rules
 
@@ -184,6 +295,14 @@ Fetch these with `curl -sL` (shell). Prefer RSS; fall back to the site's news pa
 - Never fabricate a headline, date, link, or summary. Every item must trace to a fetched feed.
 - If a feed is unreachable, skip it and note it in a "Feeds with issues" footer.
 - Keep TL;DRs factual and neutral; put the comedy only in "Comic angle".
+- **Never invent the punchline.** The comic angle is one line; the real hook is the "Pergunta-isca", which must force a personal anecdote or a strong opinion, not a joke the host has to perform.
+- **Every Pauta do dia item ships with an asset** (direct image URL). No asset, no âncora.
+- **Show the score.** Every pool item carries `Rendimento: N/10` with the breakdown, so the tier is auditable.
+- **Pauta do dia always has**: 4 âncoras, 5 apoio, 3 quick hits, 1 coringa, 2–3 cortáveis, 1 deriva seed, 2 personagens, 1 bordão.
+- **Respect the quota per area** (Tech 4, Pop 3, Futebol 2, NFL 1, Design 2, Esports 1). Ten items of one area in the pauta means the show spends 20 minutes on it and rushes the rest.
+- **The week's biggest story goes in the first two blocks**, never the last. ep001 put GTA 6 at minute 70 and it arrived cold.
+- **Never leave a story without a Brazilian consumer consequence.** "Por que o Brasil se importa" is about price, routine, work, consumption — not geopolitics.
+- **Prefira pessoa a empresa, objeto a conceito, número a tendência.** If the item is about a market, a segment or a strategy, it is not an item.
 - Prefer stories from the last 48–72h; older items only if exceptional.
 - No duplicate stories across areas (e.g., a sports-tech story goes in the area where it's most native).
 - **No Brazilian political themes.** Skip any Brazilian story about politics, elections, government, or policy.
@@ -209,3 +328,24 @@ Run: `bash .opencode/skills/podcast-news-scraper/scripts/fetch-feeds.sh` (and th
 - Falha de Cobertura: "Entrevista que não foi ao ar porque ninguém sabia o que perguntar"
 
 Keep angles to one line. They are prompts for live reaction, not scripts.
+
+## Voz do programa (medida nos episódios)
+
+O humor do nwartz-cast vem de **tratar coisa boba com seriedade institucional** e de **tratar empresa
+como pessoa com defeito moral**. Escreva a pauta nessa chave:
+
+- **Fórmula do título:** sujeito + verbo de ação + número + (parêntese íntimo).
+  "O Outlook pediu Code Red, o Tidal apagou 27 milhões de músicas (e o programa parou pra um xixi)."
+- **Verbo de ação moral**, nunca "anuncia", "divulga", "aponta": o Tidal *apagou*, o Outlook *pediu*,
+  a Microsoft *decretou*, o Todoist *vazou a lista de todo mundo*.
+- **Instituição séria diante do absurdo:** sindicato pedindo feriado mundial, "índice de satisfação
+  dos funcionários subiu", FalleN "canonizado", o "laudo" que justifica não comprar presente.
+- **Escala absurda em unidade de gente:** 27 milhões de faixas, 6% dos clientes, 200 GB, R$ 600,
+  US$ 299/mês. Evite "US$ 1,4 trilhão" — não cabe na conversa.
+- **Hierarquia de pessoas:** quem merece o busto, quem é o melhor, quem foi canonizado. Ranking de
+  gente sempre rende briga.
+- **Corpo e vergonha:** banheiro compartilhado, cagar de cócoras, pausa pra xixi, esquecer o presente
+  do casamento. O programa não tem medo de baixaria; a pauta não precisa ter.
+
+Se a linha não soa como um dos dois falando, reescreva. A referência é TV Quase, mas o alvo é sempre
+"Augusto e Thiago reagindo", não "um comediante contando uma piada".
