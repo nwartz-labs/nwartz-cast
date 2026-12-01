@@ -4,7 +4,7 @@
 - Publicação alvo: 2026-11-27 (sexta)
 - Apresentadores: Augusto, Thiago
 - Convidado: nenhum
-- Duração do corte: 89:53
+- Duração do corte: 90:19
 - Cold open: "A nossa IA ouve a gente. Ela tirou a transcrição e tirou umas notas do último vídeo, mas não funcionou"
 - Thumbnail: print do Outlook fora do ar / "Code Red" em cartaz de sindicato
 
@@ -59,6 +59,6 @@ Chiefs no Thanksgiving. Pop com Miss Universo, Ronaldinho e Vingadores.
 - Referência de tempo: áudio da sala.
 - Câmera 1: `tempo_sala = tempo_cam1 − 20,61 s`.
 - Câmera 2: `tempo_sala = tempo_cam2 + 2932,03 s`.
-- Corte final: 26,0 s → 5419,5 s do áudio da sala (duração 5393,5 s = 89:53).
+- Corte final: 0 s → 5419,5 s do áudio da sala (duração 5419,5 s = 90:19).
 - Virada de câmera: cam1 até 2952 s, tela preta de 2952 s a 2986 s (pausa técnica),
   cam2 de 2986 s até o fim (a cam2 entra desfocada antes disso).

@@ -11,28 +11,28 @@ nwartz cast — Augusto e Thiago reagindo às notícias da semana em Tech, Desig
 
 ## Capítulos
 
-00:00 Abertura
-00:54 Microsoft declara Code Red
-05:51 Tidal vai apagar 27 milhões de faixas de IA
-09:48 Todoist vazou 6% dos clientes
-19:25 Nvidia: Jensen Huang volta e pede desculpas
-24:05 Moradia-cápsula, banheiro compartilhado e sabonete
-31:52 Huawei condenada nos EUA
-35:01 O CEO da Anthropic
-35:56 GTA 6: preço, port de 15 anos e antipirataria
-48:21 Pausa técnica
-49:35 Black Friday de Bitcoin na Kraken
-51:53 Design: árvores de Natal, Edinburgh e Lego
-55:13 Design: a Geração Alpha
-58:41 Futebol: Flamengo e os bustos do Zico
-60:36 Futebol: Corinthians e Palmeiras
-63:37 NFL: Chiefs no Thanksgiving
-70:04 CS2: FalleN canonizado
-70:39 Guardiola quer treinar seleção
-75:24 LoL: a vidente do BLG
-78:01 Pop: Miss Universo, Ronaldinho e Vingadores
-83:04 Agenda Ronaldinho Gaúcho
-87:46 Fechamento
+00:00 Abertura e boas-vindas
+01:20 Tech — Microsoft declara Code Red depois do apagão de Outlook e Teams
+06:17 Tech — Tidal vai apagar 27 milhões de faixas geradas por IA
+10:14 Tech — Todoist confirma vazamento de dados de 6% dos clientes
+19:51 Tech — Nvidia: Jensen Huang volta, pede desculpas e fala em terapia
+24:31 Deriva — moradia-cápsula, banheiro compartilhado e o mercado do sabonete
+32:18 Tech — Huawei condenada nos EUA
+35:27 Tech — o CEO da Anthropic
+36:22 Pop — GTA 6: preço, port de 15 anos e o antipirataria da Rockstar
+48:47 Pausa técnica (o episódio para pra um xixi)
+50:01 Tech — Black Friday de Bitcoin na Kraken
+52:19 Design — árvores de Natal de sucata, Edinburgh College of Art e Lego
+55:39 Design — como YouTube, Lego, Pokémon e McDonald's fisgam a Geração Alpha
+59:07 Futebol — Flamengo, Arrascaeta e os bustos do Zico
+61:02 Futebol — Corinthians pode cair e a final do Palmeiras
+64:03 NFL — Chiefs, Thanksgiving e o pick da semana
+70:30 CS2 — FalleN canonizado
+71:05 Futebol — Guardiola quer treinar seleção
+75:50 LoL — BLG consultou uma vidente pra vencer o Faker
+78:27 Pop — Miss Universo, Ronaldinho e Vingadores 5
+83:30 Agenda Ronaldinho Gaúcho
+88:12 Fechamento
 
 ## Tags
 podcast brasileiro, tecnologia, design, futebol, nfl, esports, cultura pop, microsoft, outlook, tidal, nvidia, gta 6, kansas city chiefs, ronaldinho
