@@ -1,6 +1,6 @@
 # Transcrição — Episódio 001
 
-**O mundo parou pra jogar GTA 6 (e a Nvidia perdeu o CEO no meio do download)**
+**TUDO É GTA**
 
 - Gravado em 2026-11-18 · duração publicada: 87 min
 - Transcrição automática (Whisper large-v3) sobre o master publicado.

@@ -1,13 +1,31 @@
 # Publicação — Episódio 002
 
-## Título
-O Outlook pediu Code Red, o Tidal apagou 27 milhões de músicas (e o programa parou pra um xixi)
+## Título (Apple Podcasts / Spotify)
 
-## Descrição (YouTube)
+Jensen Huang faz terapia
 
-A semana em que a Microsoft decretou "Code Red" (e todo mundo comemorou), o Tidal decidiu apagar 27 milhões de faixas de IA, o Todoist vazou a lista de todo mundo e o Jensen Huang voltou pra Nvidia pedindo desculpas e falando de terapia. De quebra: GTA 6, um garoto de 15 anos pirateando o jogo, árvores de Natal de sucata, Corinthians podendo cair, Chiefs no Thanksgiving, FalleN canonizado, a vidente do BLG e a agenda do Ronaldinho.
+## Título (YouTube)
 
-nwartz cast — Augusto e Thiago reagindo às notícias da semana em Tech, Design, Esportes e Pop.
+Jensen Huang faz terapia | Que Parada #002
+
+## Descrição
+
+Jensen Huang faz terapia. E, entre uma sessão e outra, voltou pra Nvidia, pediu desculpas e ainda viu a empresa lucrar o dobro no mesmo trimestre. No episódio, Augusto e Thiago tentam entender o retorno do CEO, o "Code Red" da Microsoft, o Tidal apagando 27 milhões de músicas e o Todoist entregando a lista de todo mundo.
+
+De quebra: GTA 6, um garoto de 15 anos pirateando o jogo, árvores de Natal de sucata, Corinthians podendo cair, Chiefs no Thanksgiving, FalleN canonizado, a vidente do BLG e a agenda do Ronaldinho.
+
+Que Parada — Augusto e Thiago comentam a semana em Tech, Design, Esportes e Pop. Um episódio novo toda sexta.
+
+## Status
+
+- Spotify: ainda não publicado
+- Conteúdo explícito: sim
+- Vídeo final: `exports/ep002-master-1080p-enhanced.mp4`
+
+## Thumbnail
+
+- Arquivo: `assets/thumbs/ep002-thumb-16x9.jpg` (1920×1080)
+- Conceito: frame do episódio no sofá, tratamento editorial amarelo/preto/vermelho, manchete "JENSEN HUANG / FAZ TERAPIA / E a Nvidia lucrou o dobro".
 
 ## Capítulos
 
@@ -35,11 +53,17 @@ nwartz cast — Augusto e Thiago reagindo às notícias da semana em Tech, Desig
 88:03 Fechamento
 
 ## Tags
-podcast brasileiro, tecnologia, design, futebol, nfl, esports, cultura pop, microsoft, outlook, tidal, nvidia, gta 6, kansas city chiefs, ronaldinho
+
+podcast brasileiro, que parada, tecnologia, design, futebol, nfl, esports, cultura pop, microsoft, outlook, tidal, nvidia, gta 6, kansas city chiefs, ronaldinho
 
 ## Arquivos
 
-- Vídeo: `exports/ep002-master-1080p.mp4` (1080p60, H.264, AAC 256k, −14 LUFS)
-- Áudio: `exports/ep002-podcast-final.m4a` / `.mp3` (mono, −16 LUFS)
+- Vídeo final (áudio Adobe enhanced): `exports/ep002-master-1080p-enhanced.mp4` (1080p60, H.264, AAC 256k estéreo, 90:10, −14,8 LUFS)
+- Versão leve para Spotify: `exports/ep002-master-720p-spotify.mp4` (720p30, H.264 CRF 22, AAC 128k, 576 MB, −14,9 LUFS)
+- Vídeo original: `exports/ep002-master-1080p.mp4` (1080p60, H.264, AAC 256k, −14 LUFS)
+- Áudio original: `exports/ep002-podcast-final.m4a` / `.mp3` (mono, −16 LUFS)
+- Áudio Adobe enhanced original: `exports/ep002-audio-enhanced-adobe.mp3` (mono, 48 kHz, 64 kbps, −22,3 LUFS)
+- Áudio Adobe enhanced para podcast: `exports/ep002-audio-enhanced-adobe-norm16.mp3` (mono, 128 kbps, −16,9 LUFS)
+- Kit de publicação: `exports/ep002-title.txt`, `exports/ep002-title-apple.txt`, `exports/ep002-title-youtube.txt`, `exports/ep002-description.md`, `exports/ep002-chapters.txt`, `exports/ep002-thumb-16x9.jpg`, `exports/ep002-thumb-prompt.md`, `exports/ep002-assets.md`, `exports/ep002-publish.md`
 - Transcrição: `transcript.md` / `transcript.srt`
 - Brief e notas: `brief.md` / `notes.md`

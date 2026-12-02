@@ -1,4 +1,4 @@
-# Episódio 002 — O Outlook pediu Code Red, o Tidal apagou 27 milhões de músicas (e o programa parou pra um xixi)
+# Episódio 002 — Jensen Huang faz terapia
 
 - Data de gravação: 2026-11-25 (quarta), ~20h
 - Publicação alvo: 2026-11-27 (sexta)

@@ -1,7 +1,6 @@
-# nwartz-cast
+# Que Parada
 
-Podcast organization repository for the **nwartz cast** — a weekly ~1 hour comic podcast
-hosted by **Augusto** and **Thiago**.
+Podcast organization repository for **Que Parada** (repo: `nwartz-cast`) — a weekly ~1 hour comic podcast hosted by **Augusto** and **Thiago**.
 
 Concept: react live to the week's news from our areas — **Tech, Design, Sports & Esports
 (soccer/football, NFL, Valorant, CS, LoL, fighting games), Pop News** — in a comic
@@ -16,6 +15,17 @@ treating trends like football matches. Authentic reactions, not scripted bits.
 - **Short clips** (30–90s) cut from the episode for Reels/Shorts/TikTok.
 - Distributed on as many networks as possible (YouTube, Spotify, Apple Podcasts,
   Instagram, TikTok, X, Threads).
+
+## Distribution
+
+| Platform | Status | Link |
+|---|---|---|
+| Spotify | **Live** | https://open.spotify.com/show/5zWEVVKcFonoAeGemRXf5R |
+| YouTube | Handle reserved: `@queparadashow` | — |
+| Apple Podcasts | Pending | — |
+| Instagram / TikTok / X | `@queparadashow` (reservar) | — |
+
+Detalhes em `production/distribution.md`.
 
 ## Structure
 
@@ -48,6 +58,6 @@ treating trends like football matches. Authentic reactions, not scripted bits.
 
 ## Status
 
-- Stage: planning
-- First episode: TBD
-- Cadence: weekly, ~60 min
+- Stage: live
+- First episode: `ep001 — Tudo é GTA` (Spotify, 2026-12-01)
+- Cadence: weekly, ~60 min, publish on Friday

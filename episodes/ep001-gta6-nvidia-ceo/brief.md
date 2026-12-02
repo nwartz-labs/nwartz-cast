@@ -1,4 +1,4 @@
-# Episódio 001 — O mundo parou pra jogar GTA 6 (e a Nvidia perdeu o CEO no meio do download)
+# Episódio 001 — TUDO É GTA
 
 - Data de gravação: 2026-11-18 (quarta)
 - Publicação alvo: 2026-11-20 (sexta)

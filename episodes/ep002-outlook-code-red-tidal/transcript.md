@@ -1,6 +1,6 @@
 # Transcrição — Episódio 002
 
-**O Outlook pediu Code Red, o Tidal apagou 27 milhões de músicas e o programa parou pra um xixi**
+**Jensen Huang faz terapia**
 
 - Gravado em 2026-11-25 (quarta), ~90 min
 - Transcrição automática (Whisper large-v3) sobre o áudio da sala.
