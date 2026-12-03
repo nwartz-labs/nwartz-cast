@@ -60,4 +60,5 @@ Detalhes em `production/distribution.md`.
 
 - Stage: live
 - First episode: `ep001 — Tudo é GTA` (Spotify, 2026-12-01)
-- Cadence: weekly, ~60 min, publish on Friday
+- Latest: `ep003 — Um milhão de satélites` (master pronto, 2026-12-03)
+- Cadence: weekly, 90–130 min, publish on Friday

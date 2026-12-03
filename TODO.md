@@ -17,6 +17,7 @@ Referências: `production/shorts-workflow.md` e `production/shorts-selection.htm
 
 ## Distribuição
 
+- [ ] **Publicar o episódio 003 — Um milhão de satélites.** Master, áudio e kit prontos em `episodes/ep003-um-milhao-de-satelites/`. Subir no Spotify for Podcasters com o vídeo e marcar como explícito.
 - [ ] **Criar/reservar contas:** TikTok, Instagram, Facebook, Apple Podcasts/Music, X e Kwai.
   - Handle desejado: `@queparadashow`.
   - Spotify: já no ar — https://open.spotify.com/show/5zWEVVKcFonoAeGemRXf5R

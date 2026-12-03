@@ -15,9 +15,10 @@
 | Ep | Título | Link | Data | Duração |
 |---|---|---|---|---|
 | 001 | TUDO É GTA | https://open.spotify.com/episode/7bBdMZdLSEPbX1rmNhrfUV | 2026-12-01 | 87:05 |
+| 002 | Jensen Huang faz terapia | https://open.spotify.com/episode/4aKEbwLhwNsTTQTeyebLDA | 2026-12-02 | 90:10 |
 
-- Episódio 001 marcado como **explícito**, com vídeo.
-- Episódio 002 (**Jensen Huang faz terapia**): ainda não publicado.
+- Episódios 001 e 002 marcados como **explícitos**, com vídeo.
+- Episódio 003 (**Um milhão de satélites**): master pronto, aguardando publicação.
 
 ## Outras plataformas
 
