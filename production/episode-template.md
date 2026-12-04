@@ -12,7 +12,7 @@ This template follows the packing rules in `production/run-of-show.md`.
 
 ## Sizing
 
-- **8–10 stories** per episode (60 min): 2 âncoras + 1 explicador + 3–4 apoio + 2–3 quick hits (+1 coringa).
+- **8–10 stories** per episode (60+ min): 2 âncoras + 1 explicador + 3–4 apoio + 2–3 quick hits (+1 coringa).
 - 1 **explicador** (6–8 min) dentro de Tech ou Design.
 - 1 **deriva** (5–6 min) com 2–3 sementes.
 - 7 Agenda Ronaldinho days.

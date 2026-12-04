@@ -156,27 +156,28 @@ e de **tratar empresa como pessoa com defeito moral**.
 ### 6.1 Dimensionamento
 
 - O digest varre 10 por editoria e entrega o pool pontuado. **A pauta do episódio é montada à mão
-  pelo dono** — o digest não traz seção de pauta. Para **60 min**, fica com **8–10 itens**:
+  pelo dono** — o digest não traz seção de pauta. Para **60 min de piso**, fica com **8–10 itens**:
   2–3 âncoras (7–8 min), 1 explicador (6–8), 3–4 apoios (4–5 min), 2–3 quick hits (1 min), 1 coringa,
   2–3 cortáveis.
 - Ordem da pauta = grade real do programa: **tech → design → futebol → NFL → esports → pop → agenda**.
   Manchete da semana no 1º ou 2º bloco, nunca no fim.
-- Reservar **5–6 min de deriva** e **4–5 min de agenda** no orçamento.
+- Reservar **3–5 min de deriva** e **4–5 min de agenda** no orçamento.
 - **1 explicador por episódio** (6–8 min), dentro de tech ou design; ele substitui um apoio.
-- **Hard stop: 60 min.** Se a pauta tem 12 itens, ela tem 2 a mais do que o programa consome.
+- **Piso: 60 min, não teto.** 64–68 é normal. Cortar conteúdo bom para caber em 60 é o único erro;
+  se passar muito de ~75, o problema é a pauta (itens demais), não a conversa.
 
 ### 6.2 Cota por editoria quando a pauta for montada
 
 | Editoria | Itens | Tempo alvo |
 |---|---:|---:|
-| Tech | 2 (1 âncora + 1 apoio) | 13 min |
-| Design | 2 (1 explicador + 1 com print) | 10 min |
-| Futebol | 1 + placar | 8 min |
-| NFL (fixo) | 1 + picks | 6 min |
+| Tech | 2 (1 âncora + 1 apoio) | 15 min |
+| Design | 2 (1 explicador + 1 com print) | 11 min |
+| Futebol | 1 + placar | 9 min |
+| NFL (fixo) | 1 + picks | 7 min |
 | Esports | 1 | 4 min |
-| Pop | 2 (1 âncora + 1 absurdo) | 8 min |
-| Deriva (dentro de tech/design, não soma) | 1 (2–3 sementes) | 5 min |
-| Agenda Ronaldinho | 7 dias | 4,5 min |
+| Pop | 2 (1 âncora + 1 absurdo) | 9 min |
+| Deriva (dentro de tech/design, não soma) | 1 (2–3 sementes) | 3–5 min |
+| Agenda Ronaldinho | 7 dias | 5 min |
 | Abertura + fechamento | — | 2,5 min |
 
 ### 6.3 Ficha obrigatória por item da pauta do dia

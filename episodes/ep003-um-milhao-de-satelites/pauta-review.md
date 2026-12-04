@@ -11,8 +11,8 @@ Transcrição automática — nomes próprios podem estar grafados errado.
 
 1. **A pauta tem 40 notícias; 13 foram usadas (32%).** Tech 3/10, Design 3/10, Esportes 6/10,
    Pop 1/10. Sobrou dois terços do cardápio — e o programa ainda assim passou de duas horas.
-2. **O programa durou 2:12, o dobro do alvo de 60 min.** Foi uma gravação fora do formato, não o
-   novo padrão: a referência de duração continua 60 min. Nenhum bloco respeitou o teto — Tech 32:33
+2. **O programa durou 2:12, o dobro do piso de 60 min.** Foi uma gravação fora do formato, não o
+   novo padrão: a referência de duração continua 60+ min. Nenhum bloco respeitou o teto — Tech 32:33
    (teto 15), Design 36:51 (teto 10), Pop 22:37 (teto 8), NFL 11:14 (teto 7).
 3. **Os itens mais longos não foram os mais importantes.** Pantone 15:51, GTA 13:14, Slopaganda
    13:05 e Hyundai 11:41. A manchete da semana (SpaceX/FCC, 1 milhão de satélites) fez 7:47.
@@ -146,7 +146,7 @@ voz over, se preciso) e fechamento de 90 s com top pick + CTA + assinatura fixa.
 ## 3. Mudanças recomendadas na pauta
 
 ### 3.1 Dimensionamento
-- **8–10 itens por episódio de 60 min**, não 40: 2 âncoras + 1 explicador + 3–4 apoios + 2–3 quick
+- **8–10 itens por episódio de 60+ min**, não 40: 2 âncoras + 1 explicador + 3–4 apoios + 2–3 quick
   hits + 1 coringa.
 - **Dedupe por história, não por editoria.** O digest tinha 3 itens de GTA em Tech e 2 em Pop;
   no ar virou um bloco só. Contar GTA uma vez.
@@ -184,30 +184,31 @@ voz over, se preciso) e fechamento de 90 s com top pick + CTA + assinatura fixa.
 ### 3.5 Regras de grade
 - **Manchete com experiência abre o programa.** GTA entrou em 1:45; se é a maior história e um dos
   hosts está jogando, vai no bloco 1.
-- **Nenhum bloco passa do teto sem cortar item marcado.**
+- **Guia de ritmo não é tesoura.** Se um bloco passar do guia, o próximo começa mais direto; só se
+  corta item marcado como cortável, e só se o programa passar muito de 70.
 - **Um assunto por vez:** não emendar dois itens de futebol na mesma respiração.
 - **Fechamento é bloco de pauta**, não sobra.
 
 ---
 
-## 4. Grade proposta (60 min)
+## 4. Grade proposta (60+ min)
 
-| Bloco | Alvo | Teto |
+| Bloco | Alvo | Guia |
 |---|---:|---:|
 | Cold open | 1:00 | 1:15 |
 | Intro | 1:30 | 2 |
-| Tech (1 âncora + 1 apoio) | 14 | 16 |
-| Design (1 explicador + 1 item) | 10 | 12 |
-| Futebol (1 âncora + placar 60 s) | 8 | 9 |
-| NFL (quadro fixo) | 6 | 7 |
+| Tech (1 âncora + 1 apoio + deriva) | 15 | 17 |
+| Design (1 explicador + 1 item) | 11 | 13 |
+| Futebol (1 âncora + placar 60 s) | 9 | 10 |
+| NFL (quadro fixo) | 7 | 8 |
 | Esports (1 história) | 4 | 5 |
-| Pop (1 âncora + 1 absurdo) | 8 | 9 |
-| Agenda Ronaldinho | 4:30 | 5 |
+| Pop (1 âncora + 1 absurdo) | 9 | 10 |
+| Agenda Ronaldinho | 5 | 6 |
 | Fechamento | 1:30 | 2 |
-| **Deriva** (dentro de Tech/Design) | **5** | 6 |
-| **Total** | **~58** | **60** |
+| **Total** | **~64** | **~72** |
 
-Hard stop: 60. Item que não couber vai para o backlog — não para o fim do programa.
+**Piso: 60 min.** 64–68 é normal. Passar muito de 75 é sinal de pauta grande demais, não de conversa
+boa; o corte é decisão editorial item por item, nunca no relógio.
 
 ---
 
