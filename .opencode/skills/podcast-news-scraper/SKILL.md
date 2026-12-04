@@ -22,6 +22,8 @@ The short version:
 - **The digest is the whole list, not a pauta.** Scan **50 candidates per area** and deliver the
   **5 best scored** of each. The other 45 go to the backlog. There is no separate selection: the
   hosts use the digest live.
+- **Nunca repetir notícia.** Story that already appeared in a previous digest or episode is out —
+  even if a different outlet published it today.
 - **Objeto vence assunto.** A bust, a hoodie, a car without a steering wheel, a to-do list app.
   No image/object → quick hit at most.
 - **Número no bolso, não no balanço.** "27 milhões de faixas", "6% dos clientes", "R$ 600", "200 GB".
@@ -63,6 +65,22 @@ backlog. Agora o pool é 50 por área e o digest entrega 5 de cada: o resto vai 
 - **Avoid Brazilian political themes entirely.** Do not include Brazilian politics, elections, government, or policy stories. Brazilian *sports, tech, design, entertainment* are welcome.
 - **Sports & Esports filter:** only include soccer/football, NFL, Valorant, CS (Counter-Strike), LoL (League of Legends), and fighting games (FGC), plus sports drama tied to those. Skip other sports (baseball, hockey, golf, etc.) unless exceptionally reactable.
 - Merge soccer/football into Sports & Esports — do not create a separate soccer section.
+
+### Never repeat a story
+
+Only stories that have **never appeared** in a previous digest or episode can enter. This is a hard
+filter, not a scoring penalty.
+
+Before selecting, build the used-story list:
+
+1. Read every previous digest in `topics/news/` (all `*-news-digest.md` except today's).
+2. Read every `episodes/*/publish.md` and `episodes/*/transcript.md` that exists.
+3. Match by **story**, not by URL or headline: same event, same person, same announcement = same
+   story, even if another outlet rewrote it.
+4. Drop the repeat completely — it does not go to the backlog either.
+
+The only exception is a **genuinely new development** of a story already covered (a new number, a
+decision, a consequence). It can enter, but framed as an update and without re-telling the original.
 
 ### Blacklist — measured, not opinion
 
@@ -242,7 +260,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 
 1. **Create output dir**: `mkdir -p topics/news`.
 2. **Fetch feeds in parallel**: run the helper script `scripts/fetch-feeds.sh` (it writes raw XML to `topics/news/.raw/`). If a feed fails, log it and continue — do not stop.
-3. **Parse & filter**: run `python3 scripts/collect.py --days 7 --out .tmp/candidates.json` — it applies the date window, cleans titles and dedupes (985 candidates is normal). Then keep items that are concrete, verifiable and reactable. Drop pure press releases and paywalled stubs. Apply the hard filters above.
+3. **Parse & filter**: run `python3 scripts/collect.py --days 7 --out .tmp/candidates.json` — it applies the date window, cleans titles and dedupes (985 candidates is normal). Then keep items that are concrete, verifiable and reactable. Drop pure press releases and paywalled stubs. Apply the hard filters above, including **never repeat**: remove anything that already appeared in a previous digest or episode (match by story, not URL).
 4. **Score 50 per area, deliver 5 per area**: build a pool of ~50 candidates per area, score each 0–10 (objeto 2, pessoa em situação vexatória 2, número no bolso 2, anedota pessoal 2, lista/ranking 1, opinião forte 1). Keep the **top 5 of each area** — highest score, ties broken by comedy fit in the show's voice (humiliation, absurd object, institution acting seriously about something ridiculous). The other 45 go to the backlog. Ensure source variety. For Sports & Esports, only the allowed categories, and the NFL picks block is separate and mandatory.
 5. **Harvest an asset per item**: put the chosen URLs in a text file and run `python3 scripts/harvest-assets.py --urls .tmp/picks.txt --out .tmp/assets.json`. It returns `og:image` and `og:description` per URL — the description is the safest base for the TL;DR. An item with no image can stay in the pool but cannot be an âncora.
 6. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
@@ -267,6 +285,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 - **Every item ships with an asset** (direct image URL). No asset, no chance of airing.
 - **Show the score.** Every pool item carries `Rendimento: N/10` with the breakdown, so the tier is auditable.
 - **No pauta section.** There is no episode pauta: deliver the **top 5 scored items of each area** (from 50 candidates per area), the NFL block, the agenda and the backlog — nothing that duplicates them in another structure.
+- **Never repeat.** If a story already appeared in any `topics/news/*-news-digest.md` or `episodes/*/publish.md`, it is out. A new development can enter as an update, never as a re-telling.
 - **Never leave a story without a Brazilian consumer consequence.** "Por que o Brasil se importa" is about price, routine, work, consumption — not geopolitics.
 - **Prefira pessoa a empresa, objeto a conceito, número a tendência.** If the item is about a market, a segment or a strategy, it is not an item.
 - Prefer stories from the last 48–72h; older items only if exceptional.

@@ -1,6 +1,9 @@
 # Digest — exemplo de formato
 
-> **Exemplo.** A rotina varre 50 candidatos por bloco e entrega os **5 melhores pontuados** de cada
+> **Exemplo.** Este arquivo reutiliza itens de 01/12 só para demonstrar o formato — pela diretriz
+> nova, uma edição real nunca repete notícia de edição anterior.
+>
+> A rotina varre 50 candidatos por bloco e entrega os **5 melhores pontuados** de cada
 > um. Base deste exemplo: os 10 itens por editoria do digest de 01/12. Critério: nota de rendimento e,
 > no desempate, probabilidade de rir na linha do programa — vexame, objeto absurdo, instituição séria
 > diante do ridículo, número no bolso.

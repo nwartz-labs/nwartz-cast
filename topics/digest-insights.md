@@ -120,6 +120,16 @@ Slopaganda (13:05) e Hyundai (11:41) — enquanto a manchete da semana, SpaceX/F
 
 ---
 
+## 3.1 Regra dura: nunca repetir notícia
+
+Notícia que já apareceu em qualquer digest anterior (`topics/news/*-news-digest.md`) ou episódio
+(`episodes/*/publish.md`, `transcript.md`) não entra de novo — nem no backlog. Vale mesmo que outro
+veículo tenha reescrito a manchete: o critério é a **história** (mesmo evento, mesma pessoa, mesmo
+anúncio), não o link.
+
+A única exceção é um **desdobramento novo** (número novo, decisão, consequência). Nesse caso entra
+como atualização, sem reconta a história original.
+
 ## 4. Lista negra (o que nunca mais entra)
 
 - Lançamento/anúncio de produto sem consequência para o Brasil (MacBook touchscreen, Gemini 4).
