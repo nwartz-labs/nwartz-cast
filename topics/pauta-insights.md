@@ -156,15 +156,15 @@ e de **tratar empresa como pessoa com defeito moral**.
 ### 6.1 Dimensionamento
 
 - O digest varre 10 por editoria e entrega o pool pontuado. **A pauta do episódio é montada à mão
-  pelo dono** — o digest não traz seção de pauta. Para **60 min de piso**, fica com **8–10 itens**:
-  2–3 âncoras (7–8 min), 1 explicador (6–8), 3–4 apoios (4–5 min), 2–3 quick hits (1 min), 1 coringa,
-  2–3 cortáveis.
+  pelo dono** — o digest não traz seção de pauta. O número de itens segue a duração desejada:
+  **60 min → 6–7 itens · 90 min → 9–10 · 120 min → 12–14** (o que o ep003 fez). Para 60: 2–3 âncoras
+  (8–12 min), 1 explicador (8–15), 2 apoios (4–6), 1–2 quick hits (1–2 min).
 - Ordem da pauta = grade real do programa: **tech → design → futebol → NFL → esports → pop → agenda**.
   Manchete da semana no 1º ou 2º bloco, nunca no fim.
-- Reservar **3–5 min de deriva** e **4–5 min de agenda** no orçamento.
-- **1 explicador por episódio** (6–8 min), dentro de tech ou design; ele substitui um apoio.
-- **Piso: 60 min, não teto.** 64–68 é normal. Cortar conteúdo bom para caber em 60 é o único erro;
-  se passar muito de ~75, o problema é a pauta (itens demais), não a conversa.
+- Reservar **8–10 min de deriva** e **5 min de agenda** no orçamento. No ep003 a deriva real foi ~15 min.
+- **1 explicador por episódio** (8–15 min), dentro de tech ou design; o do ep003 (Pantone) fez 15:51.
+- **Piso: 60 min, não teto.** 63–70 é normal. Se a meta é 60, a pauta nasce com 6–7 itens; não se
+  corta no ar o que já foi falado.
 
 ### 6.2 Cota por editoria quando a pauta for montada
 
@@ -172,11 +172,11 @@ e de **tratar empresa como pessoa com defeito moral**.
 |---|---:|---:|
 | Tech | 2 (1 âncora + 1 apoio) | 15 min |
 | Design | 2 (1 explicador + 1 com print) | 11 min |
-| Futebol | 1 + placar | 9 min |
+| Futebol | 1 + placar | 8 min |
 | NFL (fixo) | 1 + picks | 7 min |
 | Esports | 1 | 4 min |
 | Pop | 2 (1 âncora + 1 absurdo) | 9 min |
-| Deriva (dentro de tech/design, não soma) | 1 (2–3 sementes) | 3–5 min |
+| Deriva (dentro de tech/design, não soma) | 1 (2–3 sementes) | 8–10 min |
 | Agenda Ronaldinho | 7 dias | 5 min |
 | Abertura + fechamento | — | 2,5 min |
 

@@ -4,7 +4,7 @@ Run 24–48h before recording.
 
 ## Content
 - [ ] Weekly news digest generated (`podcast-news-scraper` skill) — 10 per area
-- [ ] Hosts trim to **8–10 stories** for 60+ min: 2 âncoras + 1 explicador + 3–4 apoio + 2–3 quick hits (+1 coringa), com tier e ficha por item
+- [ ] Hosts pick the item count for the target duration: **6–7 for 60 min**, 9–10 for 90, 12–13 for 120 — com tier e ficha por item
 - [ ] 1 explicador e 1 deriva marcados no brief
 - [ ] Assets anexados nos itens de Design/Pop (print, frame, imagem)
 - [ ] Cold open e fechamento (top pick + CTA) escritos

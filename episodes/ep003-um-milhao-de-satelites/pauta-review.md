@@ -52,7 +52,7 @@ Lucy McRae, BYD, Citroën, Inter, ídolo do Milan, desafio do VAR, PGL Major, Ne
 Hatsune Miku, KFC/Dune, Bon Jovi/The Town, GTA “woke”, Vovó Grinch, Paulo Vieira, Alicia Keys,
 
 
-> Leitura: a pauta funciona como **cardápio, não como roteiro**. Um episódio de 60 min consome 8–10 itens.
+> Leitura: a pauta funciona como **cardápio, não como roteiro**. Um episódio de 60 min consome 6–7 itens; o ep003 consumiu 14 em 132 min.
 > O problema não é sobrar — é que o que sobra não foi descartado de propósito, e o que ficou
 > ocupou o dobro do tempo previsto.
 
@@ -146,25 +146,25 @@ voz over, se preciso) e fechamento de 90 s com top pick + CTA + assinatura fixa.
 ## 3. Mudanças recomendadas na pauta
 
 ### 3.1 Dimensionamento
-- **8–10 itens por episódio de 60+ min**, não 40: 2 âncoras + 1 explicador + 3–4 apoios + 2–3 quick
-  hits + 1 coringa.
+- **O número de itens segue a duração desejada**, não 40: 6–7 para 60 min, 9–10 para 90, 12–13 para
+  120 (o ep003 fez 13). A seleção real do ep003 é a referência do que o programa consome.
 - **Dedupe por história, não por editoria.** O digest tinha 3 itens de GTA em Tech e 2 em Pop;
   no ar virou um bloco só. Contar GTA uma vez.
 - **Cortáveis marcados:** 2–3 itens com “corta se passar de X min”.
-- **Custo estimado por item** na ficha (âncora 7–8, apoio 4–5, quick 1).
+- **Custo estimado por item** na ficha (âncora 8–12, explicador 8–15, apoio 4–6, quick 1–2).
 
 ### 3.2 Três tiers (critério novo)
 | Tier | Tempo real | Critério |
 |---|---|---|
-| 🥇 Âncora | 7–8 min | Objeto ou experiência pessoal + explicação + consequência BR |
-| 🥈 Apoio | 4–5 min | Notícia com 1 ângulo claro; sem experiência, sem explicação |
-| 🥉 Quick hit | 1 min | Só manchete + reação, em rodada de 2–3 |
+| 🥇 Âncora | 8–12 min | Objeto ou experiência pessoal + explicação + consequência BR |
+| 🥈 Apoio | 4–6 min | Notícia com 1 ângulo claro; sem experiência, sem explicação |
+| 🥉 Quick hit | 1–2 min | Só manchete + reação, em rodada de 2–3 |
 
 ### 3.3 Dois slots fixos novos
-- **Explicador (1 por episódio, 6–8 min):** como funciona uma coisa (escala Pantone, troca de
-  bateria, autorização de satélite). É o formato que mais rendeu no ep003 e substitui um apoio.
-- **Deriva (5–6 min):** 2–3 assuntos sem notícia, escolhidos no brief, com tempo protegido dentro
-  de Tech/Design.
+- **Explicador (1 por episódio, 8–15 min):** como funciona uma coisa (escala Pantone, troca de
+  bateria, autorização de satélite). Foi o maior bloco do ep003 (15:51).
+- **Deriva (8–10 min, ~15 no ep003):** 2–3 assuntos sem notícia, escolhidos no brief, com tempo
+  protegido dentro de Tech/Design.
 
 ### 3.4 Ficha mínima por item
 ```
@@ -191,24 +191,25 @@ voz over, se preciso) e fechamento de 90 s com top pick + CTA + assinatura fixa.
 
 ---
 
-## 4. Grade proposta (60+ min)
+## 4. Real x alvo de 60 min
 
-| Bloco | Alvo | Guia |
+O ep003 mostra quanto cada bloco consome de verdade. A coluna da direita é o mesmo bloco comprimido
+para a meta de 60 — menos itens, não itens cortados depois de falados.
+
+| Bloco | Real ep003 | Em 60 min |
 |---|---:|---:|
-| Cold open | 1:00 | 1:15 |
-| Intro | 1:30 | 2 |
-| Tech (1 âncora + 1 apoio + deriva) | 15 | 17 |
-| Design (1 explicador + 1 item) | 11 | 13 |
-| Futebol (1 âncora + placar 60 s) | 9 | 10 |
-| NFL (quadro fixo) | 7 | 8 |
-| Esports (1 história) | 4 | 5 |
-| Pop (1 âncora + 1 absurdo) | 9 | 10 |
-| Agenda Ronaldinho | 5 | 6 |
-| Fechamento | 1:30 | 2 |
-| **Total** | **~64** | **~72** |
+| Abertura | 2:47 | 2:30 |
+| Tech | 32:33 | 15 |
+| Design | 36:51 | 11 |
+| Futebol | 21:43 | 8 |
+| NFL | 11:14 | 7 |
+| Pop | 22:37 | 9 |
+| Agenda | 4:37 | 5 |
+| Fechamento | — | 1:30 |
+| **Total** | **132:21** | **~59:30** |
 
-**Piso: 60 min.** 64–68 é normal. Passar muito de 75 é sinal de pauta grande demais, não de conversa
-boa; o corte é decisão editorial item por item, nunca no relógio.
+A diferença não é de ritmo: é de quantidade. Em 60 min cabem 6–7 dos 13 itens; a escolha é feita na
+montagem da pauta. O que não se faz é planejar os 13 e cortar no ar.
 
 ---
 

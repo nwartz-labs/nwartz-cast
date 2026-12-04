@@ -1,200 +1,183 @@
-# Exemplo de pauta — 60+ min
+# Exemplo de pauta — Episódio 003 (reconstruída do resultado)
 
-**Como usar:** o formato que o `run-of-show` pede. O exemplo usa o digest de
-`topics/news/2026-12-01-news-digest.md` e mostra como o ep003 teria sido montado em ~64 min — mesmas
-notícias, curadoria diferente.
+**O que é isto:** a pauta do ep003 escrita a partir do que foi efetivamente ao ar, com os tempos
+reais de cada bloco. Serve para calibrar a próxima pauta — não para reescrever o episódio.
 
-- **Piso:** 60 min · **grade:** 64 min
-- **Itens:** 9 (3 âncoras + 1 explicador + 5 apoios)
-- **Deriva:** 3 min dentro do tech
-- **Cortáveis:** IKEA, FalleN, Vovó Grinch — só se o programa passar muito de 70
+- **Seleção real:** 14 blocos + derivas + agenda.
+- **Duração real:** 2:12:21.
+- **Nada que foi falado está de fora.** O que ficou de fora são os 26 itens do digest que ninguém
+  mencionou.
 
-## Grade por bloco
+## Grade real, por bloco
 
-| Bloco | Tempo | Conteúdo |
+| Bloco | Tempo | Itens |
 |---|---:|---|
-| 0. Abertura | 2:30 | cold open + intro |
-| 1. Tech | 15:00 | SpaceX (8) + Hyundai (4) + deriva (3) |
-| 2. Design | 11:00 | Pantone (7) + IKEA (3) + respiro (1) |
-| 3. Futebol | 9:00 | Itália (8) + placar (1) |
-| 4. NFL | 7:00 | Butker/Chiefs x Rams |
-| 5. Esports | 4:00 | FalleN |
-| 6. Pop | 9:00 | GTA (7) + Vovó Grinch (2) |
-| 7. Agenda | 5:00 | 7 dias |
-| 8. Fechamento | 1:30 | top pick + CTA |
-| **Total** | **64:00** | |
+| 0. Abertura | 2:47 | “Agora temos nome” + busca do nome |
+| 1. Tech | 32:33 | Hyundai, SpaceX/FCC, Slopaganda |
+| 2. Design | 36:51 | IKEA, Apple RED, Pantone |
+| 3. Futebol | 21:43 | Itália, FalleN, FURIA, Fluminense/Flamengo |
+| 4. NFL | 11:14 | Butker, Chiefs x Rams, rodada |
+| 5. Pop | 22:37 | GTA, Duna, Mariah |
+| 6. Agenda | 4:37 | 7 dias |
+| 7. Fechamento | — | não existiu: termina em “Valeu” |
+| **Total** | **132:21** | |
 
 ---
 
-## Bloco 0 — Abertura (2:30)
+## Bloco 0 — Abertura (2:47)
 
-**Cold open (1:00).** “Agora temos nome. Foi difícil.” + a página espanhola de marmita que já existia
-com o nome. Sem “olá”, sem créditos.
+| Item | Tier | Tempo |
+|---|---|---:|
+| “Agora temos nome” / a página espanhola de marmita | abertura | 2:47 |
 
-**Intro (1:30).** O que tem hoje em uma frase por bloco e a regra de spoiler (GTA sem spoiler de
-história).
-
----
-
-## Bloco 1 — Tech (15:00)
-
-### SpaceX foi autorizada a lançar 1 milhão de satélites
-- **Tier:** âncora · **Tempo:** 8 min · **Puxa:** Augusto · **Reage:** Thiago
-- **Objeto/experiência:** 1 milhão de satélites para data centers no espaço
-- **Gancho:** a FCC autorizou uma empresa privada a ocupar a órbita da Terra
-- **Por que o Brasil se importa:** a Starlink já é a internet do interior; imagina com 1 milhão
-- **Pergunta de sistema:** “quem autoriza quem autoriza o espaço?”
-- **Pergunta-isca:** “quantos satélites você acha que existem hoje? chuta.”
-- **Asset:** https://s2-g1.glbimg.com/YGI1NSKYyuZGF5vL5X5D0FGN1L8=/4096x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/x/6cSdSsTYerAHHHmQWfXw/hs8acxbw0aagman.jfif
-- **Cortável:** não
-
-### Hyundai troca a bateria do SUV em 100 segundos
-- **Tier:** apoio · **Tempo:** 4 min · **Puxa:** Augusto · **Reage:** Thiago
-- **Objeto/experiência:** estação que troca o chassi-bateria inteiro; o carro é a bateria
-- **Gancho:** você não troca a bateria, troca 90% do carro
-- **Por que o Brasil se importa:** 100 segundos é o tempo de passar o cartão e ser recusado
-- **Pergunta-isca:** “trocar bateria ou carregar? escolhe.”
-- **Asset:** https://tl.ctcdn.com.br/A-ldjbHI1AV4pPxKkWfkuKUFq8o=/1200x675/smart/filters:format(webp):quality(85)/88338dee-1966-4d9c-ad46-2af583fc28b7.png
-- **Cortável:** sim
-
-### Deriva (3 min) — dentro do tech, não é bloco extra
-- **Semente 1 — Graal:** “se a estação de troca for no Graal, você troca de DDD e de bateria.”
-- **Semente 2 — mundial x global:** “o satélite é mundial ou global?”
+Conversa meta sobre o nome do programa. Não estava no digest. Funcionou como cold open natural,
+mas não é o melhor momento da semana.
 
 ---
 
-## Bloco 2 — Design (11:00)
+## Bloco 1 — Tech (32:33)
 
-### Pantone elege Aqua Splash, a cor de 2027
-- **Tier:** explicador · **Tempo:** 7 min · **Puxa:** Thiago · **Reage:** Augusto
-- **Objeto/experiência:** a escala Pantone; o azulejo de piscina
-- **Gancho:** como uma empresa privada virou dona das cores
-- **Por que o Brasil se importa:** a cor chega em janeiro, na etiqueta de preço
-- **Pergunta de sistema:** “por que a Pantone existe?”
-- **Pergunta-isca:** “de que cor você pintaria sua casa se ninguém fosse ver?”
-- **Asset:** https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg
-- **Cortável:** não (é o explicador do episódio)
+| Item | Tier | Tempo | Gancho |
+|---|---|---:|---|
+| Hyundai troca a bateria em 100 s | âncora | 11:41 | “o carro é a bateria” |
+| SpaceX autorizada a lançar 1 milhão de satélites | âncora | 7:47 | “quem autoriza quem autoriza o espaço?” |
+| Slopaganda é a palavra do ano | âncora | 13:05 | “uma palavra que ninguém viu” |
 
-### IKEA lança uma caixa de som que parece tudo, menos caixa de som
-- **Tier:** apoio · **Tempo:** 3 min · **Puxa:** Thiago · **Reage:** Augusto
-- **Objeto/experiência:** a caixa em forma de “P”
-- **Gancho:** tem duas posições e cai nas duas
-- **Por que o Brasil se importa:** US$ 71 vira R$ 700 na importação
-- **Pergunta-isca:** “você compraria uma caixa de som que parece um abajur?”
-- **Asset:** https://media.wired.com/photos/6b0e7ffdfbde81b736b2e52c/191:100/w_1280,c_limit/KULTURELL_03.jpg
-- **Cortável:** sim
+**Deriva dentro do bloco (~12 min, não é bloco extra):** Graal (posto, DDD, café de R$ 35), “mundial
+x global”, nomes de funkeiro e clipes de IA/“português 2”.
 
-**Respiro (1 min):** transição para o esporte, sem item.
+**Hyundai.** Objeto: estação que troca o chassi-bateria; o carro é a bateria. Brasil: 100 segundos é
+o tempo de passar o cartão e ser recusado. Pergunta-isca: “trocar bateria ou carregar?”.
+O melhor trecho não foi o carro: foi o Graal.
 
----
+**SpaceX.** Objeto: 1 milhão de satélites para data centers no espaço. Brasil: a Starlink já é a
+internet do interior. Pergunta de sistema: “quem autoriza quem autoriza o espaço?”. O número não
+sustentou sozinho — o que rendeu foi a pergunta institucional.
 
-## Bloco 3 — Futebol (9:00)
-
-### Italiano tem rodada sem gol de italiano pela primeira vez em 97 anos
-- **Tier:** âncora · **Tempo:** 8 min · **Puxa:** Thiago · **Reage:** Augusto
-- **Objeto/experiência:** a tabela da rodada; 22 gols, 0 italianos
-- **Gancho:** os italianos conseguem ser pior que o próprio campeonato
-- **Por que o Brasil se importa:** o Brasileirão exporta; o Italiano importa
-- **Pergunta de sistema:** “como um país que inventou o futebol não faz gol?”
-- **Pergunta-isca:** “quantos jogadores italianos você consegue citar?”
-- **Asset:** https://s2-ge.glbimg.com/aYrpgfWfjQjD9sqWJBiu_qmfy2M=/7375x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/v/JehQ9wQY6B2iyhZJavOQ/2026-11-28t213853z-914423523-up1embs1lhnhk-rtrmadp-3-soccer-italy-int-gen.jpg
-- **Cortável:** não
-
-**Placar (1 min):** rodada rápida, sem item novo.
+**Slopaganda.** Objeto: a palavra do ano do dicionário Oxford. Gancho: “ninguém nunca viu essa
+palavra”. O item virou 13 min por causa do clipe de IA da artista sertaneja e do “português 2” —
+ou seja, a notícia foi o pretexto, a deriva foi o conteúdo.
 
 ---
 
-## Bloco 4 — NFL (7:00)
+## Bloco 2 — Design (36:51)
 
-### Butker no banco, Chiefs x Rams
-- **Tier:** fixo · **Tempo:** 7 min · **Puxa:** Thiago · **Reage:** Augusto
-- **Objeto/experiência:** o kicker no banco e o cantinho da bolinha
-- **Gancho:** trocaram o cara que errava por outro que erra menos
-- **Por que o Brasil se importa:** é o jogo que vira café da manhã de sexta
-- **Pergunta de sistema:** “por que ninguém olha o chute até ele errar?”
-- **Pergunta-isca:** “quem ganha? placar.”
-- **Asset:** — (ESPN)
-- **Cortável:** não (quadro fixo)
+| Item | Tier | Tempo | Gancho |
+|---|---|---:|---|
+| IKEA lança caixa de som em “P” | âncora | 9:19 | “parece tudo, menos caixa de som” |
+| Apple relança a linha RED e esquece o vermelho | âncora | 11:40 | “a linha RED sem vermelho” |
+| Pantone elege Aqua Splash | explicador | 15:51 | “por que a Pantone existe?” |
 
----
+**Deriva dentro do bloco (~3 min):** comida de IKEA/Pizza Ninja, iPhone por assinatura.
 
-## Bloco 5 — Esports (4:00)
+**IKEA.** Objeto: a caixa em forma de “P”, que cai nas duas posições. Brasil: US$ 71 vira R$ 700.
+Rendeu porque tem imagem e porque puxa a experiência de entrar na loja.
 
-### FalleN desiste da aposentadoria e fica na FURIA em 2027
-- **Tier:** apoio · **Tempo:** 4 min · **Puxa:** Thiago · **Reage:** Augusto
-- **Objeto/experiência:** aposentadoria desfeita; o Major ainda rolando
-- **Gancho:** o único brasileiro que ganha aposentadoria e volta
-- **Por que o Brasil se importa:** é o nosso jogador mais velho em atividade
-- **Pergunta-isca:** “quantas aposentadorias do FalleN você já viu?”
-- **Asset:** https://media.maisesports.com.br/uploads/2025/11/fallen-furia-iem-chengdu-2025.jpg
-- **Cortável:** sim
+**Apple RED.** Objeto: a linha (RED) sem vermelho. O item tinha 11:40, mas a notícia em si são 3 min;
+o resto foi iPhone por assinatura e a lógica da ONG. Ainda assim, é um item que o público acompanha.
+
+**Pantone.** Objeto: a escala física, o leque de cores, o azulejo de piscina. É o explicador do
+episódio: 15:51, o maior bloco do programa. A pergunta “por que a Pantone existe?” sustentou tudo.
 
 ---
 
-## Bloco 6 — Pop (9:00)
+## Bloco 3 — Futebol (21:43)
 
-### GTA 6 ficou realista demais
-- **Tier:** âncora · **Tempo:** 7 min · **Puxa:** Augusto · **Reage:** Thiago
-- **Objeto/experiência:** ele está jogando: armas visíveis, três estrelas, o “homem morango”
-- **Gancho:** o jogo pune você por existir no mundo que ele criou
-- **Por que o Brasil se importa:** R$ 600 e todo mundo jogando
-- **Pergunta de sistema:** “por que o jogo pune o jogador por jogar?”
-- **Pergunta-isca:** “qual foi a coisa mais absurda que te aconteceu no GTA?”
-- **Asset:** https://s2-g1.glbimg.com/4oTUTHczM3GcCgvEG_E4kzwhHuU=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/2/lCg38NSyOVjiEYujP0sQ/fotos-g1-1920-x-1080-px-3-.png
-- **Cortável:** não
+| Item | Tier | Tempo | Gancho |
+|---|---|---:|---|
+| Italiano tem rodada sem gol de italiano em 97 anos | âncora | 11:20 | “os italianos conseguem ser pior que o campeonato” |
+| FalleN desiste da aposentadoria | quick hit | 1:52 | “o único que ganha aposentadoria e volta” |
+| FURIA no Novorizontino | apoio | 5:40 | “o clube virou FURIA” |
+| Fluminense x Vasco / Flamengo campeão | quick hit | 2:51 | “o Vasco se prejudica sozinho” |
 
-### Vovó Grinch corta as luzes do vizinho
-- **Tier:** absurdo · **Tempo:** 2 min · **Puxa:** Augusto · **Reage:** Thiago
-- **Objeto/experiência:** uma tesoura e um fio de luz de Natal
-- **Gancho:** no Brasil isso é briga de condomínio
-- **Por que o Brasil se importa:** todo prédio tem uma versão disso
-- **Pergunta-isca:** “qual foi a maior treta de vizinho que você já viu?”
-- **Asset:** https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/Viral-Grandma-Grinch-responds-after-cutting-up-neighbors-Christmas-lights.jpg
-- **Cortável:** sim
+**Itália.** Objeto: a tabela da rodada, 22 gols, 0 italianos. Brasil: o Brasileirão exporta; o
+Italiano importa. Rendeu 11:20 porque virou tese (naturalização, goleiros, Guardiola/Bahia).
 
----
+**FalleN.** 1:52, no gancho, sem arrastar. É o formato de quick hit que funciona: história de
+personagem, sem tabela.
 
-## Bloco 7 — Agenda Ronaldinho (5:00)
+**FURIA/Novorizontino.** 5:40. O nome do clube e a parceria renderam; o resto foi especulação.
 
-Os 7 dias do digest de 01/12: ECHO Talks em Maringá, Tuca Graça em Sorocaba, Espanyol x Alavés em
-Vitoria-Gasteiz, Escala 5x2 em Concórdia, Belfast Brunch em Edimburgo, Bunker Experience em Chapecó
-e Seahawks x Cowboys em Seattle. ~40 s por dia, imagem na tela.
-
-## Bloco 8 — Fechamento (1:30)
-
-Top pick da semana (um por host), CTA (like/segue) e assinatura fixa. Não terminar em “Valeu”.
+**Fluminense/Flamengo.** Dois itens emendados em 2:51. Funcionou por serem curtos, mas perdeu o
+respiro entre um e outro.
 
 ---
 
-## Regras de duração
+## Bloco 4 — NFL (11:14)
 
-- **60 é o piso.** A grade soma 64; se o tech ou o futebol render, 68–70 está certo.
-- **Guia de ritmo não é tesoura.** Os tempos por bloco servem para avisar que está arrastando, não
-  para matar item bom.
-- **Cortável** é plano B para quando o programa passar muito de 70 — não uma obrigação de caber em 60.
-- Se o programa passar de ~75, o erro foi a pauta (itens demais), não a conversa.
+| Item | Tier | Tempo | Gancho |
+|---|---|---:|---|
+| Butker no banco, Chiefs x Rams | fixo | 11:14 | “o cantinho da bolinha” |
 
-## O que ficou de fora (e por quê)
+Objeto: o kicker no banco. Brasil: o jogo vira café da manhã de sexta. Rendeu o dobro do previsto
+porque puxou rotina de sono e a rodada inteira. É o bloco mais estável do programa.
 
-| Item | Motivo |
-|---|---|
-| Slopaganda | Renderia 10 min de clipe de IA; em 60+ vira quick hit — guardar para semana fraca |
-| Apple RED | 11 min de explicação de ONG; não cabe |
-| Anthropic (cripto e adiamento) | Número sem objeto; quick hit no máximo |
-| Jensen no Congresso | Expira e não tem objeto |
-| Bitcoin | Só volta se o preço mexer |
-| GTA na Billboard / cassinos | Mesma história do GTA; dedupe |
-| Encanador da Rockstar | Entra dentro do bloco de GTA, não como item |
-| Rachel Whiteread, árvores, Hyperbaroque, Visa, Lucy McRae, BYD, Citroën | Design institucional sem objeto/print forte |
-| Inter, Milan, VAR, PGL Major | Rodada sem personagem |
-| Netflix/David, Kojima, Miku, KFC, Bon Jovi, Alicia Keys | Pop de indústria; quick hit ou backlog |
-| Paulo Vieira | Backlog de absurdo |
+---
 
-## O que essa pauta tem que a do ep003 não tinha
+## Bloco 5 — Pop (22:37)
 
-- 9 itens em vez de 13 — e todos com tempo estimado por bloco.
-- 1 explicador marcado (Pantone) em vez de descoberto ao vivo.
-- 1 deriva com 2 sementes, dentro do tech, em vez de 20 min de desvio não previsto.
-- 3 cortáveis definidos, para o caso de passar muito — não para caber no número.
-- Cold open e fechamento como blocos, não como sobra.
-- Nenhum item de GTA duplicado entre Tech e Pop.
+| Item | Tier | Tempo | Gancho |
+|---|---|---:|---|
+| GTA 6 ficou realista demais | âncora | 13:14 | “o jogo pune você por jogar” |
+| Duna 3 / Vingadores: Doomsday | apoio | 7:32 | “Duna 1 é o tutorial de 3 horas” |
+| Mariah Carey e o Natal | quick hit | 1:51 | “a música de Natal que não é de Natal” |
+
+**GTA.** Objeto/experiência: Augusto está jogando — armas visíveis, três estrelas, o “homem
+morango”, a porta do prédio. Brasil: R$ 600 e todo mundo jogando. 13:14, o segundo maior bloco.
+A notícia do digest (cultura woke) não foi o que sustentou; a experiência sim.
+
+**Duna/Doomsday.** 7:32, sem item no digest. Entrou porque um viu e o outro dormiu. É deriva que
+funciona como bloco.
+
+**Mariah.** 1:51, improviso puro. Não estava no digest.
+
+---
+
+## Bloco 6 — Agenda (4:37)
+
+7 dias, ~40 s cada: Maringá, Sorocaba, Vitoria-Gasteiz, Concórdia, Edimburgo, Chapecó, Seattle.
+Formato fechado, nunca arrasta.
+
+## Bloco 7 — Fechamento
+
+Não existiu. O programa termina em “Valeu”, sem top pick, sem CTA, sem assinatura. É a única coisa
+que a pauta precisa criar do zero.
+
+---
+
+## O que a pauta aprende com este resultado
+
+1. **A seleção real é esta: 14 blocos.** O digest tinha 40; 26 nunca foram mencionados. A pauta deve
+   nascer com os 14 (ou com o número que couber na duração desejada), não com 40.
+2. **Os itens duram o dobro do que parece.** Oito passaram de 9 min. Uma pauta de 60 min não comporta
+   14 blocos: comporta 6–7. Se a meta é 60, a escolha é feita na montagem — não se corta depois o que
+   foi falado.
+3. **A deriva é ~15 min e é conteúdo.** Graal, “mundial x global”, clipes de IA, Duna e Mariah não
+   estavam na pauta. Elas precisam de tempo reservado dentro dos blocos.
+4. **O explicador é o bloco mais longo.** Pantone (15:51) venceu a manchete SpaceX (7:47). Quando um
+   item explica “como isso funciona”, ele segura o programa.
+5. **A manchete com experiência abre.** GTA entrou em 1:45 e rendeu 13 min. Se um dos hosts está
+   vivendo a história, ela é o bloco 1.
+6. **A abertura e o fechamento continuam sem formato.** A abertura foi meta-conversa; o fechamento
+   não existe.
+
+## Dimensionando a pauta
+
+| Duração desejada | Itens | Âncoras | Deriva reservada |
+|---|---:|---:|---:|
+| 60 min | 6–7 | 2–3 | 8–10 min |
+| 90 min | 9–10 | 4 | 10–12 min |
+| 120 min | 12–14 | 5–6 | 15 min |
+
+O ep003 foi o modo de 120 min (14 blocos, 132:21). Se a meta é 60, a pauta tem 6–7 itens desde o
+começo — o que não se faz é planejar 40 e escolher 14 com o cronômetro correndo.
+
+## O que o digest tinha e não foi falado (26)
+
+GTA na Billboard, cassinos do GTA, Anthropic (cripto e adiamento), Jensen no Congresso, Bitcoin,
+Rachel Whiteread, árvores em prédios, Hyperbaroque, logo da Visa, Lucy McRae, BYD, Citroën, Inter,
+ídolo do Milan, desafio do VAR, PGL Major, Netflix/David, Kojima, Hatsune Miku, KFC/Dune, Bon Jovi,
+GTA “woke”, Vovó Grinch, Paulo Vieira, Alicia Keys e o encanador (citado dentro do GTA).
+
+Nenhum deles foi cortado do programa: eles nunca entraram. É esse o espaço que a curadoria precisa
+ocupar — decidir antes, não no ar.
