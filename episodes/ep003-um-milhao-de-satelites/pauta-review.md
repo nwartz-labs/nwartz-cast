@@ -74,166 +74,106 @@ Os quatro blocos mais longos têm os três elementos:
 - **Hyundai (11:41):** o carro é um objeto absurdo (“o carro é a bateria”), mas o melhor trecho é
   o Graal (12:32–14:28), que não tem nada a ver com a notícia.
 
-**Mudança:** o critério de âncora deixa de ser “importância da notícia” e passa a ser
-**objeto + experiência + explicação**. Notícia grande sem esses três vira apoio de 3 min.
+**Leitura:** o critério do digest deixa de ser “importância da notícia” e passa a ser
+**objeto + experiência + explicação**. Notícia grande sem esses três rende pouco ao vivo.
 
 ### 2.2 A manchete perde para o explicador
 SpaceX/FCC era a notícia mais forte do digest e fez 7:47 — menos que Pantone, GTA, Slopaganda e
 Hyundai. O ângulo que rendeu foi a pergunta “quem autoriza quem autoriza o espaço?” (20:32), não o
 número de satélites.
 
-**Mudança:** todo item de número precisa de uma pergunta de sistema (“quem manda nisso?”) na ficha.
-Sem isso, é quick hit.
+**Leitura:** todo item de número precisa de uma pergunta de sistema (“quem manda nisso?”) no digest.
 
-### 2.3 A deriva é ~20 min e continua fora da pauta
+### 2.3 A deriva é ~20 min e não está no digest
 Graal (~2 min), “mundial x global” e funk (~4 min), clipes de IA e português (~7 min), comida de
 IKEA (~2 min), iPhone por assinatura (~1 min), rotina de sono na NFL (~2 min) e Mariah (1:51).
 Nada disso estava no digest, e é onde o programa soa mais natural.
 
-**Mudança:** criar um slot **Deriva** de 8–12 min, marcado no brief, com 2–3 assuntos que os hosts
-já sabem que vão querer puxar. O desvio deixa de ser acidente e passa a ser pauta.
+**Leitura:** o digest deve trazer 2–3 sementes de deriva por edição — os hosts puxam se quiserem.
 
 ### 2.4 Design virou o bloco mais longo com só 3 itens
 36:51 para IKEA, Apple e Pantone. O formato “roast com imagem” funciona, mas 15:51 em Pantone é
 programa dentro do programa.
 
-**Mudança:** Design com **3 itens e teto de 24 min** — um deles obrigatoriamente explicador
-(Pantone), os outros dois notícia/roast. O explicador ganha 8–10 min; os outros, 5–6.
+**Leitura:** Design com 3 itens e pelo menos um explicador (Pantone). Foi o que rendeu.
 
 ### 2.5 Tech: 3 itens, 32:33, e o item mais fraco foi o mais longo
 Hyundai (11:41) é um carro que não existe no Brasil, com estação de troca que também não existe.
 O tempo foi para o Graal. SpaceX (7:47) e Slopaganda (13:05) renderam mais.
 
-**Mudança:** produto que não está à venda no Brasil entra como **apoio (3–5 min)**, nunca âncora.
-E o primeiro item de tech deve ser o de maior consequência local, não o mais curioso.
+**Leitura:** produto que não está à venda no Brasil rende menos; o digest deve marcá-lo como
+conversa curta.
 
 ### 2.6 Esportes: história de personagem > tabela
 FalleN (1:52) foi curto e no ponto. A Itália (11:20) rendeu porque virou tese (“os italianos
 conseguem ser pior que o próprio campeonato”). Fluminense/Vasco e Flamengo (2:51) foram dois itens
 emendados sem respiro.
 
-**Mudança:** Esportes com **1 âncora de personagem + 2 apoios**, e o placar/tabela em 60 s. Não
-empilhar dois itens de futebol no mesmo parágrafo.
+**Leitura:** esporte de personagem/tese > tabela; placar sozinho não sustenta.
 
 ### 2.7 NFL é o bloco mais estável do programa
 11:14, começo, meio e fim claros, com quadro (“Butker no banco”, “o cantinho da bolinha”). É o
 único bloco que já tem formato de rádio.
 
-**Mudança:** fixar NFL em **10–12 min** com um quadro nomeado por semana. Não precisa de mais
-itens: precisa de um quadro.
+**Leitura:** NFL sempre com um quadro e um pick no digest.
 
-### 2.8 Pop: um âncora de experiência vale mais que dez manchetes
+### 2.8 Pop: experiência vale mais que dez manchetes
 GTA fez 13:14 com o ângulo de quem está jogando. Duna rendeu 7:32 porque um dos dois viu e o outro
 dormiu. Mariah (1:51) foi improviso puro. Os outros 9 itens de pop do digest não foram tocados.
 
-**Mudança:** Pop com **1 âncora + 1 apoio + 1 absurdo**, todos com experiência pessoal ou objeto.
-Sem isso, não entra.
+**Leitura:** Pop com experiência pessoal + absurdo; notícia de indústria não rende.
 
 ### 2.9 A Agenda é o único bloco que respeita o relógio
 4:37 para 7 dias, ~40 s por dia. Formato fechado, nunca arrasta.
 
-**Mudança:** manter. Só garantir a imagem de cada dia aberta antes da gravação.
+**Leitura:** manter; garantir a imagem de cada dia aberta antes da gravação.
 
 ### 2.10 Abertura e fechamento continuam sem formato
 A abertura foi boa (“agora temos nome”), mas é meta-conversa, não o melhor momento da semana. O
 fechamento termina em “Valeu”, sem top pick, sem CTA, sem assinatura.
 
-**Mudança:** cold open de 60–90 s com o melhor trecho do próprio episódio (gravado depois, em
-voz over, se preciso) e fechamento de 90 s com top pick + CTA + assinatura fixa.
+**Leitura:** cold open e fechamento continuam pendentes — decisão de produção, não de pauta.
 
 ---
 
-## 3. Mudanças recomendadas na pauta
+## 3. O que o digest deve privilegiar
 
-### 3.1 Dimensionamento
-- **O número de itens segue a duração desejada**, não 40: 6–7 para 60 min, 9–10 para 90, 12–13 para
-  120 (o ep003 fez 13). A seleção real do ep003 é a referência do que o programa consome.
-- **Dedupe por história, não por editoria.** O digest tinha 3 itens de GTA em Tech e 2 em Pop;
-  no ar virou um bloco só. Contar GTA uma vez.
-- **Cortáveis marcados:** 2–3 itens com “corta se passar de X min”.
-- **Custo estimado por item** na ficha (âncora 8–12, explicador 8–15, apoio 4–6, quick 1–2).
+1. **Objeto/experiência + explicação + Brasil.** Foi a combinação dos quatro blocos mais longos:
+   Pantone (escala), GTA (quem está jogando), Slopaganda (o clipe de IA) e Hyundai (o carro-bateria).
+2. **Explicador é o bloco mais longo.** “Por que a Pantone existe?” sustentou 15:51 — mais que a
+   manchete da semana (SpaceX, 7:47). O digest deve sempre trazer pelo menos um candidato a explicador.
+3. **A deriva é ~15 min de conteúdo.** Graal, “mundial x global”, clipes de IA, Duna e Mariah não
+   estavam no digest e ocuparam tempo real. O digest deve trazer 2–3 sementes de deriva por edição.
+4. **A seleção real é pequena.** 40 itens no digest, 13 ao ar (26 nunca mencionados). O digest é a
+   lista inteira usada ao vivo — então precisa ser curto o bastante para caber na conversa.
+5. **Manchete com experiência abre.** GTA entrou em 1:45 e rendeu 13 min. Se um dos hosts está
+   vivendo a história, o item precisa estar no começo do digest, não no fim.
+6. **Dedupe por história.** O digest tinha 3 itens de GTA em Tech e 2 em Pop; no ar virou um bloco só.
 
-### 3.2 Três tiers (critério novo)
-| Tier | Tempo real | Critério |
-|---|---|---|
-| 🥇 Âncora | 8–12 min | Objeto ou experiência pessoal + explicação + consequência BR |
-| 🥈 Apoio | 4–6 min | Notícia com 1 ângulo claro; sem experiência, sem explicação |
-| 🥉 Quick hit | 1–2 min | Só manchete + reação, em rodada de 2–3 |
+## 4. Ajustes por editoria (para o digest)
 
-### 3.3 Dois slots fixos novos
-- **Explicador (1 por episódio, 8–15 min):** como funciona uma coisa (escala Pantone, troca de
-  bateria, autorização de satélite). Foi o maior bloco do ep003 (15:51).
-- **Deriva (8–10 min, ~15 no ep003):** 2–3 assuntos sem notícia, escolhidos no brief, com tempo
-  protegido dentro de Tech/Design.
+**Tech** — priorizar consequência local e explicador; produto que não vende no Brasil rende menos
+(Hyundai só cresceu quando virou conversa de posto/Graal).
 
-### 3.4 Ficha mínima por item
-```
-### <título>
-- Tier: âncora / apoio / quick hit
-- Quem puxa: Augusto / Thiago
-- Objeto ou experiência: <o que se vê / o que um dos dois viveu>
-- Gancho (1 frase):
-- Por que o Brasil se importa:
-- Pergunta de sistema: <"quem manda nisso?" / "por que isso existe?">
-- Pergunta-isca pro outro host:
-- Asset (print/imagem/vídeo):
-- Custo estimado: <min>
-- Cortável: sim / não
-```
+**Design** — 3 itens com print; o explicador (Pantone) foi o maior bloco do programa. Item sem
+imagem não vira conversa.
 
-### 3.5 Regras de grade
-- **Manchete com experiência abre o programa.** GTA entrou em 1:45; se é a maior história e um dos
-  hosts está jogando, vai no bloco 1.
-- **Guia de ritmo não é tesoura.** Se um bloco passar do guia, o próximo começa mais direto; só se
-  corta item marcado como cortável, e só se o programa passar muito de 70.
-- **Um assunto por vez:** não emendar dois itens de futebol na mesma respiração.
-- **Fechamento é bloco de pauta**, não sobra.
+**Futebol** — personagem/tese > tabela. A Itália rendeu 11:20 pela tese; FalleN rendeu 1:52 no gancho.
 
----
+**NFL** — o quadro fixo fez 11:14 e é o bloco mais estável. O digest deve sempre trazer Chiefs + pick.
 
-## 4. Real x alvo de 60 min
+**Esports** — história de jogador/time; bracket e sigla de torneio não rendem.
 
-O ep003 mostra quanto cada bloco consome de verdade. A coluna da direita é o mesmo bloco comprimido
-para a meta de 60 — menos itens, não itens cortados depois de falados.
+**Pop** — experiência pessoal (GTA) + absurdo (Mariah); notícia de indústria (trailer, casting,
+bilheteria) não rende.
 
-| Bloco | Real ep003 | Em 60 min |
-|---|---:|---:|
-| Abertura | 2:47 | 2:30 |
-| Tech | 32:33 | 15 |
-| Design | 36:51 | 11 |
-| Futebol | 21:43 | 8 |
-| NFL | 11:14 | 7 |
-| Pop | 22:37 | 9 |
-| Agenda | 4:37 | 5 |
-| Fechamento | — | 1:30 |
-| **Total** | **132:21** | **~59:30** |
+**Agenda** — formato fechado, 4:37, nunca arrasta. Manter.
 
-A diferença não é de ritmo: é de quantidade. Em 60 min cabem 6–7 dos 13 itens; a escolha é feita na
-montagem da pauta. O que não se faz é planejar os 13 e cortar no ar.
+## 5. Fechamento
 
----
-
-## 5. Ajustes por editoria
-
-**Tech** — 2 itens, 13 min. Primeiro item com consequência local; produto fora do Brasil é apoio.
-Se o explicador do episódio for de tech, ele é a âncora e o outro item é apoio.
-
-**Design** — 2 itens, 10 min. Um explicador (6–8 min) + um item com print. Não usar item de
-política sem pergunta direta.
-
-**Futebol** — 1 âncora de personagem/tese + 60 s de placar. Não empilhar Fluminense e Flamengo no
-mesmo item; o segundo vai para o backlog.
-
-**NFL** — 6 min com quadro nomeado. Manter.
-
-**Esports** — 1 história de jogador/time, 4 min. Sigla de torneio e bracket não entram.
-
-**Pop** — 1 âncora de experiência + 1 absurdo. GTA só entra se um dos dois estiver jogando; caso
-contrário, é quick hit.
-
-**Agenda** — 7 dias, 4:30. Manter.
-
----
+A abertura (“agora temos nome”) foi meta-conversa, não o melhor momento da semana. O fechamento não
+existe: termina em “Valeu”, sem top pick, sem CTA, sem assinatura. São decisões de produção, não de
+pauta — mas continuam pendentes.
 
 ## 6. O que sobrou do digest (backlog)
 
@@ -277,9 +217,8 @@ contrário, é quick hit.
 
 ## 8. Próximos passos
 
-1. `production/run-of-show.md` atualizado para 60 min (grade, caps e checks).
-2. Template do brief atualizado com **objeto/experiência**, **pergunta de sistema**, **custo
-   estimado** e **cortável**.
-3. Ajustar a geração do digest: continuar varrendo 10 por editoria, mas entregar 6 recomendados por
-   editoria, já deduplicados por história, com tier sugerido e custo.
-4. Criar o cold open e o fechamento como blocos de pauta, com texto fixo de assinatura.
+1. **Sem pauta:** o programa usa só o digest + Agenda Ronaldinho; `run-of-show` e o exemplo de pauta
+   foram removidos.
+2. Template do brief enxuto (data, hosts, cold open, thumbnail, agenda, no-go).
+3. Digest: manter 10 por editoria; o digest é a lista inteira, usada ao vivo.
+4. Criar cold open e fechamento (top pick + CTA) como decisões de produção.

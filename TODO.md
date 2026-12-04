@@ -4,7 +4,7 @@ Atualizado: 2026-12-02.
 
 ## Conteúdo e formato
 
-- [x] **Aplicar a revisão da pauta do ep003.** Grade de 60 min no `run-of-show`, template do brief com objeto/experiência, pergunta de sistema, custo e cortável; instruções do digest com 8–10 itens, explicador e deriva. Ver `episodes/ep003-um-milhao-de-satelites/pauta-review.md`.
+- [x] **Fluxo sem pauta.** O programa usa só o digest + Agenda Ronaldinho. `run-of-show` e o exemplo de pauta foram removidos; `pauta-insights` virou `digest-insights`; brief e template enxutos. Ver `episodes/ep003-um-milhao-de-satelites/pauta-review.md`.
 - [ ] **Repensar os shorts do zero.** A primeira tentativa (cortes automáticos, zoom, SFX sintéticos e legendas da transcrição) foi descartada: som e ritmo ruins. Definir antes de renderizar: duração, enquadramento, legenda, som, quantidade por episódio e quem aprova.
 - [ ] **Fechar o formato do short:** 9:16, 30–40s, uma anedota por corte, legenda revisada à mão, sem SFX sintético. Testar 1 corte antes de fazer 10.
 - [ ] **Revisar as legendas** dos 20 cortes planejados; a transcrição do ep001 tem ruído.

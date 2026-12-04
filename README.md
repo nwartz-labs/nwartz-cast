@@ -47,9 +47,9 @@ Detalhes em `production/distribution.md`.
 ## Workflow
 
 1. Run the `podcast-news-scraper` skill to build the weekly news digest (10 per area).
-2. Promote picks to an episode folder under `episodes/` using `production/episode-template.md`.
+2. Create the episode folder using `production/episode-template.md` — the digest is the content; there is no pauta.
 3. Prep hosts (and any guest) using `production/prep-checklist.md`.
-4. Record following `production/run-of-show.md`.
+4. Record from the weekly digest + Agenda Ronaldinho — no fixed order, no item selection.
 5. Post-production: run the `episode-media-pipeline` skill on the raw folder — it aligns the cameras
    against the room audio, transcribes, labels the speakers and renders the master + podcast audio.
 6. Edit + cut shorts per `production/shorts-workflow.md`.

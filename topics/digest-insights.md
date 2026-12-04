@@ -1,10 +1,10 @@
-# Pauta — o que o programa realmente consome
+# Digest — o que o programa realmente consome
 
-**Base:** episódios 001 (pauta escrita à mão), 002 e 003 (pautas geradas pelo `podcast-news-scraper`),
+**Base:** episódios 001, 002 e 003 (digests gerados pelo `podcast-news-scraper`),
 comparados com o que foi ao ar nas transcrições publicadas. Método: tempo por capítulo do master,
 conferência item a item no áudio, e a revisão da pauta do ep001 (`episodes/ep001-*/pauta-review.md`).
 
-Objetivo deste documento: dar ao gerador de pauta (o digest de segunda) as regras que fazem a lista
+Objetivo deste documento: dar ao gerador do digest (a lista de segunda) as regras que fazem a lista
 se parecer com o programa — e não com um boletim de notícias.
 
 ---
@@ -108,7 +108,7 @@ Slopaganda (13:05) e Hyundai (11:41) — enquanto a manchete da semana, SpaceX/F
 4. **Consequência para o brasileiro comum** — e sempre de consumo, nunca geopolítica: "gamer vagabundo
    vai ter que trocar de placa", "Nubank vai ter estádio", "R$ 600 no GTA".
 5. **Anedota pessoal obrigatória.** O melhor bloco do ep002 (Todoist, 9,6 min) não foi sobre o
-   vazamento: foi sobre "você anota sabendo que não vai fazer". A pauta precisa de uma pergunta que
+   vazamento: foi sobre "você anota sabendo que não vai fazer". O digest precisa de uma pergunta que
    force o host a contar a própria vida.
 6. **Lista, ranking e hierarquia.** Bustos do Zico/Flamengo, melhores do ano, "quem merece". Ranking de
    pessoas sempre rende disputa.
@@ -151,84 +151,37 @@ e de **tratar empresa como pessoa com defeito moral**.
 
 ---
 
-## 6. Regras para o gerador de pauta
+## 6. O que o digest entrega
 
-### 6.1 Dimensionamento
+- **10 itens por editoria** (Tech, Design, Sports & Esports, Pop), com link, asset, TL;DR, número que
+  fica, quem se dá mal, por que o Brasil se importa, pergunta-isca, rendimento e comic angle.
+- **NFL — Picks da Semana**, sempre com o jogo dos Chiefs.
+- **Agenda Ronaldinho Gaúcho**, 7 dias reais a partir da quarta de gravação.
+- **Backlog** para as semanas seguintes.
 
-- O digest varre 10 por editoria e entrega o pool pontuado. **A pauta do episódio é montada à mão
-  pelo dono** — o digest não traz seção de pauta. O número de itens segue a duração desejada:
-  **60 min → 6–7 itens · 90 min → 9–10 · 120 min → 12–14** (o que o ep003 fez). Para 60: 2–3 âncoras
-  (8–12 min), 1 explicador (8–15), 2 apoios (4–6), 1–2 quick hits (1–2 min).
-- Ordem da pauta = grade real do programa: **tech → design → futebol → NFL → esports → pop → agenda**.
-  Manchete da semana no 1º ou 2º bloco, nunca no fim.
-- Reservar **8–10 min de deriva** e **5 min de agenda** no orçamento. No ep003 a deriva real foi ~15 min.
-- **1 explicador por episódio** (8–15 min), dentro de tech ou design; o do ep003 (Pantone) fez 15:51.
-- **Piso: 60 min, não teto.** 63–70 é normal. Se a meta é 60, a pauta nasce com 6–7 itens; não se
-  corta no ar o que já foi falado.
+**Não existe pauta do dia.** O programa não tem seleção prévia, tiers, âncoras ou cortáveis: os hosts
+abrem o digest e conversam sobre o que estiver ali, ao vivo. O digest é a lista inteira — por isso ele
+precisa ser curto o bastante para caber na cabeça e fundo o bastante para sustentar 60+ minutos.
 
-### 6.2 Cota por editoria quando a pauta for montada
+O que o digest deve garantir:
+- pelo menos 1 candidato a **explicador** por edição (como funciona uma coisa);
+- variedade de **objeto/experiência**, **número no bolso** e **pessoa em situação vexatória**;
+- 2 itens de NFL, um deles dos Chiefs;
+- a Agenda com 7 eventos reais e específicos;
+- nada de item que só exista como link.
 
-| Editoria | Itens | Tempo alvo |
-|---|---:|---:|
-| Tech | 2 (1 âncora + 1 apoio) | 15 min |
-| Design | 2 (1 explicador + 1 com print) | 11 min |
-| Futebol | 1 + placar | 8 min |
-| NFL (fixo) | 1 + picks | 7 min |
-| Esports | 1 | 4 min |
-| Pop | 2 (1 âncora + 1 absurdo) | 9 min |
-| Deriva (dentro de tech/design, não soma) | 1 (2–3 sementes) | 8–10 min |
-| Agenda Ronaldinho | 7 dias | 5 min |
-| Abertura + fechamento | — | 2,5 min |
-
-### 6.3 Ficha obrigatória por item da pauta do dia
-
-```markdown
-### <título no formato do programa>
-- Tier: âncora / apoio / quick hit / coringa / cortável
-- Tempo alvo: X min
-- Número que fica: <o dado absurdamente concreto>
-- Quem se dá mal: <a pessoa/empresa em situação vexatória>
-- Por que o Brasil se importa: <consumo, preço, rotina — nunca geopolítica>
-- Pergunta-isca: <pergunta que obriga o host a contar uma anedota pessoal>
-- Asset: <URL direta da imagem/print> — sem asset, não é âncora
-- Ponte com: <personagem recorrente ou bordão>
-- Short? sim/não — <por quê em 1 linha>
-```
-
-### 6.4 Pontuação de rendimento (0–10)
-
-| Sinal | Peso |
-|---|---:|
-| Objeto/imagem concreta | 2 |
-| Pessoa em situação vexatória | 2 |
-| Número no bolso do brasileiro | 2 |
-| Anedota pessoal possível | 2 |
-| Lista/ranking/hierarquia | 1 |
-| Opinião forte já existente nos hosts | 1 |
-
-Item com menos de 6 não é âncora. Item com menos de 4 é quick hit ou sai.
-
-### 6.5 Blocos fixos que a pauta precisa prever
-
-- **NFL/Chiefs** com pick — sempre.
-- **Deriva da semana** — uma semente de objeto mundano ligada a uma notícia (ex.: "comprar presente
-  de casamento" nasceu do Todoist).
-- **Personagens da semana** (2) + **bordão** (1), escolhidos entre o elenco recorrente: Jensen Huang,
-  Ronaldinho, FalleN, Neymar, Microsoft, Batman, "o brasileiro e a seta".
-- **Agenda Ronaldinho** — fechamento, com hard stop.
-- **Cold open** e **fechamento com top pick + CTA** — hoje não existem e o programa se dissolve no fim.
-
----
+Personagens recorrentes (Jensen, Ronaldinho, FalleN, Neymar, Microsoft) e bordões são sugestão de
+ponte no próprio item — não uma seção da pauta.
 
 ## 7. Fechando o ciclo
 
 Depois de cada episódio, registrar no `notes.md` (e aqui, se mudar uma regra):
 
-- quantos itens da pauta do dia foram ao ar;
+- quantos itens do digest foram ao ar;
 - tempo real por bloco vs alvo;
 - qual item morreu e por quê;
-- qual item salvou o programa e **não** estava na pauta.
+- qual item salvou o programa e **não** estava no digest.
 
 Duas medições seguidas com o mesmo padrão viram regra. O ep001 já tinha mostrado a mesma coisa
-(30 previstas, 15 no ar; NFL fora da pauta como maior bloco esportivo); o ep002 confirmou com o
+(30 no digest, 15 no ar; NFL fora do digest como maior bloco esportivo); o ep002 confirmou com o
 digest de IA. Não é opinião de gosto — é o formato do programa.

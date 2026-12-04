@@ -7,7 +7,7 @@ Usage:
 Reads one URL per line (blank lines and # comments ignored). Writes JSON:
   {"<url>": {"title": ..., "image": ..., "description": ..., "error": null}}
 
-Why: an item without a print never airs (see topics/pauta-insights.md). The digest
+Why: an item without a print never airs (see topics/digest-insights.md). The digest
 needs a direct image URL, not the article link.
 """
 

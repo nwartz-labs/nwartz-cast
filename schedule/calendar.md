@@ -10,7 +10,7 @@ Cadence: record weekly (suggest Wednesday 20:00), publish Thursday/Friday.
 
 ## Recurring weekly
 - Monday: run `podcast-news-scraper` skill → digest
-- Tuesday: hosts pick stories, fill brief
+- Tuesday: digest is ready; hosts read it (no pauta)
 - Wednesday: record
 - Thursday: edit + cut shorts
 - Friday: publish + schedule shorts
