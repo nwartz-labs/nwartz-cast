@@ -12,7 +12,9 @@ This template follows the packing rules in `production/run-of-show.md`.
 
 ## Sizing
 
-- **12–14 stories** per episode: 3 âncoras + 6 apoio + 4 quick hits (+1 coringa).
+- **8–10 stories** per episode (60 min): 2 âncoras + 1 explicador + 3–4 apoio + 2–3 quick hits (+1 coringa).
+- 1 **explicador** (6–8 min) dentro de Tech ou Design.
+- 1 **deriva** (5–6 min) com 2–3 sementes.
 - 7 Agenda Ronaldinho days.
 - 2 "personagens da semana" + 1 bordão.
 - 2–3 items explicitly marked **cortável**.
@@ -36,11 +38,16 @@ This template follows the packing rules in `production/run-of-show.md`.
 
 ## Âncoras (3)
 ### Tech — <título>
+- Tier: âncora / apoio / quick hit / coringa
 - Quem puxa: Augusto · reage: Thiago
+- Objeto ou experiência: <o que se vê / o que um dos dois viveu>
 - Gancho (1 frase):
 - Por que o Brasil se importa:
+- Pergunta de sistema: <"quem manda nisso?" / "por que isso existe?">
 - Pergunta-isca:
 - Asset (print/imagem/vídeo):
+- Custo estimado: <min>
+- Cortável: sim / não
 - Ponte com:
 
 ### Design — <título>

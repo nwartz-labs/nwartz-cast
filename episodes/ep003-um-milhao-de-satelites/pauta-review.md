@@ -11,8 +11,9 @@ Transcrição automática — nomes próprios podem estar grafados errado.
 
 1. **A pauta tem 40 notícias; 13 foram usadas (32%).** Tech 3/10, Design 3/10, Esportes 6/10,
    Pop 1/10. Sobrou dois terços do cardápio — e o programa ainda assim passou de duas horas.
-2. **O programa durou 2:12, o dobro do alvo de 62 min do run-of-show.** Nenhum bloco respeitou o
-   teto: Tech 32:33 (teto 15), Design 36:51 (teto 10), Pop 22:37 (teto 8), NFL 11:14 (teto 7).
+2. **O programa durou 2:12, o dobro do alvo de 60 min.** Foi uma gravação fora do formato, não o
+   novo padrão: a referência de duração continua 60 min. Nenhum bloco respeitou o teto — Tech 32:33
+   (teto 15), Design 36:51 (teto 10), Pop 22:37 (teto 8), NFL 11:14 (teto 7).
 3. **Os itens mais longos não foram os mais importantes.** Pantone 15:51, GTA 13:14, Slopaganda
    13:05 e Hyundai 11:41. A manchete da semana (SpaceX/FCC, 1 milhão de satélites) fez 7:47.
 4. **Cerca de 20 min foram de assunto que não estava na pauta:** Graal, “mundial x global”, nomes
@@ -51,7 +52,7 @@ Lucy McRae, BYD, Citroën, Inter, ídolo do Milan, desafio do VAR, PGL Major, Ne
 Hatsune Miku, KFC/Dune, Bon Jovi/The Town, GTA “woke”, Vovó Grinch, Paulo Vieira, Alicia Keys,
 
 
-> Leitura: a pauta funciona como **cardápio, não como roteiro**. O programa consome 12–14 itens.
+> Leitura: a pauta funciona como **cardápio, não como roteiro**. Um episódio de 60 min consome 8–10 itens.
 > O problema não é sobrar — é que o que sobra não foi descartado de propósito, e o que ficou
 > ocupou o dobro do tempo previsto.
 
@@ -145,24 +146,25 @@ voz over, se preciso) e fechamento de 90 s com top pick + CTA + assinatura fixa.
 ## 3. Mudanças recomendadas na pauta
 
 ### 3.1 Dimensionamento
-- **12–14 itens por episódio**, não 40: 3 âncoras + 6 apoios + 4 quick hits + 1 coringa.
+- **8–10 itens por episódio de 60 min**, não 40: 2 âncoras + 1 explicador + 3–4 apoios + 2–3 quick
+  hits + 1 coringa.
 - **Dedupe por história, não por editoria.** O digest tinha 3 itens de GTA em Tech e 2 em Pop;
   no ar virou um bloco só. Contar GTA uma vez.
 - **Cortáveis marcados:** 2–3 itens com “corta se passar de X min”.
-- **Custo estimado por item** na ficha (âncora 8–12, apoio 4–6, quick 1).
+- **Custo estimado por item** na ficha (âncora 7–8, apoio 4–5, quick 1).
 
 ### 3.2 Três tiers (critério novo)
 | Tier | Tempo real | Critério |
 |---|---|---|
-| 🥇 Âncora | 8–12 min | Objeto ou experiência pessoal + explicação + consequência BR |
-| 🥈 Apoio | 4–6 min | Notícia com 1 ângulo claro; sem experiência, sem explicação |
-| 🥉 Quick hit | 1–2 min | Só manchete + reação, em rodada de 4 |
+| 🥇 Âncora | 7–8 min | Objeto ou experiência pessoal + explicação + consequência BR |
+| 🥈 Apoio | 4–5 min | Notícia com 1 ângulo claro; sem experiência, sem explicação |
+| 🥉 Quick hit | 1 min | Só manchete + reação, em rodada de 2–3 |
 
 ### 3.3 Dois slots fixos novos
-- **Explicador (1 por episódio, 8–10 min):** como funciona uma coisa (escala Pantone, troca de
-  bateria, autorização de satélite). É o formato que mais rendeu no ep003.
-- **Deriva (8–12 min):** 2–3 assuntos sem notícia, escolhidos na hora, com o mesmo direito a tempo
-  que uma âncora.
+- **Explicador (1 por episódio, 6–8 min):** como funciona uma coisa (escala Pantone, troca de
+  bateria, autorização de satélite). É o formato que mais rendeu no ep003 e substitui um apoio.
+- **Deriva (5–6 min):** 2–3 assuntos sem notícia, escolhidos no brief, com tempo protegido dentro
+  de Tech/Design.
 
 ### 3.4 Ficha mínima por item
 ```
@@ -188,48 +190,46 @@ voz over, se preciso) e fechamento de 90 s com top pick + CTA + assinatura fixa.
 
 ---
 
-## 4. Grade proposta
+## 4. Grade proposta (60 min)
 
-### 4.1 Formato real de 2h (o que o programa virou)
 | Bloco | Alvo | Teto |
 |---|---:|---:|
-| Cold open | 1:30 | 2 |
-| Tech (1 âncora + 2 apoios) | 25 | 30 |
-| Design (1 explicador + 2 itens) | 24 | 28 |
-| Futebol (1 âncora + 2 apoios + placar) | 18 | 22 |
-| NFL (quadro fixo) | 10 | 12 |
-| Esports (1 história) | 6 | 8 |
-| Pop (1 âncora + 1 apoio + 1 absurdo) | 16 | 20 |
-| Agenda Ronaldinho | 5 | 6 |
+| Cold open | 1:00 | 1:15 |
+| Intro | 1:30 | 2 |
+| Tech (1 âncora + 1 apoio) | 14 | 16 |
+| Design (1 explicador + 1 item) | 10 | 12 |
+| Futebol (1 âncora + placar 60 s) | 8 | 9 |
+| NFL (quadro fixo) | 6 | 7 |
+| Esports (1 história) | 4 | 5 |
+| Pop (1 âncora + 1 absurdo) | 8 | 9 |
+| Agenda Ronaldinho | 4:30 | 5 |
 | Fechamento | 1:30 | 2 |
-| **Deriva** (dentro dos blocos) | **10** | 12 |
-| **Total** | **~118** | **130** |
+| **Deriva** (dentro de Tech/Design) | **5** | 6 |
+| **Total** | **~58** | **60** |
 
-### 4.2 Formato de 90 min (se quiserem voltar ao alvo antigo)
-Cortar 3 itens de apoio e reduzir âncoras para 6–8 min: Tech 18, Design 16, Futebol 12, NFL 9,
-Esports 5, Pop 12, Agenda 5, abertura/fechamento 3 → ~80 min.
+Hard stop: 60. Item que não couber vai para o backlog — não para o fim do programa.
 
 ---
 
 ## 5. Ajustes por editoria
 
-**Tech** — 3 itens, 25 min. Primeiro item com consequência local; produto fora do Brasil é apoio.
-O explicador pode ser de tech (bateria, satélite) ou de design (Pantone) — mas só um por episódio.
+**Tech** — 2 itens, 13 min. Primeiro item com consequência local; produto fora do Brasil é apoio.
+Se o explicador do episódio for de tech, ele é a âncora e o outro item é apoio.
 
-**Design** — 3 itens, 24 min. Um explicador obrigatório. Os outros dois precisam de imagem e de
-um ângulo de “isso é bom/feio porque…”. Não usar item de política sem pergunta direta.
+**Design** — 2 itens, 10 min. Um explicador (6–8 min) + um item com print. Não usar item de
+política sem pergunta direta.
 
-**Futebol** — 1 âncora de personagem/tese + 2 apoios + 60 s de placar. Não empilhar Fluminense e
-Flamengo no mesmo item.
+**Futebol** — 1 âncora de personagem/tese + 60 s de placar. Não empilhar Fluminense e Flamengo no
+mesmo item; o segundo vai para o backlog.
 
-**NFL** — 10–12 min com quadro nomeado. Manter.
+**NFL** — 6 min com quadro nomeado. Manter.
 
-**Esports** — 1 história de jogador/time, 5–6 min. Sigla de torneio e bracket não entram.
+**Esports** — 1 história de jogador/time, 4 min. Sigla de torneio e bracket não entram.
 
-**Pop** — 1 âncora de experiência + 1 apoio + 1 absurdo. GTA só entra se um dos dois estiver
-jogando; caso contrário, é quick hit.
+**Pop** — 1 âncora de experiência + 1 absurdo. GTA só entra se um dos dois estiver jogando; caso
+contrário, é quick hit.
 
-**Agenda** — 7 dias, 5 min. Manter.
+**Agenda** — 7 dias, 4:30. Manter.
 
 ---
 
@@ -275,10 +275,9 @@ jogando; caso contrário, é quick hit.
 
 ## 8. Próximos passos
 
-1. Atualizar `production/run-of-show.md` para a grade real de 2h (ou para a de 90 min, se for a
-   decisão).
-2. Atualizar o template do brief com os campos **objeto/experiência**, **pergunta de sistema**,
-   **custo estimado** e **cortável**.
-3. Ajustar a geração do digest: 6 candidatos por editoria (não 10), já deduplicados por história,
-   com tier sugerido e custo.
+1. `production/run-of-show.md` atualizado para 60 min (grade, caps e checks).
+2. Template do brief atualizado com **objeto/experiência**, **pergunta de sistema**, **custo
+   estimado** e **cortável**.
+3. Ajustar a geração do digest: continuar varrendo 10 por editoria, mas entregar 6 recomendados por
+   editoria, já deduplicados por história, com tier sugerido e custo.
 4. Criar o cold open e o fechamento como blocos de pauta, com texto fixo de assinatura.

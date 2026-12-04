@@ -1,6 +1,6 @@
 # Pauta — o que o programa realmente consome
 
-**Base:** episódio 001 (pauta escrita à mão) e episódio 002 (pauta gerada pelo `podcast-news-scraper`),
+**Base:** episódios 001 (pauta escrita à mão), 002 e 003 (pautas geradas pelo `podcast-news-scraper`),
 comparados com o que foi ao ar nas transcrições publicadas. Método: tempo por capítulo do master,
 conferência item a item no áudio, e a revisão da pauta do ep001 (`episodes/ep001-*/pauta-review.md`).
 
@@ -55,6 +55,21 @@ E ainda: **3 itens que não estavam no digest** entraram e renderam — Kraken/B
 bustos do Flamengo (1,9), FalleN canonizado (0,6). Ou seja, o digest está errando tanto o que inclui
 quanto o que deixa de fora.
 
+### O funil do ep003 (a mesma curadoria, com 60 min de alvo)
+
+| Etapa | Número |
+|---|---:|
+| Notícias no digest (4 editorias × 10) | 40 |
+| Notícias que viraram bloco | 13 (32%) |
+| Notícias citadas de passagem | 1 (encanador, dentro do GTA) |
+| Nunca mencionadas | 26 |
+| Blocos que não estavam no digest (Duna, Mariah, e as derivas) | 6 |
+| Duração | 2:12 (fora do formato; o alvo é 60) |
+
+O ep003 confirmou o padrão dos dois anteriores e acrescentou um: **explicador vence notícia**. Os
+quatro blocos mais longos tinham objeto + experiência + explicação — Pantone (15:51), GTA (13:14),
+Slopaganda (13:05) e Hyundai (11:41) — enquanto a manchete da semana, SpaceX/FCC, fez 7:47.
+
 ---
 
 ## 2. O que rende (e quanto)
@@ -82,7 +97,7 @@ quanto o que deixa de fora.
 
 ---
 
-## 3. Os sete padrões que o gerador precisa reproduzir
+## 3. Os oito padrões que o gerador precisa reproduzir
 
 1. **Objeto vence assunto.** Busto, moletom com bolso, carro sem volante, árvore de sucata, banheiro
    compartilhado, lista de tarefas. Se não dá para mostrar, o item vale 2 minutos no máximo.
@@ -99,6 +114,9 @@ quanto o que deixa de fora.
    pessoas sempre rende disputa.
 7. **Deriva com objeto mundano.** Uma vez por episódio, um bloco sem notícia: moradia-cápsula, sabonete
    de hotel, cagar de cócoras. É o que dá ao programa a voz de "repórter de coisa nenhuma".
+8. **Explicador.** Uma vez por episódio, 6–8 min para "como isso funciona": a escala Pantone, a troca
+   de bateria do Hyundai, quem autoriza um satélite. O ep003 provou que o explicador segura mais
+   tempo que a notícia que o gerou — e é o formato mais fácil de cortar em short.
 
 ---
 
@@ -138,24 +156,28 @@ e de **tratar empresa como pessoa com defeito moral**.
 ### 6.1 Dimensionamento
 
 - O digest varre 10 por editoria e entrega o pool pontuado. **A pauta do episódio é montada à mão
-  pelo dono** — o digest não traz seção de pauta. Quando montada, fica com **12–14 itens**: 4 âncoras
-  (4–6 min), 5 de apoio (2–3 min), 3 quick hits (30–45 s), 1 coringa, 2–3 cortáveis.
+  pelo dono** — o digest não traz seção de pauta. Para **60 min**, fica com **8–10 itens**:
+  2–3 âncoras (7–8 min), 1 explicador (6–8), 3–4 apoios (4–5 min), 2–3 quick hits (1 min), 1 coringa,
+  2–3 cortáveis.
 - Ordem da pauta = grade real do programa: **tech → design → futebol → NFL → esports → pop → agenda**.
   Manchete da semana no 1º ou 2º bloco, nunca no fim.
-- Reservar **8–10 min de deriva** e **6–8 min de agenda** no orçamento.
+- Reservar **5–6 min de deriva** e **4–5 min de agenda** no orçamento.
+- **1 explicador por episódio** (6–8 min), dentro de tech ou design; ele substitui um apoio.
+- **Hard stop: 60 min.** Se a pauta tem 12 itens, ela tem 2 a mais do que o programa consome.
 
 ### 6.2 Cota por editoria quando a pauta for montada
 
 | Editoria | Itens | Tempo alvo |
 |---|---:|---:|
-| Tech | 4 | 25 min |
-| Pop | 3 | 12 min |
-| Futebol | 2 | 10 min |
+| Tech | 2 (1 âncora + 1 apoio) | 13 min |
+| Design | 2 (1 explicador + 1 com print) | 10 min |
+| Futebol | 1 + placar | 8 min |
 | NFL (fixo) | 1 + picks | 6 min |
-| Design | 2 (com print) | 7 min |
-| Esports | 1 | 5 min |
-| Deriva | 1 (semente) | 8 min |
-| Agenda Ronaldinho | 7 dias | 7 min |
+| Esports | 1 | 4 min |
+| Pop | 2 (1 âncora + 1 absurdo) | 8 min |
+| Deriva (dentro de tech/design, não soma) | 1 (2–3 sementes) | 5 min |
+| Agenda Ronaldinho | 7 dias | 4,5 min |
+| Abertura + fechamento | — | 2,5 min |
 
 ### 6.3 Ficha obrigatória por item da pauta do dia
 

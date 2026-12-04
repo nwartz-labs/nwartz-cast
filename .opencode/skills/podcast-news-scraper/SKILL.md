@@ -19,8 +19,9 @@ as the spec for this digest.
 
 The short version:
 
-- **The digest is a pool, not the episode.** 40 items yield 12–17 usable blocks. Scan 10 per area and
-  keep the scoring so the hosts can choose fast — the pauta itself is assembled by the owner, not here.
+- **The digest is a pool, not the episode.** The episode is **60 min**; it uses **8–10 blocks**, not 12–17.
+  40 items yield 8–10 usable blocks. Scan 10 per area and keep the scoring so the hosts can choose
+  fast — the pauta itself is assembled by the owner, not here.
 - **Objeto vence assunto.** A bust, a hoodie, a car without a steering wheel, a to-do list app.
   No image/object → quick hit at most.
 - **Número no bolso, não no balanço.** "27 milhões de faixas", "6% dos clientes", "R$ 600", "200 GB".
@@ -28,6 +29,8 @@ The short version:
 - **Pessoa em situação vexatória.** A CEO apologising, a company in "Code Red", a 15-year-old
   pirating GTA. No human embarrassment → footnote.
 - **A pauta existe para puxar anedota pessoal**, não para entregar piada pronta.
+- **Explicador é âncora.** Como funciona uma coisa (escala Pantone, troca de bateria, autorização de
+  satélite) rendeu mais que a notícia que o gerou. Marque 1 candidato a explicador por edição.
 
 
 ## Areas (4) × 10 items
@@ -51,6 +54,9 @@ The short version:
 Pop and Design pools are the most wasteful: what airs there is the celebrity doing something absurd and
 the design object with a photo. Industrial news (trailers, casting, awards, architecture festivals)
 never airs. Weight the effort accordingly.
+
+No ep003 foram 13 de 40 itens (32%) e o programa usou 8–10 blocos de conteúdo — o resto virou
+backlog. O pool de 10 por área continua sendo o certo; a pauta do dia é que precisa ser curta.
 
 ## Hard filters
 
