@@ -22,7 +22,7 @@ Que Parada — Augusto e Thiago comentam a semana em Tech, Design, Esportes e Po
 - Conteúdo explícito: sim
 - Vídeo final: `exports/ep003-master-1080p.mp4`
 - Áudio final: `exports/ep003-podcast-final.mp3` / `.m4a`
-- Duração: 132:24
+- Duração: 132:21
 
 ## Thumbnail
 
@@ -38,15 +38,15 @@ Que Parada — Augusto e Thiago comentam a semana em Tech, Design, Esportes e Po
 35:20 Design — a caixa de som da IKEA que não parece caixa de som
 44:39 Design — Apple relança a linha RED e esquece o vermelho
 56:19 Design — Pantone elege Aqua Splash, a cor de 2027
-72:11 Futebol — Itália tem rodada sem gol de italiano depois de 97 anos
-83:34 Esports — FalleN desiste da aposentadoria
-85:26 Futebol — FURIA e Novorizontino
-91:06 Futebol — Fluminense, a campanha contra o Vasco e o Flamengo
-93:57 NFL — Chiefs, Butker no banco e o jogo contra os Rams
-105:11 Pop — GTA 6: tudo é GTA
-118:25 Pop — Duna 3 e Vingadores: Doomsday
-125:57 Pop — Mariah Carey e o Natal
-127:48 Agenda Ronaldinho
+72:10 Futebol — Itália tem rodada sem gol de italiano depois de 97 anos
+83:30 Esports — FalleN desiste da aposentadoria
+85:22 Futebol — FURIA e Novorizontino
+91:02 Futebol — Fluminense, a campanha contra o Vasco e o Flamengo
+93:53 NFL — Chiefs, Butker no banco e o jogo contra os Rams
+105:07 Pop — GTA 6: tudo é GTA
+118:21 Pop — Duna 3 e Vingadores: Doomsday
+125:53 Pop — Mariah Carey e o Natal
+127:44 Agenda Ronaldinho
 
 ## Tags
 
