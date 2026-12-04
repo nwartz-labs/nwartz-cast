@@ -153,10 +153,10 @@ e de **tratar empresa como pessoa com defeito moral**.
 
 ## 6. O que o digest entrega
 
-- **Varre ~50 candidatos e entrega as 5 melhores pontuadas** — maior nota, desempate por probabilidade
-  de rir na linha do programa (vexame, objeto absurdo, instituição séria diante do ridículo). Cada
-  item com link, asset, TL;DR, número que fica, quem se dá mal, por que o Brasil se importa,
-  pergunta-isca, rendimento e comic angle.
+- **Varre 50 candidatos por editoria e entrega as 5 melhores pontuadas de cada** — maior nota,
+  desempate por probabilidade de rir na linha do programa (vexame, objeto absurdo, instituição séria
+  diante do ridículo). Cada item com link, asset, TL;DR, número que fica, quem se dá mal, por que o
+  Brasil se importa, pergunta-isca, rendimento e comic angle.
 - **NFL — Picks da Semana**, sempre com o jogo dos Chiefs.
 - **Agenda Ronaldinho Gaúcho**, 7 dias reais a partir da quarta de gravação.
 - **Backlog** para as semanas seguintes.

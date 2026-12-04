@@ -1,6 +1,6 @@
 ---
 name: Podcast News Scraper
-description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds the weekly digest — scans ~50 candidates and delivers the top 5 by comedy fit (Tech, Design, Sports & Esports, Pop News) with absurd numbers, assets, "quem se dá mal" and pergunta-isca per item, written in the voice the show actually airs. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", "melhores da semana".
+description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds the weekly digest — scans 50 candidates per area and delivers the top 5 of each by comedy fit (Tech, Design, Sports & Esports, Pop News) with absurd numbers, assets, "quem se dá mal" and pergunta-isca per item, written in the voice the show actually airs. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", "melhores da semana".
 ---
 
 # Podcast News Scraper
@@ -19,9 +19,9 @@ as the spec for this digest.
 
 The short version:
 
-- **The digest is the whole list, not a pauta.** Scan **~50 candidates** (about 12–13 per area) and
-  deliver only the **5 best scored** by the editorial line. The other 45 go to the backlog. There is
-  no separate selection: the hosts use the digest live.
+- **The digest is the whole list, not a pauta.** Scan **50 candidates per area** and deliver the
+  **5 best scored** of each. The other 45 go to the backlog. There is no separate selection: the
+  hosts use the digest live.
 - **Objeto vence assunto.** A bust, a hoodie, a car without a steering wheel, a to-do list app.
   No image/object → quick hit at most.
 - **Número no bolso, não no balanço.** "27 milhões de faixas", "6% dos clientes", "R$ 600", "200 GB".
@@ -33,7 +33,7 @@ The short version:
   satélite) rendeu mais que a notícia que o gerou. Marque 1 candidato a explicador por edição.
 
 
-## Scan ~50 candidates → deliver 5
+## Scan 50 per area → deliver 5 per area
 
 1. **Tech** — software, AI, gadgets, internet drama, big tech (global + Brazil)
 2. **Design** — UI/UX, branding, product design, architecture, visual culture (global + Brazil)
@@ -56,7 +56,7 @@ the design object with a photo. Industrial news (trailers, casting, awards, arch
 never airs. Weight the effort accordingly.
 
 No ep003 foram 13 de 40 itens (32%) e o programa usou 8–10 blocos de conteúdo — o resto virou
-backlog. Agora o pool é ~50 e o digest entrega 5: o resto vai para o backlog.
+backlog. Agora o pool é 50 por área e o digest entrega 5 de cada: o resto vai para o backlog.
 
 ## Hard filters
 
@@ -84,24 +84,23 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 ```markdown
 # News Digest — YYYY-MM-DD (nwartz-cast)
 
-## Top 5 da semana
+## Tech (5)
+1. **Tidal vai apagar 27 milhões de faixas de IA** — Ars Technica (2026-11-24)
+   - Link: URL
+   - Asset: https://... (direct og:image URL, or —)
+   - TL;DR: one factual sentence
+   - Número que fica: 27 milhões de faixas
+   - Quem se dá mal: quem publicou música com IA
+   - Por que o Brasil se importa: consumo, preço, rotina — never geopolitics
+   - Pergunta-isca: "você pagaria por uma música que ninguém fez?"
+   - Rendimento: 8/10 (objeto 2, vergonha 0, bolso 2, anedota 2, lista 0, opinião 2)
+   - Comic angle: one short hook in the TV-Quase voice
 
-| # | Item | Nota | Por que entrou |
-|---|---|---:|---|
-| 1 | <título> | 9/10 | <vexame / objeto / instituição / bolso> |
+## Design (5)
+... (same item shape)
 
-### 1. <título no formato do programa> — <fonte> (<data>) — <editoria>
-- Link: URL
-- Asset: https://... (direct og:image URL, or —)
-- TL;DR: one factual sentence
-- Número que fica: 27 milhões de faixas
-- Quem se dá mal: quem publicou música com IA
-- Por que o Brasil se importa: consumo, preço, rotina — never geopolitics
-- Pergunta-isca: "você pagaria por uma música que ninguém fez?"
-- Rendimento: 8/10 (objeto 2, vergonha 0, bolso 2, anedota 2, lista 0, opinião 2)
-- Comic angle: one short hook in the TV-Quase voice
-
-### 2. ... (same item shape, até 5)
+## Sports & Esports (5)
+... (same item shape)
 
 ## NFL — Picks da Semana
 ### Chiefs — <opponent>, <weekday DD/MM>, <time> — <venue>, <city>
@@ -113,6 +112,9 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 ### Outros picks da rodada
 - <Team A> x <Team B> — <venue> — Palpite: <score / pick>
 ...
+
+## Pop News (5)
+... (same item shape)
 ```
 
 Then append, **in this order**:
@@ -241,7 +243,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 1. **Create output dir**: `mkdir -p topics/news`.
 2. **Fetch feeds in parallel**: run the helper script `scripts/fetch-feeds.sh` (it writes raw XML to `topics/news/.raw/`). If a feed fails, log it and continue — do not stop.
 3. **Parse & filter**: run `python3 scripts/collect.py --days 7 --out .tmp/candidates.json` — it applies the date window, cleans titles and dedupes (985 candidates is normal). Then keep items that are concrete, verifiable and reactable. Drop pure press releases and paywalled stubs. Apply the hard filters above.
-4. **Score ~50, deliver 5**: build a pool of ~50 candidates (about 12–13 per area), score each 0–10 (objeto 2, pessoa em situação vexatória 2, número no bolso 2, anedota pessoal 2, lista/ranking 1, opinião forte 1). Keep only the **top 5 overall** — highest score, tie broken by comedy fit in the show's voice (humiliation, absurd object, institution acting seriously about something ridiculous). The rest goes to the backlog. Ensure source variety. For Sports & Esports, only the allowed categories, and the NFL picks block is separate and mandatory.
+4. **Score 50 per area, deliver 5 per area**: build a pool of ~50 candidates per area, score each 0–10 (objeto 2, pessoa em situação vexatória 2, número no bolso 2, anedota pessoal 2, lista/ranking 1, opinião forte 1). Keep the **top 5 of each area** — highest score, ties broken by comedy fit in the show's voice (humiliation, absurd object, institution acting seriously about something ridiculous). The other 45 go to the backlog. Ensure source variety. For Sports & Esports, only the allowed categories, and the NFL picks block is separate and mandatory.
 5. **Harvest an asset per item**: put the chosen URLs in a text file and run `python3 scripts/harvest-assets.py --urls .tmp/picks.txt --out .tmp/assets.json`. It returns `og:image` and `og:description` per URL — the description is the safest base for the TL;DR. An item with no image can stay in the pool but cannot be an âncora.
 6. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
 7. **Write digest**: follow the output template. Headlines use the show's formula — subject + verb of moral action + number ("Tidal vai apagar 27 milhões de faixas"), never the wire headline ("Tidal anuncia nova política"). **Write every headline, TL;DR, number line and comic angle in Portuguese.** Keep proper nouns and brand names as-is.
@@ -252,7 +254,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
    and cities — no "National Day" observances.
 9. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
 10. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
-11. **Report**: print the file path and a count summary (5 items + NFL picks + 7 agenda days), and say how many candidates were scanned. If fewer than 5 viable items survive, say so explicitly.
+11. **Report**: print the file path and a count summary (5 per area + NFL picks + 7 agenda days), and say how many candidates were scanned in each area. If an area has fewer than 5 viable items, say so explicitly.
 
 ## Quality rules
 
@@ -264,7 +266,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 - **Never invent the punchline.** The comic angle is one line; the real hook is the "Pergunta-isca", which must force a personal anecdote or a strong opinion, not a joke the host has to perform.
 - **Every item ships with an asset** (direct image URL). No asset, no chance of airing.
 - **Show the score.** Every pool item carries `Rendimento: N/10` with the breakdown, so the tier is auditable.
-- **No pauta section.** There is no episode pauta: deliver the **top 5 scored items overall** (from ~50 candidates), the NFL block, the agenda and the backlog — nothing that duplicates them in another structure.
+- **No pauta section.** There is no episode pauta: deliver the **top 5 scored items of each area** (from 50 candidates per area), the NFL block, the agenda and the backlog — nothing that duplicates them in another structure.
 - **Never leave a story without a Brazilian consumer consequence.** "Por que o Brasil se importa" is about price, routine, work, consumption — not geopolitics.
 - **Prefira pessoa a empresa, objeto a conceito, número a tendência.** If the item is about a market, a segment or a strategy, it is not an item.
 - Prefer stories from the last 48–72h; older items only if exceptional.
