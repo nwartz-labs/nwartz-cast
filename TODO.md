@@ -4,6 +4,7 @@ Atualizado: 2026-12-02.
 
 ## Conteúdo e formato
 
+- [ ] **Aplicar a revisão da pauta do ep003.** Decidir entre a grade de 2h e a de 90 min e atualizar `production/run-of-show.md`, o template do brief (objeto/experiência, pergunta de sistema, custo, cortável) e a geração do digest (6 por editoria, sem duplicar história). Ver `episodes/ep003-um-milhao-de-satelites/pauta-review.md`.
 - [ ] **Repensar os shorts do zero.** A primeira tentativa (cortes automáticos, zoom, SFX sintéticos e legendas da transcrição) foi descartada: som e ritmo ruins. Definir antes de renderizar: duração, enquadramento, legenda, som, quantidade por episódio e quem aprova.
 - [ ] **Fechar o formato do short:** 9:16, 30–40s, uma anedota por corte, legenda revisada à mão, sem SFX sintético. Testar 1 corte antes de fazer 10.
 - [ ] **Revisar as legendas** dos 20 cortes planejados; a transcrição do ep001 tem ruído.
