@@ -11,7 +11,7 @@
 
 | Arquivo | Duração | Conteúdo | Vídeo |
 |---|---:|---|---|
-| `Rua Piauí 13.m4a` | 35:33 | Tech — Hyundai, SpaceX, Slopaganda e a deriva da música | não |
+| `Rua Piauí 13.m4a` | 35:33 | Tech — Hyundai, SpaceX, Slopaganda e a deriva da música | `A001_12022201_C024.mov` |
 | `Rua Piauí 14.m4a` | 37:01 | Design — IKEA, Apple RED e Pantone | `A001_12022301_C026.mov` |
 | `Rua Piauí 15.m4a` | 60:15 | Futebol, NFL, esports, pop e Agenda Ronaldinho | `A001_12022352_C027.mov` |
 
@@ -26,8 +26,10 @@
 
 ## Vídeo
 
-- Primeiro bloco sem câmera: entra com a arte do programa + forma de onda.
-- Câmera alinhada ao áudio por correlação de envelope: áudio 14 começa em 7,09 s do C026.
+- Câmera alinhada ao áudio por correlação de envelope:
+  - áudio 13 começa em 29,45 s do C024;
+  - áudio 14 começa em 7,09 s do C026;
+  - áudio 15 começa em 10,76 s do C027.
 - Master em 1920×1080, 30 fps, H.264, AAC 192k.
 
 ## O que funcionou
@@ -38,7 +40,7 @@
 
 ## O que corrigir na próxima
 
-- Conferir a câmera antes do primeiro bloco: o tech inteiro ficou sem imagem.
+- Subir o cartão inteiro de uma vez: o C024 (primeiro bloco) só apareceu no iCloud depois.
 - Nivelar o áudio da sala antes de gravar (entrou em −34,7 LUFS).
 - Evitar intervalos de 20+ min no meio da gravação, ou marcar o ponto de retomada em voz alta.
 

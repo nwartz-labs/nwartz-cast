@@ -54,13 +54,12 @@ podcast brasileiro, que parada, tecnologia, design, futebol, nfl, esports, cultu
 
 ## Arquivos
 
-- Vídeo final: `exports/ep003-master-1080p.mp4` (4,1 GB, 1920×1080, 30 fps)
+- Vídeo final: `exports/ep003-master-1080p.mp4` (4,5 GB, 1920×1080, 30 fps)
 - Versão para upload: `~/Downloads/Que Parada - EP003 - Um milhão de satélites.mp4` (≤1 GB, 1920×1080)
 - Áudio: `exports/ep003-podcast-final.mp3` (192 kbps mono) e `.m4a`
 - Thumbnail: `assets/thumbs/ep003-thumb-16x9.jpg`
 
 ## Observações de produção
 
-- O primeiro bloco (tech, 0:00–35:29) foi gravado só em áudio: a câmera não estava rodando.
-  No vídeo, esse trecho entra com a arte do programa e forma de onda; a partir de 35:29 entra a câmera.
 - Os dois intervalos de gravação (24 min e 13 min) foram cortados.
+- As três câmeras foram alinhadas ao áudio da sala por correlação de envelope, sem drift.
