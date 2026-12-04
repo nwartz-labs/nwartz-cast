@@ -3,7 +3,7 @@
 Run 24–48h before recording.
 
 ## Content
-- [ ] Weekly news digest generated (`podcast-news-scraper` skill) — 3 per area, escolhidos entre 10
+- [ ] Weekly news digest generated (`podcast-news-scraper` skill) — 5 melhores entre ~50 candidatos
 - [ ] Hosts pick the item count for the target duration: **6–7 for 60 min**, 9–10 for 90, 12–13 for 120 — com tier e ficha por item
 - [ ] 1 explicador e 1 deriva marcados no brief
 - [ ] Assets anexados nos itens de Design/Pop (print, frame, imagem)
