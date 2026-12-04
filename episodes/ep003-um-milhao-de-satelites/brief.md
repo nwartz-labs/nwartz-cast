@@ -11,7 +11,7 @@
 
 | Bloco | Conteúdo | Duração |
 |---|---|---:|
-| Abertura | o nome do programa, likes e a semana | 2:56 |
+| Abertura | o nome do programa, likes e a semana | 2:47 |
 | Tech | Hyundai troca de bateria; SpaceX e a FCC; Slopaganda; deriva sobre música e português | 32:33 |
 | Design | IKEA Kulturell; Apple RED; Pantone Aqua Splash | 36:51 |
 | Futebol | Itália sem gol de italiano; FalleN; FURIA no Novorizontino; Fluminense e Vasco; Flamengo | 21:46 |

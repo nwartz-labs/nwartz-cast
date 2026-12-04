@@ -22,7 +22,7 @@ Que Parada — Augusto e Thiago comentam a semana em Tech, Design, Esportes e Po
 - Conteúdo explícito: sim
 - Vídeo final: `exports/ep003-master-1080p.mp4`
 - Áudio final: `exports/ep003-podcast-final.mp3` / `.m4a`
-- Duração: 132:33
+- Duração: 132:24
 
 ## Thumbnail
 
@@ -32,21 +32,21 @@ Que Parada — Augusto e Thiago comentam a semana em Tech, Design, Esportes e Po
 ## Capítulos
 
 00:00 Abertura — o programa agora tem nome
-02:56 Tech — Hyundai e o SUV que troca a bateria em 100 segundos
-14:37 Tech — SpaceX autorizada a lançar 1 milhão de satélites
-22:24 Tech — "Slopaganda" é a palavra do ano
-35:29 Design — a caixa de som da IKEA que não parece caixa de som
-44:48 Design — Apple relança a linha RED e esquece o vermelho
-56:28 Design — Pantone elege Aqua Splash, a cor de 2027
-72:20 Futebol — Itália tem rodada sem gol de italiano depois de 97 anos
-83:43 Esports — FalleN desiste da aposentadoria
-85:35 Futebol — FURIA e Novorizontino
-91:15 Futebol — Fluminense, a campanha contra o Vasco e o Flamengo
-94:06 NFL — Chiefs, Butker no banco e o jogo contra os Rams
-105:20 Pop — GTA 6: tudo é GTA
-118:34 Pop — Duna 3 e Vingadores: Doomsday
-126:06 Pop — Mariah Carey e o Natal
-127:57 Agenda Ronaldinho
+02:47 Tech — Hyundai e o SUV que troca a bateria em 100 segundos
+14:28 Tech — SpaceX autorizada a lançar 1 milhão de satélites
+22:15 Tech — "Slopaganda" é a palavra do ano
+35:20 Design — a caixa de som da IKEA que não parece caixa de som
+44:39 Design — Apple relança a linha RED e esquece o vermelho
+56:19 Design — Pantone elege Aqua Splash, a cor de 2027
+72:11 Futebol — Itália tem rodada sem gol de italiano depois de 97 anos
+83:34 Esports — FalleN desiste da aposentadoria
+85:26 Futebol — FURIA e Novorizontino
+91:06 Futebol — Fluminense, a campanha contra o Vasco e o Flamengo
+93:57 NFL — Chiefs, Butker no banco e o jogo contra os Rams
+105:11 Pop — GTA 6: tudo é GTA
+118:25 Pop — Duna 3 e Vingadores: Doomsday
+125:57 Pop — Mariah Carey e o Natal
+127:48 Agenda Ronaldinho
 
 ## Tags
 

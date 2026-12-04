@@ -4,6 +4,7 @@
 
 - Data: 2026-12-02 (quarta), a partir das ~22h; terminou na madrugada de 03/12.
 - Duração bruta: 2h13 em três arquivos de voz do iPad.
+- Duração publicada: 2:12:24 (o episódio começa em 0:09 do primeiro arquivo, cortando o "Pegou? Foi.").
 - Vídeo: 1h38 em dois arquivos de câmera (1080p60, HEVC).
 - Convidado: nenhum.
 
