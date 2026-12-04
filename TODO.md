@@ -13,7 +13,7 @@ Referências: `production/shorts-workflow.md` e `production/shorts-selection.htm
 ## Marca
 
 - [ ] **Trocar a capa do programa.** A capa atual no Spotify é uma foto 640×640 de Lego. Subir a versão 3000×3000 em `assets/cover/que-parada-cover-3000.jpg` no Spotify for Podcasters.
-- [ ] **Criar uma logo.** Prompt em `production/logo-prompt.md`. Entregar símbolo, wordmark, versão quadrada e versão em uma cor. Aplicar no avatar, na capa e nos templates de short.
+- [ ] **Criar uma logo.** Prompt em `production/logo-prompt.md`. Regra: nada de microfone, fone, ondas, play, RSS ou bolha de fala — a marca é editorial, não podcast. Entregar símbolo, wordmark, versão quadrada e versão em uma cor. Aplicar no avatar, na capa e nos templates de short.
 
 ## Distribuição
 
