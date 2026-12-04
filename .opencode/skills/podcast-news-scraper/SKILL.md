@@ -1,6 +1,6 @@
 ---
 name: Podcast News Scraper
-description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds the weekly digest — 10 candidates per area (Tech, Design, Sports & Esports, Pop News) with absurd numbers, assets, "quem se dá mal" and pergunta-isca per item, written in the voice the show actually airs. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", "10 de cada area".
+description: Scrapes curated news sites (including Brazil) for the nwartz-cast podcast and builds the weekly digest — scans 10 candidates per area and delivers the 3 most comical (Tech, Design, Sports & Esports, Pop News) with absurd numbers, assets, "quem se dá mal" and pergunta-isca per item, written in the voice the show actually airs. Sports & Esports covers soccer/football, NFL, Valorant, CS, LoL, and fighting games, and always includes an NFL weekly picks block featuring the Kansas City Chiefs. Avoids Brazilian political themes. Use when preparing an episode's news list, refreshing the weekly news pool, or when the user asks for "news", "pauta", "digest", "picks", "scrape", "10 de cada area".
 ---
 
 # Podcast News Scraper
@@ -19,9 +19,8 @@ as the spec for this digest.
 
 The short version:
 
-- **The digest is a pool, not the episode.** The episode is **60 min**; it uses **8–10 blocks**, not 12–17.
-  40 items yield 8–10 usable blocks. Scan 10 per area and keep the scoring so the hosts can choose
-  fast — there is no separate pauta: the hosts use the digest live.
+- **The digest is the whole list, not a pauta.** Scan 10 per area and deliver the **3 most comical**
+  in the show's voice. There is no separate selection: the hosts use the digest live.
 - **Objeto vence assunto.** A bust, a hoodie, a car without a steering wheel, a to-do list app.
   No image/object → quick hit at most.
 - **Número no bolso, não no balanço.** "27 milhões de faixas", "6% dos clientes", "R$ 600", "200 GB".
@@ -33,14 +32,14 @@ The short version:
   satélite) rendeu mais que a notícia que o gerou. Marque 1 candidato a explicador por edição.
 
 
-## Areas (4) × 10 items
+## Areas (4) × 10 candidates → 3 delivered
 
 1. **Tech** — software, AI, gadgets, internet drama, big tech (global + Brazil)
 2. **Design** — UI/UX, branding, product design, architecture, visual culture (global + Brazil)
 3. **Sports & Esports** — soccer/football, NFL, Valorant, CS, LoL, fighting games, and sports drama (global + Brazil). **NFL is mandatory:** at least 2 NFL items per edition, and always at least 1 Kansas City Chiefs item (Augusto and Thiago are Chiefs fans).
 4. **Pop News** — celebrity, music, TV, streaming, viral internet, pop culture (global + Brazil)
 
-### How much each area actually gets (ep002, 90 min)
+### How much each area actually gets
 
 | Area | Share of airtime | Items from the digest that aired |
 |---|---:|---:|
@@ -84,7 +83,7 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 ```markdown
 # News Digest — YYYY-MM-DD (nwartz-cast)
 
-## Tech (10)
+## Tech (3)
 1. **Tidal vai apagar 27 milhões de faixas de IA** — Ars Technica (2026-11-24)
    - Link: URL
    - Asset: https://... (direct og:image URL, or —)
@@ -96,10 +95,10 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
    - Rendimento: 8/10 (objeto 2, vergonha 0, bolso 2, anedota 2, lista 0, opinião 2)
    - Comic angle: one short hook in the TV-Quase voice
 
-## Design (10)
+## Design (3)
 ... (same item shape)
 
-## Sports & Esports (10)
+## Sports & Esports (3)
 ... (same item shape)
 
 ## NFL — Picks da Semana
@@ -113,7 +112,7 @@ Write the digest to `topics/news/YYYY-MM-DD-news-digest.md` (date = today). Use 
 - <Team A> x <Team B> — <venue> — Palpite: <score / pick>
 ...
 
-## Pop News (10)
+## Pop News (3)
 ... (same item shape)
 ```
 
@@ -243,7 +242,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 1. **Create output dir**: `mkdir -p topics/news`.
 2. **Fetch feeds in parallel**: run the helper script `scripts/fetch-feeds.sh` (it writes raw XML to `topics/news/.raw/`). If a feed fails, log it and continue — do not stop.
 3. **Parse & filter**: run `python3 scripts/collect.py --days 7 --out .tmp/candidates.json` — it applies the date window, cleans titles and dedupes (985 candidates is normal). Then keep items that are concrete, verifiable and reactable. Drop pure press releases and paywalled stubs. Apply the hard filters above.
-4. **Score and select 10 per area**: score each candidate 0–10 (objeto 2, pessoa em situação vexatória 2, número no bolso 2, anedota pessoal 2, lista/ranking 1, opinião forte 1). Keep items ≥4; anything below that only survives as a quick hit with a screenshot. Ensure variety of sources (no more than 3 from one source per area). For Sports & Esports, only the allowed categories, and **at least 2 NFL items — one of them Chiefs-related**.
+4. **Score 10, deliver 3 per area**: score each candidate 0–10 (objeto 2, pessoa em situação vexatória 2, número no bolso 2, anedota pessoal 2, lista/ranking 1, opinião forte 1). Then keep the **3 with the highest probability of comedy** in the show's voice — humiliation, absurd object, institution acting seriously about something ridiculous. The other 7 go to the backlog. Ensure variety of sources. For Sports & Esports, only the allowed categories, and **at least 2 NFL items — one of them Chiefs-related**.
 5. **Harvest an asset per item**: put the chosen URLs in a text file and run `python3 scripts/harvest-assets.py --urls .tmp/picks.txt --out .tmp/assets.json`. It returns `og:image` and `og:description` per URL — the description is the safest base for the TL;DR. An item with no image can stay in the pool but cannot be an âncora.
 6. **Build the NFL picks block**: query the ESPN NFL scoreboard for the next 7-10 days, find the Chiefs game, write "Palpite do episódio" plus up to 3 other picks of the round. Real fixtures only.
 7. **Write digest**: follow the output template. Headlines use the show's formula — subject + verb of moral action + number ("Tidal vai apagar 27 milhões de faixas"), never the wire headline ("Tidal anuncia nova política"). **Write every headline, TL;DR, number line and comic angle in Portuguese.** Keep proper nouns and brand names as-is.
@@ -254,7 +253,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
    and cities — no "National Day" observances.
 9. **Build the artifact**: run `bash scripts/build-artifact.sh topics/news/YYYY-MM-DD-news-digest.md topics/news/YYYY-MM-DD-news-digest.html`. The script adds `target="_blank" rel="noopener noreferrer"` to every external link, so clicks open the original source in a new tab instead of redirecting back to the artifact.
 10. **Publish**: `orca artifacts share topics/news/YYYY-MM-DD-news-digest.html --json` and report the share URL.
-11. **Report**: print the file path and a count summary (10 per area + NFL picks + 7 agenda days). If an area has fewer than 10 viable items, say so explicitly and list how many were found.
+11. **Report**: print the file path and a count summary (3 per area + NFL picks + 7 agenda days), and say how many candidates were scanned. If an area has fewer than 3 viable items, say so explicitly.
 
 ## Quality rules
 
@@ -266,7 +265,7 @@ canonizado. These queries are the fix; keep them narrow and replace the names ea
 - **Never invent the punchline.** The comic angle is one line; the real hook is the "Pergunta-isca", which must force a personal anecdote or a strong opinion, not a joke the host has to perform.
 - **Every item ships with an asset** (direct image URL). No asset, no chance of airing.
 - **Show the score.** Every pool item carries `Rendimento: N/10` with the breakdown, so the tier is auditable.
-- **No pauta section.** There is no episode pauta: deliver 10 scored items per area, the NFL block, the agenda and the backlog — nothing that duplicates them in another structure.
+- **No pauta section.** There is no episode pauta: deliver **3 scored items per area** (chosen from 10 candidates), the NFL block, the agenda and the backlog — nothing that duplicates them in another structure.
 - **Never leave a story without a Brazilian consumer consequence.** "Por que o Brasil se importa" is about price, routine, work, consumption — not geopolitics.
 - **Prefira pessoa a empresa, objeto a conceito, número a tendência.** If the item is about a market, a segment or a strategy, it is not an item.
 - Prefer stories from the last 48–72h; older items only if exceptional.

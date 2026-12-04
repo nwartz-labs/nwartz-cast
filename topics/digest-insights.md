@@ -153,8 +153,10 @@ e de **tratar empresa como pessoa com defeito moral**.
 
 ## 6. O que o digest entrega
 
-- **10 itens por editoria** (Tech, Design, Sports & Esports, Pop), com link, asset, TL;DR, número que
-  fica, quem se dá mal, por que o Brasil se importa, pergunta-isca, rendimento e comic angle.
+- **Varre 10 candidatos por editoria e entrega 3** — os de maior probabilidade de rir na linha do
+  programa (vexame, objeto absurdo, instituição séria diante do ridículo). Cada item com link, asset,
+  TL;DR, número que fica, quem se dá mal, por que o Brasil se importa, pergunta-isca, rendimento e
+  comic angle.
 - **NFL — Picks da Semana**, sempre com o jogo dos Chiefs.
 - **Agenda Ronaldinho Gaúcho**, 7 dias reais a partir da quarta de gravação.
 - **Backlog** para as semanas seguintes.

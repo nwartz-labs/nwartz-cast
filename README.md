@@ -46,7 +46,7 @@ Detalhes em `production/distribution.md`.
 
 ## Workflow
 
-1. Run the `podcast-news-scraper` skill to build the weekly news digest (10 per area).
+1. Run the `podcast-news-scraper` skill to build the weekly news digest (scans 10 per area, delivers the 3 most comical).
 2. Create the episode folder using `production/episode-template.md` — the digest is the content; there is no pauta.
 3. Prep hosts (and any guest) using `production/prep-checklist.md`.
 4. Record from the weekly digest + Agenda Ronaldinho — no fixed order, no item selection.

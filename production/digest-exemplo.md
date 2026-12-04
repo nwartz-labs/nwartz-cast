@@ -1,28 +1,45 @@
 # Digest — exemplo de formato
 
-> **Exemplo.** Esta edição usa 8 notícias reais do digest de 01/12 que **não foram ao ar** no ep003,
-> só para mostrar como a lista fica. Não é pauta de episódio nenhum: é o digest inteiro, do jeito que
-> os hosts abrem ao vivo. As seções NFL e Agenda seguem o formato normal.
+> **Exemplo.** Busca 10 notícias por editoria e entrega **3** — as com maior probabilidade de render
+> risada na linha do programa (gente em situação vexatória, objeto absurdo, instituição séria diante
+> do ridículo). São notícias reais do digest de 01/12 que não foram ao ar no ep003. Não é pauta:
+> é a lista que os hosts abrem ao vivo.
 
-Edição de exemplo · 4 editorias · 2 itens por editoria (o digest real traz 10)
+Edição de exemplo · 4 editorias × 3 itens · NFL picks · Agenda Ronaldinho
 
 ---
 
-## Tech (2)
+## Tech (3 de 10)
 
-### 1. Anthropic "quase quebrou" a criptografia — e não quebrou
-- **Fonte:** Wired (2026-11-30)
-- **Link:** https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/
-- **Asset:** https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/191:100/w_1280,c_limit/113026-Abtrophic.jpg
-- **TL;DR:** A pesquisa do Claude afeta sistemas de criptografia pós-quântica, não a criptografia usada hoje; Bitcoin e Ethereum seguem seguros.
-- **Número que fica:** 0 bitcoins roubados.
-- **Quem se dá mal:** quem tuitou que o mundo tinha acabado.
-- **Por que o Brasil se importa:** quem tem cripto no Brasil passou o domingo checando carteira.
-- **Pergunta-isca:** "você vendeu cripto no boato? conta."
-- **Rendimento:** 7/10 (objeto 0, vergonha 2, bolso 2, anedota 2, lista 0, opinião 1)
-- **Comic angle:** a IA achou um buraco na fechadura que ninguém usa ainda.
+**Ficaram:** o CEO em situação vexatória, a empresa que freia a própria IA e o número no bolso.
+Cortados: Anthropic/cripto (mesma história, menos gente), GTA Billboard e cassinos (já é conversa de
+pop).
 
-### 2. Bitcoin tem o pior mês desde 2022 e volta a US$ 61 mil
+### 1. Jensen Huang abre o Congresso com "cometi erros graves"
+- **Fonte:** The Verge (2026-12-01)
+- **Link:** https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress
+- **Asset:** https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200
+- **TL;DR:** No depoimento ao Congresso dos EUA, Jensen Huang disse que cometeu erros graves e que nunca recebeu briefing de inteligência sobre Alice Huang.
+- **Número que fica:** 1 frase de abertura.
+- **Quem se dá mal:** o Jensen.
+- **Por que o Brasil se importa:** a Nvidia é a placa de vídeo mais cara do brasileiro.
+- **Pergunta-isca:** "o que você faria se seu chefe abrisse a reunião assim?"
+- **Rendimento:** 6/10 (objeto 0, vergonha 2, bolso 1, anedota 1, lista 0, opinião 2)
+- **Comic angle:** o CEO que entrou no Congresso como quem entra em terapia.
+
+### 2. Anthropic adia o próximo modelo para a IA não acelerar sozinha
+- **Fonte:** Canaltech (2026-11-30)
+- **Link:** https://canaltech.com.br/inteligencia-artificial/anthropic-adia-treino-de-proxima-ia-por-temor-de-roubo-de-tecnologia-pela-china/
+- **Asset:** https://tl.ctcdn.com.br/GhwoHoSBvi99hLjpS7Npuodz8qg=/1200x675/smart/filters:format(webp):quality(85)/921c1328-0b0f-4c8d-a7fb-5515adbccec1.png
+- **TL;DR:** A Anthropic adiou em pelo menos seis semanas o pré-treinamento do próximo modelo, citando risco de autoaperfeiçoamento e temor de roubo de tecnologia.
+- **Número que fica:** 6 semanas de freio.
+- **Quem se dá mal:** quem pagou adiantado pela próxima versão.
+- **Por que o Brasil se importa:** o dev brasileiro que vive de API vai esperar sentado.
+- **Pergunta-isca:** "você confiaria numa empresa que freia o próprio produto?"
+- **Rendimento:** 7/10 (objeto 0, vergonha 2, bolso 1, anedota 2, lista 0, opinião 2)
+- **Comic angle:** a primeira empresa de IA a pedir para a IA ir mais devagar.
+
+### 3. Bitcoin tem o pior mês desde 2022 e volta a US$ 61 mil
 - **Fonte:** Portal do Bitcoin (2026-12-01)
 - **Link:** https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-volta-a-subir-para-us-61-mil-apos-pior-mes-em-4-anos/
 - **Asset:** https://portaldobitcoin.uol.com.br/wp-content/uploads/sites/6/2025/07/bitcoin-codigo-desenvolvimento.jpg
@@ -36,7 +53,11 @@ Edição de exemplo · 4 editorias · 2 itens por editoria (o digest real traz 1
 
 ---
 
-## Design (2)
+## Design (3 de 10)
+
+**Ficaram:** dois objetos absurdos e um movimento artístico que ninguém sabe explicar.
+Cortados: logo da Visa (pouco vexame), árvores em prédios (debate, não piada), Citroën/BYD (produto
+fora do Brasil).
 
 ### 1. Rachel Whiteread fura o troféu do Brit Awards 2027
 - **Fonte:** Dezeen (2026-11-27)
@@ -50,33 +71,48 @@ Edição de exemplo · 4 editorias · 2 itens por editoria (o digest real traz 1
 - **Rendimento:** 6/10 (objeto 2, vergonha 1, bolso 0, anedota 1, lista 0, opinião 2)
 - **Comic angle:** o troféu é o buraco.
 
-### 2. Base Design aperta o logo da Visa "para a próxima geração"
+### 2. Lucy McRae cria "bolsas de nascimento de replicante" para Blade Runner 2099
 - **Fonte:** Dezeen (2026-11-26)
-- **Link:** https://www.dezeen.com/2026/11/26/visa-logo-redesign-base-design/
-- **Asset:** https://static-2026.dezeen.com/uploads/2026/11/visa-base-design-brand-identity_dezeen_2364_sq-1.jpg
-- **TL;DR:** O rebrand cria uma versão mais compacta do logo e uma tipografia nova com a Displaay.
-- **Número que fica:** 1 logo mais apertado.
-- **Quem se dá mal:** quem tem o logo antigo no cartão.
-- **Por que o Brasil se importa:** é o cartão que todo mundo tem e ninguém olha.
-- **Pergunta-isca:** "você sabe desenhar o logo da Visa de cabeça?"
-- **Rendimento:** 5/10 (objeto 2, vergonha 0, bolso 1, anedota 1, lista 0, opinião 1)
-- **Comic angle:** mexeram no logo do cartão que você nunca olhou.
+- **Link:** https://www.dezeen.com/2026/11/26/lucy-mcrae-replicant-birth-bags-blade-runner-2099/
+- **Asset:** https://static-2026.dezeen.com/uploads/2026/11/lucy-mcrae-blade-runner-2099_dezeen_1704_col_sq.jpg
+- **TL;DR:** Os objetos táteis fogem da estética fria dos filmes e foram feitos sob medida para a série.
+- **Número que fica:** 1 bolsa de nascimento.
+- **Quem se dá mal:** quem tem que carregar.
+- **Por que o Brasil se importa:** aqui a gente tem bolsa térmica de feira, e é quase isso.
+- **Pergunta-isca:** "você carregaria uma bolsa dessas na rua?"
+- **Rendimento:** 6/10 (objeto 2, vergonha 1, bolso 0, anedota 1, lista 0, opinião 2)
+- **Comic angle:** design de um objeto que ninguém sabia que precisava até ver.
+
+### 3. Hyperbaroque: o "slop" de IA que talvez seja arte
+- **Fonte:** Creative Bloq (2026-11-30)
+- **Link:** https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art
+- **Asset:** https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg
+- **TL;DR:** A Creative Bloq apresenta o Hyperbaroque, tendência visual de IA que pode virar movimento artístico.
+- **Número que fica:** 0 consenso.
+- **Quem se dá mal:** quem precisa explicar isso num TCC.
+- **Por que o Brasil se importa:** aqui já tem nome: "arte de IA do sogro".
+- **Pergunta-isca:** "isso é arte ou é bug?"
+- **Rendimento:** 6/10 (objeto 2, vergonha 0, bolso 0, anedota 1, lista 0, opinião 3)
+- **Comic angle:** o AI slop ganhando nome, curador e vernissage.
 
 ---
 
-## Sports & Esports (2)
+## Sports & Esports (3 de 10)
 
-### 1. Inter remonta a zaga para decisão contra o rebaixamento
+**Ficaram:** a vergonha alheia do jogador, a regra absurda e o drama do rebaixamento.
+Cortados: PGL Major (sigla), Fluminense/Flamengo e Itália (já foram no ep003), Novorizontino (idem).
+
+### 1. Jogador do Milan não reconhece ídolo do clube ao vivo na TV
 - **Fonte:** Ge (2026-12-01)
-- **Link:** https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/01/inter-precisa-remontar-zaga-para-frear-embalo-do-cruzeiro-em-decisao-contra-o-rebaixamento.ghtml
-- **Asset:** https://s2-ge.glbimg.com/Mxnhb_ZwzyEZpy0Df7emQMGGLr4=/3984x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/s/Bpbe3RTP2pYqR2euTALA/agif26112919251863.jpg
-- **TL;DR:** Sem Bruno Gomes e Mercado, o Inter encara o Cruzeiro, que vem de sete vitórias seguidas e 14 gols no período.
-- **Número que fica:** 7 vitórias seguidas do adversário.
-- **Quem se dá mal:** o torcedor do Inter.
-- **Por que o Brasil se importa:** rebaixamento é o assunto de dezembro.
-- **Pergunta-isca:** "quem cai? aposta."
-- **Rendimento:** 7/10 (objeto 0, vergonha 2, bolso 0, anedota 2, lista 1, opinião 2)
-- **Comic angle:** a zaga do Inter é uma peneira com contrato.
+- **Link:** https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/01/jogador-do-milan-nao-reconhece-idolo-do-clube-e-causa-constrangimento-em-entrevista.ghtml
+- **Asset:** https://s2-ge.glbimg.com/vsrN6lfWEqx-8meRlAXpe0o4tf0=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s03.video.glbimg.com/deo/vi/58/94/15149458
+- **TL;DR:** Diego Moreira não soube identificar um ídolo do Milan durante entrevista ao vivo na televisão italiana.
+- **Número que fica:** 1 ídolo esquecido.
+- **Quem se dá mal:** o ídolo.
+- **Por que o Brasil se importa:** aqui o jogador não reconhece nem o próprio técnico.
+- **Pergunta-isca:** "você reconheceria um ídolo do seu time no elevador?"
+- **Rendimento:** 8/10 (objeto 0, vergonha 3, bolso 0, anedota 2, lista 0, opinião 3)
+- **Comic angle:** o ídolo do clube virando figurante da própria entrevista.
 
 ### 2. Liga Inglesa vai testar o "desafio do VAR" pedido pelo técnico
 - **Fonte:** Ge (2026-12-01)
@@ -90,9 +126,24 @@ Edição de exemplo · 4 editorias · 2 itens por editoria (o digest real traz 1
 - **Rendimento:** 7/10 (objeto 0, vergonha 1, bolso 0, anedota 2, lista 0, opinião 4)
 - **Comic angle:** agora o técnico pode pedir revisão — e perder o desafio.
 
+### 3. Inter remonta a zaga para decisão contra o rebaixamento
+- **Fonte:** Ge (2026-12-01)
+- **Link:** https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/01/inter-precisa-remontar-zaga-para-frear-embalo-do-cruzeiro-em-decisao-contra-o-rebaixamento.ghtml
+- **Asset:** https://s2-ge.glbimg.com/Mxnhb_ZwzyEZpy0Df7emQMGGLr4=/3984x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/s/Bpbe3RTP2pYqR2euTALA/agif26112919251863.jpg
+- **TL;DR:** Sem Bruno Gomes e Mercado, o Inter encara o Cruzeiro, que vem de sete vitórias seguidas e 14 gols no período.
+- **Número que fica:** 7 vitórias seguidas do adversário.
+- **Quem se dá mal:** o torcedor do Inter.
+- **Por que o Brasil se importa:** rebaixamento é o assunto de dezembro.
+- **Pergunta-isca:** "quem cai? aposta."
+- **Rendimento:** 7/10 (objeto 0, vergonha 2, bolso 0, anedota 2, lista 1, opinião 2)
+- **Comic angle:** a zaga do Inter é uma peneira com contrato.
+
 ---
 
-## Pop News (2)
+## Pop News (3 de 10)
+
+**Ficaram:** a multa por causa de uma estátua, o item de colecionador mais inútil e a vizinha do Natal.
+Cortados: Alicia Keys (sem vexame), Paulo Vieira (entrevista), KFC/Dune e Miku (quick hits).
 
 ### 1. Netflix é multada na Itália por piada com o David de Michelangelo
 - **Fonte:** G1 (2026-12-01)
@@ -117,6 +168,18 @@ Edição de exemplo · 4 editorias · 2 itens por editoria (o digest real traz 1
 - **Pergunta-isca:** "o que você quer na caixa do próximo jogo?"
 - **Rendimento:** 8/10 (objeto 2, vergonha 2, bolso 1, anedota 2, lista 0, opinião 1)
 - **Comic angle:** o único item de colecionador que o jogador vai usar de verdade.
+
+### 3. "Vovó Grinch" viraliza após cortar as luzes de Natal do vizinho
+- **Fonte:** Dexerto (2026-12-01)
+- **Link:** https://www.dexerto.com/entertainment/viral-grandma-grinch-responds-to-claims-she-cut-neighbors-christmas-lights-with-scissors-3432855/
+- **Asset:** https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/Viral-Grandma-Grinch-responds-after-cutting-up-neighbors-Christmas-lights.jpg
+- **TL;DR:** A mulher se defendeu depois do vídeo em que aparece cortando a decoração do vizinho.
+- **Número que fica:** 1 tesoura.
+- **Quem se dá mal:** o vizinho.
+- **Por que o Brasil se importa:** no Brasil isso é briga de condomínio.
+- **Pergunta-isca:** "qual foi a maior treta de vizinho que você já viu?"
+- **Rendimento:** 7/10 (objeto 1, vergonha 2, bolso 0, anedota 2, lista 0, opinião 2)
+- **Comic angle:** o Natal começando com boletim de ocorrência.
 
 ---
 
@@ -153,5 +216,5 @@ Edição de exemplo · 4 editorias · 2 itens por editoria (o digest real traz 1
 ## Como o digest é usado
 
 Não há pauta nem seleção: os hosts abrem este arquivo na segunda tela e puxam o que quiserem, na
-ordem que quiserem. O digest é a lista inteira — o trabalho é deixar cada item pronto para ser lido
-em 30 segundos e conversado em 10 minutos.
+ordem que quiserem. O trabalho é varrer 10 por editoria e deixar os **3 mais cômicos** prontos para
+ser lidos em 30 segundos e conversados em 10 minutos.
